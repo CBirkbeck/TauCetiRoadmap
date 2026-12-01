@@ -32,7 +32,12 @@ form of the congruence relation, and the Galois representations of Layer 9 can b
 étale cohomology, crystalline in Fontaine's sense at the safe places over `ℓ`, with the weights in which the
 eigensystem occurs among their Hodge–Tate weights there at the base embedding `Φ_{v₀}` of `E`, the cyclotomic
 character having weight `−1`. The objects of the route are one way to prove these results; the route's proofs are
-stated on them.
+stated on them. The results that the roadmap delivers on the standard objects are stated one by one, each with its
+hypotheses and its limits, in 10.13 (the congruence relation of a model as an identity of correspondences), 10.14 (the
+trace of a Hecke operator on algebraic modular forms of definite unitary groups), 10.15 (Hecke operators on the étale
+cohomology of the base of a model), 10.16 (Frobenius relations and unramified étale cohomology) and 10.17 (the
+eigenquotient of the étale cohomology of the base of a model); in 10.13, 10.15 and 10.17 the hypothesis is a model in
+the sense of 8.2, a structure given by a list of properties and not a model of a given variety.
 
 Along the way the roadmap states the
 classical theory of theta functions on complex tori that the route uses elsewhere: Frobenius' dimension formula with the
@@ -61,7 +66,7 @@ every safe split place.
 Its congruence relation holds at each point of the special fibre, and it implies, at every safe split place that is
 not inverted in the base ring, an identity of correspondences on the special fibre of the form of the congruence
 relation, `Σ_j (−1)^j q^{j(j−1)/2}·(1 × F^{n−j})_*T_j = 0` for the correspondences `T_j` that the legs of the model
-define and the `q`-power Frobenius `F` (10.7 (c)).
+define and the `q`-power Frobenius `F` (10.7 (c), 10.13).
 
 (4) *The Galois representation of an eigensystem* (9.8). For a Hecke eigensystem `θ` at the safe places that occurs in
 a multiset of weights, there is a continuous ℓ-adic representation of `Gal(Ē/E)`, cut out of the total cohomology of
@@ -70,11 +75,11 @@ jumps there at the base embedding `Φ_{v₀}` of `E`, and with each geometric Fr
 `θ`.
 
 **In standard terms.** The representation can be taken to be the largest quotient of `ℚ̄_ℓ ⊗ ⊕_k H^k_ét(Z_Ω, ℚ_ℓ)`,
-the ℓ-adic étale cohomology of the base `Z` of the model, on which the Hecke operators act by `θ` (10.10, 10.12): it
-is unramified at the safe places prime to `ℓ`, with each geometric Frobenius killed by the Hecke polynomial,
-crystalline in Fontaine's sense at the safe places over `ℓ`, with the Hecke polynomial at `w` killing the power
-`φ^{f_w}` of the crystalline Frobenius on `D_cris ⊗_L ℚ̄_ℓ`, where `q_w = ℓ^{f_w}` and `D_cris` is that of a
-descent of the representation to a finite extension `L ⊂ ℚ̄_ℓ` of `ℚ_ℓ`, and it has the given weights among its
+the ℓ-adic étale cohomology of the base `Z` of the model, on which the Hecke operators act by `θ` (10.10, 10.12,
+10.17): it is unramified at the safe places prime to `ℓ`, with each geometric Frobenius killed by the Hecke
+polynomial, crystalline in Fontaine's sense at the safe places over `ℓ`, with the Hecke polynomial at `w` killing
+the power `φ^{f_w}` of the crystalline Frobenius on `D_cris ⊗_L ℚ̄_ℓ`, where `q_w = ℓ^{f_w}` and `D_cris` is that of
+a descent of the representation to a finite extension `L ⊂ ℚ̄_ℓ` of `ℚ_ℓ`, and it has the given weights among its
 Hodge–Tate weights there at the base embedding `Φ_{v₀}` of `E`, the cyclotomic character having weight `−1` (10.11). A
 representation attached to `θ` in the usual sense, with the Hecke polynomials as characteristic polynomials of
 Frobenius (at a safe place `w` over `ℓ`, of `φ^{f_w}` on one component of `D_cris ⊗_L ℚ̄_ℓ`, for a finite extension
@@ -126,11 +131,12 @@ the standard objects.
   ring of integral finite adeles of `ℚ`. [ShortProof] uses its own model of the adeles; this is an encoding, and the
   statements are made on the standard object.
 - *Cohomology.* For a prime `ℓ`, an algebraic closure `Ω` of `ℚ` and a scheme `Y` of finite type over a subring of `Ω`,
-  `Vⁿ(Y) = ℚ_ℓ ⊗ Hⁿ(Y_Ω, ℤ_ℓ)` is the `ℓ`-adic cohomology of CohomologyOfFunctorsOnTestRings §§1.3, 3.4 (for
-  `Ω′ = Ω`), with its action of the automorphisms of `Ω` over the base and its pull-backs. "ℓ-adic cohomology" names
-  this theory here; in the literature the name means ℓ-adic étale cohomology `Hⁿ_ét(Y_Ω, ℚ_ℓ)`. The route uses no
-  comparison between the two; for proper `Y` they agree through CohomologyOfFunctorsOnTestRings Layer 8 (Comparison
-  with the standard theory), and 10.10–10.12 state the results of Layer 9 on étale cohomology. "Crystalline" is in the
+  `Vⁿ(Y) = ℚ_ℓ ⊗ Hⁿ(Y_Ω, ℤ_ℓ)` is the `ℓ`-adic cohomology on test rings of CohomologyOfFunctorsOnTestRings §§1.3,
+  3.4 (for `Ω′ = Ω`), with its action of the automorphisms of `Ω` over the base and its pull-backs.
+  Without the words "on test rings", the name "ℓ-adic cohomology" keeps the meaning that it has in the
+  literature, ℓ-adic étale cohomology `Hⁿ_ét(Y_Ω, ℚ_ℓ)`. The route uses no comparison between the two;
+  for proper `Y` they agree through CohomologyOfFunctorsOnTestRings Layer 8 (Comparison with the standard
+  theory), and 10.10–10.12 state the results of Layer 9 on étale cohomology. "Crystalline" is in the
   sense of CrystallineRepresentationsAndKisinModules §3.1 (defined through `B_max`), which
   CrystallineRepresentationsAndKisinModules Layer 7 (Comparison with the standard theory) compares with Fontaine's
   notion; 10.11 states 9.8 in Fontaine's terms.
@@ -156,7 +162,7 @@ the standard objects.
 | `𝒰` | a universal family | 7.4 |
 | `τ_{w,j}, 𝓗(𝔑)` | the Hecke elements at a safe place, the Hecke algebra of `K(𝔑)` | 8.1 |
 | `𝓜 = (Z, W_i, p_g, Δ_i, m_α)` | a Kuga–Sato model | 8.2 |
-| `Vⁿ(Y)` | the `ℓ`-adic cohomology of CohomologyOfFunctorsOnTestRings §3.4 | Conventions |
+| `Vⁿ(Y)` | the `ℓ`-adic cohomology on test rings of CohomologyOfFunctorsOnTestRings §3.4 | Conventions |
 | `H_β, ψ_β, L_x, G_β, h_J` | the hermitian and the alternating form of a matrix with a frame `x`, its lattice, its similitude group, the `h` of a reflection | 10.1 |
 | `GU¹, U_β, X_β` | the similitudes with multiplier in `Ẑ^×`, the unitary group of `β`, the reflections positive for `β` | 10.2 |
 
@@ -1814,8 +1820,8 @@ congruence relation modulo `𝔭` with coefficients `(−1)^{r_A} q_w^{r_A(r_A�
 fibre; by 10.7 they imply the corresponding identities of cycles on the special fibre, and for the model, at every
 safe split place `w` such that `R` maps onto `k_w`, an identity of correspondences of the form of the congruence
 relation, `Σ_j (−1)^j q_w^{j(j−1)/2}·(1 × F^{n−j})_*T_j = 0` for the correspondences `T_j` that the legs of the model
-define and the `q_w`-power Frobenius `F` (10.7 (c)). The model of (b) is a structure given by a list of properties
-(8.2), not a Kuga–Sato variety over a PEL moduli space.
+define and the `q_w`-power Frobenius `F` (10.7 (c), 10.13). The model of (b) is a structure given by a list of
+properties (8.2), not a Kuga–Sato variety over a PEL moduli space.
 
 *Needs:* 5.5, 7.5, 7.6, 8.1, 8.2, 8.3.
 
@@ -1947,7 +1953,7 @@ finite support and `tr(f | definite forms) = Σ` of the definite count terms ove
 `β` with frames, of spaces of functions on the finite adelic points of the definite unitary groups `U(β)`, which are
 the algebraic modular forms of the rational coefficient model of AutomorphicFormsOnReductiveGroups §7.4 for `U(β)`
 when `ξ` restricts to an algebraic representation of `U(β)` (10.9); `f ∈ 𝓗(𝔑)` acts on them through its image in the
-double-coset ring (10.5), and need not preserve the summands (10.9), and (d) is the trace of that action.
+double-coset ring (10.5), and need not preserve the summands (10.9, 10.14), and (d) is the trace of that action.
 
 *Needs:* 3.1, 8.1; ShortGRH background (the Mahler–Godement criterion for frames of varying forms: for every compact
 `C₀ ⊂ GL_n(𝔸)` (`𝔸` the adele ring of `E`, AdelicUnitaryGroupsAndAlgebraicModularForms §2.1) there are a finite set
@@ -2159,8 +2165,8 @@ the decomposition group of `A` (GaloisRepresentationsOfUnitaryEigenforms §1.3).
 **In standard terms.** By 10.10 the cohomology `V^k(Z)` is the ℓ-adic étale cohomology `H^k_ét(Z_Ω, ℚ_ℓ)`, compatibly
 with the action of `Gal(Ω/E)` and with the Hecke operators, and the largest quotient `ρ_ét` of
 `ℚ̄_ℓ ⊗ ⊕_{k ≤ 2d} H^k_ét(Z_Ω, ℚ_ℓ)`, `d` the relative dimension of `Z`, on which the Hecke operators act by `ι_ℓθ`
-satisfies (a)–(c) (10.12 (a)). By 10.11, (b) and (c) say that `ρ` is crystalline in Fontaine's sense at the places
-over `ℓ` above safe places, with `P_w(φ^{f_w}) = 0` on `D_cris ⊗_L ℚ̄_ℓ`, where `D_cris` is formed, as in
+satisfies (a)–(c) (10.12 (a), 10.17). By 10.11, (b) and (c) say that `ρ` is crystalline in Fontaine's sense at the
+places over `ℓ` above safe places, with `P_w(φ^{f_w}) = 0` on `D_cris ⊗_L ℚ̄_ℓ`, where `D_cris` is formed, as in
 10.11 (a), from a descent `ρ_L` of `ρ` to a finite extension `L ⊂ ℚ̄_ℓ` of `ℚ_ℓ`, and has every `h ∈ J` among its
 Hodge–Tate weights at the embeddings of its coefficients that (c) attaches to `Φ_{v₀}`, the cyclotomic character
 having weight `−1`: `ℂ_ℓ(−h)` occurs in `ℂ_ℓ ⊗_{L,γ} ρ_L`, for such an embedding `γ` of `L`, as a semilinear
@@ -2192,6 +2198,15 @@ analytification and the exponential of a complex abelian variety (10.4), the dou
 (10.6), correspondences on the special fibre (10.7), types of supercuspidal representations (10.8), algebraic modular
 forms on definite unitary groups (10.9), ℓ-adic étale cohomology (10.10), Fontaine's crystalline representations and
 Hodge–Tate weights (10.11), and the eigenquotient of étale cohomology as the representation of 9.8 (10.12).
+Sections 10.1–10.12 make these comparisons. Sections 10.13–10.17 state the results that this roadmap delivers on the
+standard objects, one in each section, with the limit in the statement: the congruence relation of a model as an
+identity of correspondences on the special fibre (10.13), algebraic modular forms on definite unitary groups with the
+trace of a Hecke operator (10.14), Hecke operators on the étale cohomology of the base of a model (10.15), Frobenius
+relations and unramified ℓ-adic étale cohomology (10.16), and the eigenquotient of the étale cohomology of the base of
+a model (10.17). In 10.14 and 10.16 every hypothesis is written out in the statement. In 10.13, 10.15 and 10.17 the
+conclusion is on standard objects and the hypothesis is a model in the sense of 8.2, with, in 10.17, the occurrence of
+an eigensystem in a weight in the sense of 9.5; this layer compares neither notion with a standard object, and these
+sections name the sections of the route that define what they use. Layers 1–9 do not use this layer.
 [ShortProof] proves none of these statements; each section gives a `*Proof route:*` in place of the method of the
 formal proof.
 
@@ -2708,6 +2723,246 @@ polynomials: `ρ_ét` may be `0` when `J` is empty, and it is not related here t
 *Needs:* 8.2, 9.1, 9.5, 9.7, 9.8, 10.10, 10.11; CohomologyOfFunctorsOnTestRings §§3.5, 7.5 (transfer, Woods Hole
 formula); PadicComparisonForFunctorCohomology §§6.5, 7.6 (Hodge–Tate weights, crystallinity, linear Frobenius);
 GaloisRepresentationsOfUnitaryEigenforms §§1.1, 1.3 (Hecke polynomials, local data, jumps).
+
+### 10.13 The congruence relation of a model as an identity of correspondences on the special fibre
+
+*Origin:* particular to this roadmap: the congruence relation of the legs of a model (8.2), such as the model of
+8.4 (b), stated through 10.7 as identities of cycles and of correspondences on the special fibre.
+
+*Proof route:* at a safe split place the legs `p_{g_A}` of a model satisfy the congruence relation of 8.2 modulo
+`ker κ`, which contains the image of `w`. As `W_i` is proper over `R` and `Z` is separated of finite type, 10.7 (b)
+gives (a), and 10.7 (c), which is 10.7 (b) for `c = π_i`, gives (b).
+
+Let `E` be a CM field with at least two infinite places, a CM type `Φ` and a base place `v₀`, containing
+`K₀ = ℚ(√−d₀)` with `d₀ ≡ 3 (mod 4)`, and `β₀ = (1 + √−d₀)/2`; let `R ⊂ E` be an `𝓞_E`-subalgebra, `n` a finite set,
+`𝔑 ≠ 0` in `𝓞_E` and `ν ∈ ℕ`. Let `𝓜` be a model over `R` for `n`, `d₀`, `𝔑`, `ν` in the sense of 8.2: an `R`-scheme
+`Z`, its base, smooth and proper over `R`, and for each level `i` (a finite set of pairs `(𝔞, g)` with `𝔞 ≠ 0` in
+`𝓞_E` and `g ∈ GU⁺`) a reduced `R`-scheme `W_i` with a projective embedding over `R` and morphisms `p_g : W_i → Z`,
+the legs, for the cosets `gK(𝔑)` of a set `s_i ⊂ GL_n(𝔸_f)` containing `1`, with `π_i = p_1`; these carry deck
+groups, endomorphisms of `Z`, complex points indexed by moduli points and a tangent condition, as listed in 8.2, and
+satisfy the congruence condition recalled below. Let `w` be a split place of `E` that is safe for `𝔑`: the place `u`
+of `K₀` below `w` contains `β₀ − b` for some `b ∈ ℤ` with `β₀ − b` coprime to its conjugate, `𝔑 ∉ w`, and `𝔑` lies
+in no place above `ū`. Let `q = q_w = p^f`, `κ : R → k_w = 𝔽_q` a homomorphism onto `k_w` extending the reduction
+`𝓞_E → k_w`, and `i` a level with `g_A ∈ s_i` for every subspace `A ⊂ k_wⁿ`, where `r_A = dim A` and
+`g_A = c_w^{−r_A}·j_w(γ_Aᵀ) ∈ GU⁺` (8.1) for an element `γ_A` of `GL_n(𝒪_w)·diag(ϖ_w1_{r_A}, 1)·GL_n(𝒪_w)` whose
+reduction modulo `w` has kernel `A`. By the congruence condition of the model, for every field `k` of
+characteristic `p` and every `x ∈ W_i(k)` whose structure map `R → k` kills `ker κ`, the formal sum
+`Σ_A (−1)^{r_A} q^{r_A(r_A−1)/2}·[p_{g_A}(x)∘Frob^{(|n|−r_A)f}]` of points of `Z(k)` is zero, `Frob` being the map
+`y ↦ y^p` of `k`. Write `W_{i,q}`, `Z_q` for the fibres over `𝔽_q`, `p_{g,q}` for the induced morphisms, `F` for the
+`q`-power Frobenius endomorphism of `Z_q`, `[W_{i,q}]` for the fundamental cycle, and `(·)_*` for the push-forward of
+cycles along proper morphisms of schemes of finite type over `𝔽_q` (an integral closed subscheme goes to its image
+times the degree of the map onto it, or to `0` if the dimension drops).
+(a) For every morphism `c : W_{i,q} → Y` to a separated `𝔽_q`-scheme of finite type,
+`Σ_A (−1)^{r_A} q^{r_A(r_A−1)/2}·(c, F^{|n|−r_A}∘p_{g_A,q})_*[W_{i,q}] = 0` in the group of cycles of `Y × Z_q`.
+(b) With `T_j = Σ_{dim A = j} (π_i, p_{g_A})_*[W_{i,q}]`, a cycle on `Z_q × Z_q`,
+`Σ_{j=0}^{|n|} (−1)^j q^{j(j−1)/2}·(1 × F^{|n|−j})_*T_j = 0`: the Hecke polynomial with the correspondences `T_j` in
+place of the eigenvalues, applied to `F`.
+
+Both identities follow from the pointwise relation, and no converse of (b) is asserted: (b) is (a) for the
+single morphism `c = π_i`, and an identity of the form of (a) for a single `c` records less in general than the
+pointwise relation; the identities of (a) for all `c` together are equivalent to the pointwise relation (10.7).
+The `T_j` are the cycles that the legs of the model define: a model is a structure given by a list of
+properties, not a model over `R` of a given variety, and no comparison of its legs with the Hecke
+correspondences of PELModuli §M1.13 is made (8.2).
+
+*Needs:* 8.2, 8.1; 10.7.
+
+### 10.14 The trace of a Hecke operator on algebraic modular forms of definite unitary groups
+
+*Origin:* particular to this roadmap: the definite forms of 9.3, described through 10.9 by spaces of functions on
+definite unitary groups, with the action of the double-coset ring (10.5) and the trace of 9.3 (d).
+
+*Proof route:* (a) is 10.9 (a), (b) with the remark that follows them, `𝓑_def` being finite by 9.3 (c). By 10.5,
+every `T ∈ 𝕋` is the image `Σ_D f_a(D)·D` of some `a ∈ 𝓗(𝔑)`, whose coset function is then `f_T`, and acts on
+`K`-invariants as `a` does; so 9.3 (d) for `a` gives (b), and 10.6 gives the sufficient condition for neatness.
+
+Let `E` be a CM field with at least two infinite places, a CM type `Φ` and a base place `v₀`, `n ≥ 1`, `𝔑 ≠ 0` in
+`𝓞_E`, and `ξ` a representation of `GL_n(E)` on a vector space `W` over a field. Let `GU ⊂ GL_n(𝔸_f)` be the group of
+finite adelic points of the unitary similitude group of the standard hermitian form `zᴴy` with multiplier in
+`ℚ_{>0}·Ẑ^×`, that is of the `g` with `c·gᴴg ∈ Ẑ^×·1` for a rational `c > 0`; `GU⁺` the monoid of its elements `g`
+with `g^{−1} ∈ M_n(Ô)`; `K = GU ∩ {g ∈ GL_n(Ô) : g ≡ 1 mod 𝔑}`; and `𝕋` the double-coset ring of the Hecke pair
+`(GU⁺, K)` over the field of `W`. A *frame* for `β ∈ M_n(E)` is an `x ∈ GL_n(𝔸_f)` with `xᴴβx ∈ Ẑ^×·1`. Let `𝓓` be
+the space of the functions `φ : GL_n(𝔸_f) → W` with `φ(yx) = ξ(y)φ(x)` for `y ∈ GL_n(E)`, `φ(xκ) = φ(x)` for
+`κ ∈ K`, and `φ(x) = 0` unless `x` is a frame for some matrix that is positive definite at every infinite place;
+`𝕋` acts on `𝓓` through right translation, `KgK = ⊔_i b_iK` sending `φ` to `x ↦ Σ_i φ(xb_i)`
+(AutomorphicFormsOnReductiveGroups §0.6). Let `𝓑_def` be a set of representatives, for `β ~ zᴴβz` (`z ∈ GL_n(E)`),
+of the matrices of `M_n(E)` that are positive definite at every infinite place and have a frame; it is finite. For
+`β ∈ 𝓑_def` fix a frame `x_β`; let `U(β)` be the unitary group of `(Eⁿ, zᴴβy)` over `E⁺`,
+`U_β = {z ∈ GL_n(E) : zᴴβz = β}` its rational points, `U_β(𝔸_f) = {u ∈ GL_n(𝔸_f) : uᴴβu = β}` its finite adelic
+points, `G_β¹(𝔸_f) = {h ∈ GL_n(𝔸_f) : hᴴβh ∈ Ẑ^×·β}` and `K_β = x_βKx_β^{−1}`.
+(a) `φ ↦ (h ↦ φ(hx_β))_β` is a linear bijection from `𝓓` onto `⊕_{β ∈ 𝓑_def} M_β`, where `M_β` is the space of the
+`ψ : G_β¹(𝔸_f) → W` with `ψ(uhκ) = ξ(u)ψ(h)` for `u ∈ U_β` and `κ ∈ K_β`. For representatives `h_1, …, h_s` of the
+finite set `U_β(𝔸_f)\G_β¹(𝔸_f)/K_β`, `ψ ↦ (u ↦ ψ(uh_j))_j` identifies `M_β` with the direct sum over `j` of the
+spaces of functions `F : U_β(𝔸_f) → W` with `F(γuκ) = ξ(γ)F(u)` for `γ ∈ U_β` and `κ ∈ U_β(𝔸_f) ∩ h_jK_βh_j^{−1}`;
+when the restriction of `ξ` to `U_β` is given by an algebraic representation of `U(β)`, these are the algebraic
+modular forms of the rational coefficient model of AutomorphicFormsOnReductiveGroups §7.4 for `U(β)` at these levels.
+Right translation by `g ∈ GU⁺`, with `c·gᴴg ∈ Ẑ^×·1`, carries the summand of `β` into the summand of the class of
+`c^{−1}β`, which is the summand of `β` exactly when `zᴴβz = cβ` for some `z ∈ GL_n(E)`.
+(b) Let `W` be finite-dimensional and `𝔑` neat: every `y ∈ GL_n(E)` with `x^{−1}yx ∈ K` and
+`Φ_{v₀}(y)SΦ_{v₀}(y)^{−1} = S` for a signed frame `(x, S)` is `1`, a *signed frame* being a frame `x` for some
+`β ∈ M_n(E)` with `Φ_v(β)` positive definite for every infinite `v ≠ v₀`, with a complex matrix `S` for which
+`Φ_{v₀}(β)S` is positive definite (8.1, 3.1). This holds if, for one matrix `β` with a signed frame
+`(x, S)` in which `S` is a reflection (a matrix `uwᵀ − 1` with `wᵀu = 2`), the open compact subgroup
+`x·K·x^{−1}` of the group `G_β(𝔸_f) = {g ∈ GL_n(𝔸_f) : gᴴβg ∈ ℚ_{>0}·Ẑ^×·β}` of 10.1 (c) is neat in
+the sense of PELModuli §M2.2, with no excluded primes and for the faithful representation on `xÔⁿ`
+and the multiplier (10.6). Then `𝓓` is finite-dimensional, and the trace on `𝓓`
+of `T = Σ_D c_D·D ∈ 𝕋` is `Σ_j Σ_{y ∈ GL_n(E)} f_T(x_j^{−1}yx_j)·tr ξ(y)`, where `f_T` is `c_D` on each double coset
+`D ⊂ GU⁺` and `0` off them, and the `x_j` represent the finitely many double cosets in `GL_n(E)\GL_n(𝔸_f)/K` of
+frames for matrices positive definite at every infinite place.
+
+(a) is a linear bijection and (b) a trace formula for the action of `𝕋`, whose operators need not preserve the
+summands of (a): for the elements `g_A` of 8.1, which give the Hecke elements `τ_{w,j}` at the safe split places
+`w`, `c` is a power of `q_w`. The summands are identified with direct sums of spaces of algebraic modular forms on
+the `U(β)` only when `ξ` restricts to algebraic representations of them, as for the coefficients of 9.6 (b) when
+`β = 1`; and neatness of `𝔑` in (b) is that of 8.1, which neatness of `x·K·x^{−1}` in the sense of PELModuli §M2.2
+implies, the converse not being asserted (10.6).
+
+*Needs:* 9.3, 3.1, 8.1; 10.1, 10.5, 10.6, 10.9; AutomorphicFormsOnReductiveGroups §0.6 (Hecke
+operators on invariants), §7.4 (Algebraic modular forms with their actual coefficient action);
+PELModuli §M2.2 (Neat open compact subgroups).
+
+### 10.15 Hecke operators on the étale cohomology of the base of a model
+
+*Origin:* particular to this roadmap: the action of the Hecke elements of 8.1 through the legs of a model (8.2) on
+ℓ-adic étale cohomology, through 10.10 (a).
+
+*Proof route:* by 10.10 (a), the functor `Y ↦ H^k_ét(Y_Ω, ℚ_ℓ)` satisfies the descent hypothesis of 8.2 at every
+level, CohomologyOfFunctorsOnTestRings §3.5 (b) for the Galois coverings `π_i` being carried through the
+identification of CohomologyOfFunctorsOnTestRings §8.3; so 8.2 gives the operators of (b), which are determined by
+their identity because `π_{I(w)}^*` is injective, and which commute with `Gal(Ω/E)` because its elements commute with
+all pull-backs.
+
+Let `ℓ` be a prime, `E` a CM field with at least two infinite places, a CM type `Φ` and a base place `v₀`, containing
+`K₀ = ℚ(√−d₀)` with `d₀ ≡ 3 (mod 4)`, and `β₀ = (1 + √−d₀)/2`; let `Ω` be an algebraic closure of `ℚ` containing
+`E`, `R ⊂ E` a Noetherian `𝓞_E`-subalgebra, `n` a finite set, `𝔑 ≠ 0` in `𝓞_E` and `ν ∈ ℕ`. Let `𝓜` be a model over
+`R` for `n`, `d₀`, `𝔑`, `ν` in the sense of 8.2: an `R`-scheme `Z`, its base, smooth and proper over `R`, and for each
+level `i` (a finite set of pairs `(𝔞, g)` with `𝔞 ≠ 0` in `𝓞_E` and `g ∈ GU⁺`) a reduced `R`-scheme `W_i` with a
+projective embedding over `R`, morphisms `p_g : W_i → Z`, the legs, for the cosets `gK(𝔑)` of a set
+`s_i ⊂ GL_n(𝔸_f)` containing `1`, and a finite group `Δ_i` acting on `W_i` over `Z` such that `π_i = p_1` is
+surjective and `Δ_i` acts simply transitively on the fibres of `π_i` on points with values in fields of
+characteristic `0`; these carry the further structure and properties listed in 8.2. For a split place `w` of `E` that
+is safe for `𝔑` (the place `u` of `K₀` below `w` contains `β₀ − b` for some `b ∈ ℤ` with `β₀ − b` coprime to its
+conjugate, `𝔑 ∉ w`, and `𝔑` lies in no place above `ū`) let, for each subspace `A ⊂ k_wⁿ`,
+`g_A = c_w^{−dim A}·j_w(γ_Aᵀ) ∈ GU⁺` be the element of 8.1, `γ_A ∈ GL_n(𝒪_w)·diag(ϖ_w1_{dim A}, 1)·GL_n(𝒪_w)` having
+reduction modulo `w` of kernel `A`, and let `I(w)` be a level with `g_A ∈ s_{I(w)}` for every `A`. For proper
+`R`-schemes `Y` let `H^k_ét(Y_Ω, ℚ_ℓ)` be the ℓ-adic étale cohomology of EtaleCohomologyFoundations §F.4.5, with the
+continuous action of `Gal(Ω/E)` of EtaleCohomologyFoundations §F.4.6 by pull-back.
+(a) For every level `i` and every `k`, the pull-back `π_i^* : H^k_ét(Z_Ω, ℚ_ℓ) → H^k_ét(W_{i,Ω}, ℚ_ℓ)` is injective,
+and its image contains the `Δ_i`-invariants.
+(b) For every `k` there are endomorphisms `t(w, j)` of `H^k_ét(Z_Ω, ℚ_ℓ)`, for safe split `w` and `j ∈ ℕ`, with
+`π_{I(w)}^*∘t(w, j) = Σ_{dim A = j} p_{g_A}^*`. They are determined by this identity, commute with one another, and
+commute with the action of `Gal(Ω/E)`.
+
+The `t(w, j)` are the operators that the legs of a model define on its base, and a model is a structure given by a
+list of properties, not a model over `R` of a given variety; no comparison of its legs with the Hecke correspondences
+that PELModuli §M1.13 defines on the rational moduli problem is made (8.2).
+
+*Needs:* 8.2, 8.1; 10.10; CohomologyOfFunctorsOnTestRings §3.5 (transfer for Galois coverings);
+CohomologyOfFunctorsOnTestRings §8.3 (`ℓ`-adic cohomology and `ℓ`-adic étale cohomology); EtaleCohomologyFoundations
+§F.4.5 (Rational realization and finite-dimensional cohomology), §F.4.6 (Continuous actions and finite-level
+operation comparison).
+
+### 10.16 Frobenius relations and unramified ℓ-adic étale cohomology
+
+*Origin:* particular to this roadmap: 9.1 (a), (b) stated on ℓ-adic étale cohomology through 10.10 (b); (a) below is
+the theorem that smooth proper reduction makes ℓ-adic cohomology unramified (9.1, Origin).
+
+*Proof route:* 9.1 (b) and 9.1 (a), carried to étale cohomology by the identifications `ι_Y`, `ι_W` of 10.10, which
+are natural for the `u_i` and compatible with `Γ`; this is 10.10 (b).
+
+Let `ℓ` be a prime, `Ω` an algebraic closure of `ℚ`, `R` a Noetherian ring with a map `R → Ω`, `Γ` a group acting on
+`Ω` by `R`-algebra automorphisms, and `A` a valuation ring of `Ω`, that is a valuation ring `A ⊂ Ω` with fraction
+field `Ω`, containing the image of `R`, with a prime `p` in its maximal ideal and `ℓ` a unit in `A`; let `𝔭` be the
+preimage in `R` of the maximal ideal of `A`. Let `W`, `Y` be proper `R`-schemes, `Y` smooth of relative dimension `d`
+over `R`, and `Hⁿ_ét(Y_Ω, ℚ_ℓ)` the ℓ-adic étale cohomology of EtaleCohomologyFoundations §F.4.5, on which `Γ` acts by
+pull-back along the automorphisms of `Y_Ω` that it induces.
+(a) The inertia group of `A` in `Γ` acts trivially on `Hⁿ_ét(Y_Ω, ℚ_ℓ)` for every `n`.
+(b) Let `g ∈ Γ` stabilise `A` and act as `x ↦ x^{p^f}` modulo its maximal ideal, and let `u_i : W → Y` (`i` in a
+finite set), `m_i ∈ ℤ` and `e_i ∈ ℕ` be such that, for every field `k` of characteristic `p` and every `x ∈ W(k)`
+whose structure map `R → k` kills `𝔭`, the formal sum `Σ_i m_i·[u_i(x)∘Frob^{e_i f}]` of points of `Y(k)` is zero,
+`Frob` being the map `y ↦ y^p` of `k`. Then `Σ_i m_i·u_i^*(g^{−e_i}z) = 0` in `Hⁿ_ét(W_Ω, ℚ_ℓ)` for every `n` and
+every `z ∈ Hⁿ_ét(Y_Ω, ℚ_ℓ)`.
+
+Both parts are stated for proper `W` and `Y` over a Noetherian ring, the schemes for which 10.10 identifies the
+cohomology of 9.1 with ℓ-adic étale cohomology through CohomologyOfFunctorsOnTestRings §8.3. The hypothesis of (b)
+is a condition at each point, the congruence relation of 8.2 with Frobenius exponents `e_i f` modulo `𝔭`.
+
+*Needs:* 9.1; 10.10; CohomologyOfFunctorsOnTestRings §8.3 (`ℓ`-adic cohomology and `ℓ`-adic étale cohomology);
+EtaleCohomologyFoundations §F.4.5 (Rational realization and finite-dimensional cohomology).
+
+### 10.17 The eigenquotient of the étale cohomology of the base of a model
+
+*Origin:* particular to this roadmap: the representation of 9.8 taken in the ℓ-adic étale cohomology of the base of a
+model (10.12 (a)), with its local properties at the places over `ℓ` in Fontaine's terms (10.11).
+
+*Proof route:* by 10.12 (a), `ρ_ét` is isomorphic, through the identification `ι_Z` of 10.10 (a) and the universal
+property of 9.7, to the eigenquotient of the `V^k(Z)` for which the argument given under 9.8, through 9.1, 9.5 (c)
+and 9.7, gives (a)–(c) of 9.8. 10.11 (a)–(c) state these conditions at the places over `ℓ` in Fontaine's terms, and
+10.6 gives the sufficient condition for neatness.
+
+Let `E` be a CM field with at least two infinite places, a CM type `Φ` and a base place `v₀`, containing
+`K₀ = ℚ(√−d₀)` with `d₀ ≡ 3 (mod 4)`, and `β₀ = (1 + √−d₀)/2`; let `Ω` be an algebraic closure of `ℚ` containing `E`,
+`a ≥ 1`, `n = {1, …, a}`, `ν ∈ ℕ`, and `𝔑 ≠ 0` in `𝓞_E`, neat in the sense of 8.1: every `y ∈ GL_n(E)` with
+`x^{−1}yx ∈ K(𝔑)` and `Φ_{v₀}(y)SΦ_{v₀}(y)^{−1} = S` for a signed frame `(x, S)` (3.1) is `1`; this
+holds if, for one matrix `β` with a signed frame `(x, S)` in which `S` is a reflection (3.1), the
+open compact subgroup `x·K(𝔑)·x^{−1}` of the group `G_β(𝔸_f) = {g ∈ GL_n(𝔸_f) : gᴴβg ∈ ℚ_{>0}·Ẑ^×·β}`
+of 10.1 (c) is neat in the sense of PELModuli §M2.2, with no excluded primes and for the faithful
+representation on `xÔⁿ` and the multiplier (10.6). A finite place `w` of `E` is *safe* for
+`𝔑` if the place `u` of `K₀` below it contains `β₀ − b` for some `b ∈ ℤ` with `β₀ − b` coprime to its conjugate,
+`𝔑 ∉ w`, and `𝔑` lies in no place above `ū`; `q_w = #k_w`. Let `R = M^{−1}𝓞_E` for a multiplicative set `M ⊂ 𝓞_E`
+meeting no safe place, and `Z` the base of a model over `R` for `n`, `d₀`, `𝔑`, `ν` in the sense of 8.2: a smooth
+proper `R`-scheme, of relative dimension `d`, with reduced `R`-schemes `W_i` with projective embeddings over `R`,
+indexed by levels, legs `p_g : W_i → Z` for the cosets `gK(𝔑)` of sets `s_i ⊂ GL_n(𝔸_f)` containing
+`1`, Galois coverings `π_i = p_1` with finite deck groups `Δ_i`, endomorphisms `m_α` of `Z` for
+`α ∈ 𝓞_E^ν` and complex points of the `W_i` indexed by moduli points, subject to the compatibilities,
+the tangent condition and the congruence condition listed in 8.2. Let `ℓ` be a prime and
+`t(w, j)`, for safe split `w` and `j ∈ ℕ`, the commuting `Gal(Ω/E)`-equivariant endomorphisms of the ℓ-adic étale
+cohomology `H^k_ét(Z_Ω, ℚ_ℓ)` (EtaleCohomologyFoundations §§F.4.5, F.4.6) that the legs define (10.10 (a)):
+`π_{I(w)}^*∘t(w, j)` is the sum of the pull-backs along the legs `p_g`, `g` running over the elements `g_A ∈ GU⁺` of
+8.1 attached to the `j`-dimensional subspaces of `k_wⁿ`, for a level `I(w)` with all `g_A ∈ s_{I(w)}`. Let
+`ι_ℓ : ℂ → ℚ̄_ℓ` be an isomorphism, `θ(w, j) ∈ ℂ` for safe split `w` and `j ∈ ℕ`, and `J` a set of integers `h ≥ 0`
+in each of which `θ` occurs for `ν` in the sense of 9.5: for every finite combination `p = Σ_L c_L τ_L` of words `τ_L`
+in the Hecke elements `τ_{w,j} = Σ_{dim A = j} [g_A]` of 8.1 with `Σ_L c_L Π_{(w,j) ∈ L} θ(w, j) = 1`, some `b·p`
+with `b` in the Hecke algebra `𝓗(𝔑)` of 8.1 is not `h`-null (9.5), `h`-nullity being a condition on the sums of the
+marked count terms (9.3) weighted by the coefficients of `X^h` of the local terms (8.1). For a safe `w` let
+`P_w(X) = Σ_{j=0}^{a} (−1)^j q_w^{j(j−1)/2} ι_ℓθ(w, j) X^{a−j}`, and let `ρ_ét` be the largest quotient of
+`ℚ̄_ℓ ⊗ ⊕_{k=0}^{2d} H^k_ét(Z_Ω, ℚ_ℓ)` on which each `t(w, j)` acts by `ι_ℓθ(w, j)`, with its action of `Gal(Ω/E)`.
+Then `ρ_ét` is a continuous representation of `Gal(Ω/E)` on a finite-dimensional `ℚ̄_ℓ`-vector space, possibly `0`,
+the scalar extension of a representation `ρ_L` of `Gal(Ω/E)` on an `L`-vector space for a finite extension
+`L ⊂ ℚ̄_ℓ` of `ℚ_ℓ`, and at every place `A` of `Ω` over a safe place `w`:
+(a) if `ℓ` is a unit at `A`, the inertia group of `A` acts trivially on `ρ_ét`, and `P_w` kills every geometric
+Frobenius of norm `q_w` at `A`;
+(b) if `A` lies over `ℓ`, with decomposition group `D_A`, identified through `A` with the absolute Galois group of the
+completion `E_w`, `E_{w,0}` the maximal unramified subfield of `E_w` and `f_w = [E_{w,0} : ℚ_ℓ]`, so that
+`q_w = ℓ^{f_w}`: `ρ_L|_{D_A}` is crystalline in Fontaine's sense, that is `D_cris = (B_cris ⊗_{ℚ_ℓ} ρ_L)^{D_A}` has
+dimension `dim_{ℚ_ℓ} ρ_L` over `E_{w,0}`, and `P_w(φ^{f_w}) = 0` on `D_cris ⊗_L ℚ̄_ℓ`, `φ^{f_w}` being the
+`E_{w,0}`-linear power of the crystalline Frobenius;
+(c) if `A` lies over `ℓ`: for every embedding `e : Ω → ℚ̄_ℓ` under which the valuation ring of `ℚ̄_ℓ` pulls back to
+`A`, with the open embedding `j : D_A → Gal(ℚ̄_ℓ/ℚ_ℓ)` for which `j(s)∘e = e∘s` (a local datum at `A`,
+GaloisRepresentationsOfUnitaryEigenforms §1.3), every `g ∈ Gal(ℚ̄_ℓ/ℚ_ℓ)` with `ι_ℓ^{−1}∘g^{−1}∘e|_E = Φ_{v₀}`,
+and every `h ∈ J`, `ℂ_ℓ(−h)` occurs in `W_γ = ℂ_ℓ ⊗_{L,γ} ρ_L`, `γ = g|_L`, on which the open subgroup `D_γ` of the
+`s ∈ D_A` for which `j(s)` fixes `γ(L)` pointwise acts semilinearly by `j(s) ⊗ ρ_L(s)`; that is, `h` is a
+Hodge–Tate weight of `ρ_L|_{D_A}` at the embedding `γ` of its coefficients, the cyclotomic character having weight
+`−1`.
+
+The conclusion records annihilations and occurrences only: `ρ_ét` is determined as this quotient, but neither its
+dimension, nor its semisimplicity, nor its characteristic polynomials are determined, and it may be `0` when `J` is
+empty. A representation attached to `θ` in the usual sense with the weights `J` has the properties (a)–(c) of 9.8
+(10.12 (b)), but `ρ_ét` is not related here to such a representation, nor `θ` to the constituents of algebraic
+modular forms on a definite unitary group to which PotentialAutomorphyInfrastructurePartII §3.6 attaches
+representations (9.8). The hypotheses are the route's: a model is a structure given by a list of properties, not a
+model over `R` of a given variety (8.2); occurrence in weight `h` is a condition on counts of fixed points through
+their local terms, not the occurrence of `θ` in a cohomology group (9.5); and neatness of `𝔑` is that of 8.1, which
+neatness in the sense of PELModuli §M2.2 implies, the converse not being asserted (10.6).
+
+*Needs:* 9.8, 3.1, 8.1, 8.2, 9.1, 9.3, 9.5, 9.7; 10.1, 10.6, 10.10, 10.11, 10.12; CohomologyOfFunctorsOnTestRings
+§§3.5, 7.5 (transfer, Woods Hole formula); CohomologyOfFunctorsOnTestRings §8.3 (`ℓ`-adic cohomology and `ℓ`-adic
+étale cohomology); PadicComparisonForFunctorCohomology §§6.5, 7.6 (Hodge–Tate weights, crystallinity, linear
+Frobenius); EtaleCohomologyFoundations §F.4.5 (Rational realization and finite-dimensional cohomology), §F.4.6
+(Continuous actions and finite-level operation comparison); CrystallineRepresentationsAndKisinModules §7.2
+(Crystalline representations), §7.3 (Hodge–Tate jumps), §7.4 (The linear Frobenius and the Weil–Deligne
+representation); ArithmeticGaloisRepresentations §1.5 (Descent from `ℚ̄_ℓ`); GaloisRepresentationsOfUnitaryEigenforms
+§§1.1, 1.3 (Hecke polynomials, local data, jumps); PELModuli §M2.2 (Neat open compact subgroups).
 
 ## What the library already provides
 
