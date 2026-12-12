@@ -107,7 +107,6 @@ sections = [
   "§1.3",
   "§1.4",
   "§1.5",
-  "§1.5a",
   "§1.6",
   "§1.7",
   "§2.1",
@@ -115,12 +114,10 @@ sections = [
   "§2.3",
   "§2.4",
   "§2.5",
-  "§2.6",
   "§3.1",
   "§3.2",
   "§3.3",
   "§3.4",
-  "§3.4a",
   "§3.5",
   "§3.6",
   "§3.7",
@@ -129,7 +126,6 @@ sections = [
   "§4.3",
   "§4.4",
   "§4.5",
-  "§4.5a",
   "§5.1",
 ]
 
@@ -480,7 +476,6 @@ sections = [
 name = "ArithmeticDirichletSeriesPartII"
 sections = [
   "§0.1",
-  "§0.1b",
 ]
 
 [[area]]
@@ -656,6 +651,7 @@ sections = [
   "§6.1",
   "§6.2",
   "§7.2",
+  "§A7.RegularL2",
   "§A7.CharactersAndUniqueness",
   "§A7.StandardDuals",
 ]
@@ -782,8 +778,6 @@ sections = [
   "§0.1",
   "§0.7",
   "§1.1",
-  "§3.1",
-  "§3.1a",
   "§7.1",
 ]
 
@@ -847,7 +841,6 @@ name = "ClassicalArithmeticCompletion"
 sections = [
   "§1.5",
   "§1.6",
-  "§3.59",
   "§7.4",
   "§7.10",
   "§7.21",
@@ -891,10 +884,8 @@ sections = [
   "§3.3",
   "§3.4",
   "§3.5",
-  "§3.5a",
   "§4.1",
   "§4.2",
-  "§4.2a",
   "§4.3",
   "§4.4",
   "§4.5",
@@ -1003,30 +994,6 @@ sections = [
   "§1.15",
   "§1.16",
   "§3.3",
-]
-
-[[area]]
-name = "DeligneLusztigTheory"
-sections = [
-  "§1.1",
-  "§1.2",
-  "§1.3",
-  "§1.4",
-  "§1.5",
-  "§1.6",
-  "§1.7",
-  "§1.8",
-  "§1.9",
-  "§1.10",
-  "§1.11",
-  "§2.1",
-  "§2.2",
-  "§2.4",
-  "§2.5",
-  "§2.6",
-  "§2.7",
-  "§2.8",
-  "§2.9",
 ]
 
 [[area]]
@@ -1228,6 +1195,12 @@ sections = [
 ]
 
 [[area]]
+name = "EndoscopicTransferAndUnitaryTraceComparison"
+sections = [
+  "§1.3",
+]
+
+[[area]]
 name = "EnhancedDerivedSheaves"
 sections = [
   "§E0.1",
@@ -1311,7 +1284,6 @@ sections = [
   "§F.4.3",
   "§F.4.4",
   "§F.4.5",
-  "§F.2.5a",
   "§F.4.6",
   "§F.10.2b",
   "§0.9",
@@ -1322,14 +1294,7 @@ sections = [
   "§F.7",
   "§F.10.3",
   "§F.10.4",
-  "§F.10.4a",
   "§F.10.5",
-]
-
-[[area]]
-name = "EtaleDualityAndPerverseSheaves"
-sections = [
-  "§7.6",
 ]
 
 [[area]]
@@ -1583,19 +1548,15 @@ sections = [
   "§2.1",
   "§2.1.2",
   "§2.2",
-  "§2.2.1",
-  "§2.2.2",
   "§2.2.3",
   "§2.2.4",
   "§2.2.5",
-  "§2.2.6",
   "§2.4",
   "§2.4.1",
   "§2.4.2",
   "§2.4.3",
   "§2.4.5",
   "§2.4.6",
-  "§2.4.7",
   "§2.5.2",
   "§2.5.3",
   "§2.5.4",
@@ -1605,28 +1566,23 @@ sections = [
   "§2.7.1",
   "§2.7.2",
   "§2.7.3",
-  "§2.7.4",
-  "§2.7.5",
-  "§2.7.6",
   "§2.9",
   "§2.9.1",
   "§2.9.2",
   "§2.9.3",
-  "§2.9.3a",
   "§2.9.4",
   "§2.9.5",
   "§2.9.6",
   "§2.9.7",
   "§2.9.8",
-  "§2.12.1",
-  "§2.12.2",
-  "§2.12.3",
-  "§2.12.4",
   "§3.1",
   "§3.1.3",
+  "§3.2",
   "§3.2.1",
   "§3.2.2",
   "§3.2.3",
+  "§3.2.4",
+  "§3.2.5",
   "§3.3",
   "§3.3.1",
   "§3.3.2",
@@ -2035,7 +1991,6 @@ sections = [
   "§1.2",
   "§1.3",
   "§1.4",
-  "§1.5",
   "§2.1",
   "§2.2",
   "§2.3",
@@ -2044,7 +1999,6 @@ sections = [
   "§2.4b",
   "§2.4c",
   "§2.5",
-  "§2.5a",
   "§2.6",
   "§2.6a",
   "§2.7",
@@ -2149,6 +2103,39 @@ sections = [
   "§F.6.3",
   "§F.6.4",
   "§F.0",
+]
+
+[[area]]
+name = "OperatorTheory"
+sections = [
+  "OperatorIdeals §OI-B29",
+  "PolarDecomposition §PD-A36",
+  "PolarDecomposition §PD-B24",
+]
+
+[[area]]
+name = "OptimalTransport"
+sections = [
+  "§0.1",
+  "§0.2",
+  "§0.3",
+  "§0.4",
+  "§0.5",
+  "§1.1",
+  "§1.2",
+  "§1.3",
+  "§1.4",
+  "§1.5",
+  "§1.6",
+  "§2.1",
+  "§2.2",
+  "§2.3",
+  "§2.4",
+  "§2.5",
+  "§2.6",
+  "§2.7",
+  "§2.8",
+  "§8.2",
 ]
 
 [[area]]
@@ -2440,14 +2427,6 @@ sections = [
 ]
 
 [[area]]
-name = "PotentialAutomorphyDworkMotivesPartII"
-sections = [
-  "§0.5",
-  "§0.6",
-  "§0.7",
-]
-
-[[area]]
 name = "ProfiniteCohomology"
 sections = [
   "§0.1",
@@ -2604,27 +2583,17 @@ sections = [
   "§7.2",
   "§7.3",
   "§7.4",
-  "§7.5",
   "§7C.1",
   "§7C.2",
   "§7C.3",
   "§7C.4",
   "§7C.5",
-  "§7C.6",
-  "§7a.1",
-  "§7a.2",
-  "§7a.3",
-  "§7b.1",
-  "§7c.1",
+  "Layer 7a",
+  "Layer 7b",
+  "Layer 7c",
   "Layer 7d",
   "Layer 7e",
   "Layer 7f",
-  "§7h.1",
-  "§7h.2",
-  "§7h.3",
-  "§7i.1",
-  "§7i.2",
-  "§7i.3",
   "§8.1",
   "§8.2",
   "§9A",
@@ -2646,7 +2615,7 @@ sections = [
   "§9B.8",
   "§9B.9",
   "§9C",
-  "§9D.1",
+  "Layer 9D",
   "Layer 9E",
   "§10A",
   "§10B",
@@ -2678,7 +2647,6 @@ sections = [
   "§RG2.3.3",
   "§RG2.3.4",
   "§RG2.3.5",
-  "§RG2.3.5a",
   "§RG2.3.6",
   "§RG2.3.7",
   "§RG2.3.8",
@@ -2793,7 +2761,6 @@ sections = [
   "CompactGroups §6.1",
   "CompactGroups §6.2",
   "CompactGroups §6.4",
-  "CompactGroupsPartII §2.1",
   "InductionRestriction §0.1",
   "InductionRestriction Layer 2.1",
   "InductionRestriction §2.1.1",
@@ -2809,7 +2776,6 @@ sections = [
   "InductionRestriction §5.2",
   "InductionRestriction §5.3",
   "InductionRestriction §6.1",
-  "InductionRestriction §6.2",
   "InductionRestriction §7.1",
   "InductionRestriction §7.2",
   "InductionRestriction §7.3",
@@ -3035,14 +3001,21 @@ sections = [
   "FiniteReductiveGroups §0.2",
   "FiniteReductiveGroups §0.3",
   "FiniteReductiveGroups §0.4",
+  "FiniteReductiveGroups §0.5",
   "FiniteReductiveGroups §1.0",
   "FiniteReductiveGroups §1.1",
+  "FiniteReductiveGroups §1.2",
+  "FiniteReductiveGroups §1.3",
   "FiniteReductiveGroups §1.4",
   "FiniteReductiveGroups §2.1",
   "FiniteReductiveGroups §2.2",
   "FiniteReductiveGroups §2.3",
   "FiniteReductiveGroups §2.4",
+  "FiniteReductiveGroups §2.6",
   "FiniteReductiveGroups §3.1",
+  "FiniteReductiveGroups §3.2",
+  "FiniteReductiveGroups §3.3",
+  "FiniteReductiveGroups §3.4",
   "FiniteReductiveGroups §4.1",
   "FiniteReductiveGroups §4.2",
   "FiniteReductiveGroups §4.3",
@@ -3050,11 +3023,14 @@ sections = [
   "FiniteReductiveGroups §4.5",
   "FiniteReductiveGroups §4.6",
   "FiniteReductiveGroups §4.7",
+  "FiniteReductiveGroups §4.8",
   "FiniteReductiveGroups §4.9",
+  "FiniteReductiveGroups §4.10",
   "FiniteReductiveGroups §4.11",
   "FiniteReductiveGroups §5.1",
   "FiniteReductiveGroups §5.2",
   "FiniteReductiveGroups §5.4",
+  "FiniteReductiveGroups §5.5",
   "FiniteReductiveGroups §5.6",
   "FiniteReductiveGroups §5.7",
   "HermitianFormsAndLattices §0.1",
@@ -3104,6 +3080,7 @@ sections = [
   "LengthBoundsInPadicFamilies §1.8b",
   "OrbitMeasuresOnAdelicGroups §2.6",
   "OrbitMeasuresOnAdelicGroups §3.4a",
+  "OrbitMeasuresOnAdelicGroups §4.1",
   "PositivityOfDirichletSeriesWithKernels §6.1",
   "PositivityOfDirichletSeriesWithKernels §6.3",
   "PositivityOfDirichletSeriesWithKernels §6.4",
@@ -3340,12 +3317,6 @@ sections = [
   "§2.22",
   "§2.22a",
   "§4.9",
-]
-
-[[area]]
-name = "SieveMethodsAndPrimePatterns"
-sections = [
-  "§0.10",
 ]
 
 [[area]]
@@ -3670,7 +3641,34 @@ sections = [
   "§V2.BorelCalculus",
   "§V2.RectangularL2",
   "§V2.NonmodularProjectionLattice",
-  "§V9.IntegrableDiscreteSeries",
+  "Layer 3",
+  "§V4.Core",
+  "§V4.PositivePredual",
+  "§V4.Normality",
+  "§V4.0",
+  "§V4.0.Fields",
+  "§V4.0.Multiplication",
+  "§V4.0.Decomposition",
+  "§V4.AbelianClassification",
+  "§V4.AbelianLocalizable",
+  "§V4.AbelianRepresentationMultiplicity",
+  "§V5.LatticeFinite",
+  "§V6.FullCornerType",
+  "§V6.LatticeTypes",
+  "§V7.StandardAmplifications",
+  "§V7.AmplificationTrace",
+  "§V7.Dimension",
+  "§V7.SumsAndCorners",
+  "§V7.CountableAndTypeI",
+  "§V7.Index",
+  "§V8.SubgroupCosets",
+  "§V8.GroupApplications",
+  "§V8.RegularL2",
+  "§V8.LCHRegularNormalBridge",
+  "§V8.CompactErgodicActions",
+  "§V8.DenseTranslations",
+  "§V8.BernoulliArbitraryDiscrete",
+  "Layer 9",
   "§V11.DoubleDualEmbedding",
   "§V11.UnitizationCharacters",
   "§V11.FourierUniqueness",
@@ -3717,11 +3715,12 @@ sections = [
   "§6.4a",
   "§6.5",
   "§7.1",
+  "§7.2",
   "§8.1",
   "§8.2",
   "§8.3",
   "§8.5",
   "§8.6",
   "§8.7",
-  "§9.1",
+  "Layer 9",
 ]
