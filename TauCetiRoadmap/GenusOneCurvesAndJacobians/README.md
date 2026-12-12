@@ -458,8 +458,8 @@ degree n ± 1. For the proof of the last item, the geometric invariants agree on
 and every non-singular model is properly equivalent to one over `K̄` (§1.4), where both sides
 transform with weights 4 and 6.
 
-*Needs:* §§0.2, 1.1–1.5; ArithmeticStatisticsPartII, projection of a plane cubic from a rational point
-(§1.7); Mathlib `WeierstrassCurve.VariableChange`, `IsPrincipalIdealRing`,
+*Needs:* §§0.2, 1.1–1.5; ArithmeticStatisticsPartII §1.7 (projection of a plane cubic from a rational
+point); Mathlib `WeierstrassCurve.VariableChange`, `IsPrincipalIdealRing`,
 `Matrix.SpecialLinearGroup`.
 
 ([CFS], Lemmas 3.9–3.10, p. 13, Lemma 3.13, p. 14, Lemmas 3.14–3.15, pp. 15–16, and the proofs of
@@ -647,7 +647,7 @@ The following are the specializations of §§2.4–2.5 used elsewhere; each is a
   quartic h the embedding `C_h → C_{Q^h}` of §1.6 induces `jacobian C_h ≅ jacobian C_{Q^h}`,
   compatible with `β_2`.
 
-*Needs:* §§1.6, 2.4; ArithmeticStatisticsPartII, soluble binary quartic forms (§1.5).
+*Needs:* §§1.6, 2.4; ArithmeticStatisticsPartII §1.5 (soluble binary quartic forms).
 
 ([We]; [Fi], Proposition 2.3, p. 4; [CFS], Theorem 2.8(iii), p. 6.)
 

@@ -59,9 +59,9 @@ Layer 4 specializes to two colours.
   drawing `x` from `dirichletMeasure a` and then drawing i.i.d. colours with Tau Ceti's
   `categoricalMeasure` of `x`: the bind of `dirichletMeasure a` with
   `x ↦ (categoricalMeasure (p x))^{⊗ℕ}`, where `p x = p₀.extendWeights (fun c => (x c).toNNReal)`
-  reads `x` as a simplex point and is `p₀` off the simplex. Dirichlet-almost every `x` lies in the
-  simplex, where `p x` has weights `x` (Tau Ceti `ae_extendWeights_dirichletMeasure`), so the
-  law does not depend on `p₀` (2.3).
+  reads `x` as a simplex point and is `p₀` when the weights `(x c).toNNReal` do not sum to `1`.
+  Dirichlet-almost every `x` lies in the simplex, where `p x` has weights `x` (Tau Ceti
+  `ae_extendWeights_dirichletMeasure`), so the law does not depend on `p₀` (2.3).
 - `drawFiltration X hX n` is `⨆ i < n, σ(X i)`, the σ-algebra of the draws strictly before
   time `n`; it is trivial at `n = 0`.
 - `urnProportion a X c n ω = (a c + S_n^c(ω)) / (A + n)` with `S_n^c(ω) = #{i < n | X i ω = c}`.
@@ -99,7 +99,8 @@ induction on `n` from `ascPochhammer_succ_eval`. Group the numerators by colour
 - `n = 0`: both sides are `1`.
 - Three colours, `a = (1, 1, 1)`, `w = (0, 1, 0)`: the product is `(1/3)·(1/4)·(2/5) = 1/30`, and
   `1⁽²⁾ · 1⁽¹⁾ · 1⁽⁰⁾ / 3⁽³⁾ = 2/60 = 1/30`.
-- One colour (`ι = Unit`): every factor is `(a + i)/(a + i) = 1` and both sides are `1`.
+- One colour (`ι = Unit`) with `a > 0`: every factor is `(a + i)/(a + i) = 1` and both sides are
+  `1`.
 - Both sides agree for three colours, all words of length at most `5` and all weight vectors with
   entries in `{0, 1, −1, 1/2, −3/2, 2, 5/3}`, including vectors with vanishing denominators.
 
@@ -338,9 +339,10 @@ Sources: Pemantle,
 - The hypothesis `0 < a c` is needed for the converse direction: if some `a c ≤ 0`, then
   `dirichletMeasure a = 0` (Tau Ceti `dirichletMeasure_eq_zero_of_invalid`), so
   `polyaUrnLaw p₀ a = 0`. This is the path law of the zero measure, for which `IsPolyaUrn` fails
-  at `n = 0`. A colour of weight `0` is excluded even though its word probabilities still define
-  a law (that colour is never drawn, and the probabilities of all words of each length sum to
-  `1`): its limit proportion would be `0`, which `dirichletMeasure` does not describe.
+  at `n = 0`. A colour of weight `0` is excluded even when the weights are nonnegative with
+  positive total, so that the word probabilities still define a law (that colour is never drawn,
+  and the probabilities of all words of each length sum to `1`): its limit proportion would be
+  `0`, which `dirichletMeasure` does not describe.
 - One colour: `dirichletMeasure a` is the Dirac mass at the only point of the simplex (Tau Ceti
   `dirichletMeasure_eq_dirac_of_card_eq_one`) and `polyaUrnLaw p₀ a` is the Dirac mass at the
   constant path.
