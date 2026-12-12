@@ -1534,7 +1534,11 @@ Let `K` be a global function field of characteristic `p` and `G` a smooth unipot
 Prove that the following are equivalent (Oes84, VI 2.1, p. 64): `G` has (W); `G(K_v)` is compact
 for some place `v`; `G(K_v)` is compact for every place `v`. Route: `K_v` is a nonarchimedean local
 field of characteristic `p` (GlobalFields §2.1). `K_v/K` is separable, so (W) over `K` and over
-`K_v` agree (6.3), and 9.1 applies. The separability of `K_v/K` is `gap:completion-separable`.
+`K_v` agree (6.3), and 9.1 applies. For the separability (Oes84, proof of VI 2.1): for every finite
+extension `L/K`, separable or not, `L ⊗_K K_v` is reduced (GlobalFields §1.6); the finitely
+generated `K`-subalgebras of an algebraic closure `K̄` are such fields `L`, so `K̄ ⊗_K K_v` is
+reduced, that is, `K_v` is geometrically reduced over `K`, which is equivalent to
+`Algebra.IsTranscendentalSeparable K K_v`.
 
 Oesterlé has two characteristic series whose quotients are commutative and killed by `p`. The
 first, of V 1.2 (p. 57), is descending and exists for every unipotent group: it is built from the
@@ -1547,8 +1551,10 @@ ReductiveGroups Layer 5 (4.1, 4.3), which is a different series: for `𝔾_a²` 
 `𝔾_a² ⊃ 1`, while a central series with quotients that are subgroups of `𝔾_a` has at least two
 steps.
 
-*Needs:* 6.3, 9.1; GlobalFields §2.1 (the local fields of a global field);
-`gap:completion-separable`.
+*Needs:* 6.3, 9.1; GlobalFields §2.1 (the local fields of a global field) and §1.6 (`L ⊗_K K_v`
+reduced for every finite `L/K`); Mathlib `IsReduced.tensorProduct_of_flat_of_forall_fg`,
+`Algebra.isGeometricallyReduced_field_iff`; Tau Ceti
+`TauCeti.isGeometricallyReduced_iff_isTranscendentalSeparable`.
 
 ### Examples
 
@@ -1557,7 +1563,7 @@ steps.
 ### Dependencies
 
 Layers 5–6; ReductiveGroupsPartII RG2.0.1–RG2.0.2; AnabelianGeometryAndNonabelianChabauty, Layer 2;
-GlobalFields §2.1; `gap:completion-separable`.
+GlobalFields §§1.6 and 2.1; Tau Ceti `TauCeti.isGeometricallyReduced_iff_isTranscendentalSeparable`.
 
 ## Downstream consumers
 
@@ -1636,6 +1642,12 @@ Prop. 5.10, Cor. 5.12–5.13, Prop. 5.14).
   Hopf algebra `k[T;T⁻¹]` of `𝔾_m`, in which `T` is group-like.
 - `Algebra.IsTranscendentalSeparable` (`Mathlib/FieldTheory/TranscendentalSeparable.lean`): every
   finitely generated subextension is separably generated; no MacLane criterion is supplied.
+- `Algebra.isGeometricallyReduced_field_iff`
+  (`Mathlib/RingTheory/Nilpotent/GeometricallyReduced.lean`): an algebra over a field `k` is
+  geometrically reduced exactly when its tensor product with an algebraic closure of `k` is reduced;
+  `IsReduced.tensorProduct_of_flat_of_forall_fg`
+  (`Mathlib/RingTheory/Flat/Basic.lean`): for `C` flat over `R`, `C ⊗_R A` is reduced when
+  `C ⊗_R B` is reduced for every finitely generated subalgebra `B` of `A`.
 - `PerfectField`, `IsNonarchimedeanLocalField` (`Mathlib/NumberTheory/LocalField/Basic.lean`), with
   `ValuativeRel` and `CompactSpace`.
 - `Algebra.FormallySmooth.exists_mkₐ_comp_eq_of_isAdicComplete`
@@ -1713,6 +1725,9 @@ Prop. 5.10, Cor. 5.12–5.13, Prop. 5.14).
   scheme over a separably closed field are dense. Applied to `X_(k_s)`, whose projection to a smooth
   `k`-scheme `X` is surjective, it makes `X(k_s)` dense in `X`, so that a nonempty smooth `k`-scheme
   has a `k_s`-point.
+- `TauCeti.isGeometricallyReduced_iff_isTranscendentalSeparable`
+  (`TauCeti/FieldTheory/Separable/GeometricallyReduced.lean`): a field extension `K/k` is
+  geometrically reduced exactly when it is `Algebra.IsTranscendentalSeparable`.
 
 ### From TauCetiRoadmap.ReductiveGroups
 
@@ -1775,10 +1790,8 @@ natural and compatible with base change, with `V_G ∘ F_G = p` and `F_G ∘ V_G
 §2.1: at a nonarchimedean place `v` of a global field `K`, the completion `K_v` is a
 `IsNonarchimedeanLocalField` and `K` is dense in it.
 
-What GlobalFields must provide (gap:completion-separable): for a global function field `K` and a
-place `v`, the completion `K_v` is a separable extension of `K` in the sense of
-`Algebra.IsTranscendentalSeparable` (Oes84, proof of VI 2.1, through MacLane's criterion). Section:
-§2.1.
+§1.6: for a global field `K`, a finite extension `L/K`, separable or not, and every place `v` of
+`K`, `L ⊗_K K_v` is reduced.
 
 ### From TauCetiRoadmap.AnabelianGeometryAndNonabelianChabauty
 
