@@ -1250,6 +1250,26 @@ For types (B) and (C): `ρ̄` modular gives `(α)` and `(β)` over every soluble
 
 *Needs:* ClassicalSerreModularity §I.2, `I.2/classical-modularity-lifting`; §7.10; §5.11; §5.5; §5.4; §5.3; §1.8; §1.6; AutomorphicGaloisRepresentations §§4.5–4.9; GL2AutomorphicRepresentationsAndTransfer §§R17.4.1–R17.4.11, R17.6.19.
 
+### 5.19 Breuil–Diamond weight-two lifting over totally real fields
+
+Let p>2, F totally real and `ρ:G_{F,S}→GL₂(E)` continuous, with `det ρ = ψε` for a finite-order character ψ, and potentially semistable with Hodge–Tate weights `{0,1}` for every embedding at every v|p. Suppose `ρ̄` is the residual representation of a cuspidal Hilbert eigenform of some weight with all `k_τ≥2`, and `ρ̄|G_{F(ζ_p)}` is absolutely irreducible; when `p=5` suppose also that (a) the image of `ρ̄(G_{F(ζ₅)})` in `PGL₂(𝔽̄₅)` is not isomorphic to `PSL₂(𝔽₅)`, or (b) `ρ̄` is the extension of scalars of a representation `ρ̄₀:G_F→GL₂(𝔽₅)` with `det ρ̄₀ = ω`. Then `ρ` is modular, attached to a Hilbert eigenform of parallel weight two.
+
+No condition relates `ρ` above p to the residual witness: at each v|p, `ρ` may be potentially ordinary or not, potentially crystalline or of nonzero monodromy, and the residue field is arbitrary. The potentially Barsotti–Tate, matched-ordinarity and residue-field hypotheses of §§5.7 and 5.10 are not needed.
+
+This is the last assertion of Breuil–Diamond's Théorème 3.2.2, applied to the local data of `ρ` itself: S the places above p and those where `ρ` ramifies, T the places above p where `ρ` is potentially ordinary, and at each `v∈S` the Weil–Deligne type of `ρ|G_{F_v}` with the local lift `ρ|G_{F_v}`; their conditions (i)–(v) then hold, the one-dimensional subrepresentations of (iv) being those at the potentially ordinary places and at the places away from p of nonzero monodromy. The first assertion of that theorem gives a modular lift of `ρ̄` with the same local properties. Its proof works over a solvable totally real extension of even degree, linearly disjoint from the field cut out by `ρ̄` and `μ_p`, over which every type is trivial on inertia (§5.3), and combines prescribed-type and ordinary modular lifts with quaternionic level raising at the places above p of nonzero monodromy. Patching on the local components of `ρ` (§5.6), potentially ordinary exactly above T and of the form `μ(ε ∗; 0 1)` for a character μ where the monodromy is nonzero, then makes every point on them modular, and modularity descends (§5.3).
+
+Alternative (b) is Freitas–Le Hung–Siksek's. The five-adic hypothesis of Breuil–Diamond serves only to find Taylor–Wiles places: it excludes that the projective kernel field `K₀` of `ρ̄` has `Gal(K₀/F) ≅ PSL₂(𝔽₅)` with `ζ₅∈K₀`. Under (b) the projective image lies in `PGL₂(𝔽₅) ≅ S₅`, and its composite with `PGL₂(𝔽₅)→𝔽₅^×/(𝔽₅^×)²` is `det ρ̄₀ = ω` modulo squares, the character of `F(√5)/F`. A projective image isomorphic to `PSL₂(𝔽₅)` is the kernel of that map, so it forces `√5∈F`; then `Gal(F(ζ₅)/F)` has order two, since `ζ₅∉F`, and `ζ₅∈K₀` would make it a quotient of the simple group `A₅`.
+
+**Checks.**
+
+- An elliptic curve over F with potentially multiplicative reduction at some v|p: its p-adic Tate module has nonzero monodromy at v, so it is not potentially Barsotti–Tate and lies outside §§5.7 and 5.10, but inside this statement.
+- At `p=5`, the Tate module of an elliptic curve E over F with `ρ̄(G_F)=GL₂(𝔽₅)`: since `det ρ̄ = ω`, the image of `G_{F(ζ₅)}` is `SL₂(𝔽₅)`, whose projective image is `PSL₂(𝔽₅)`, so (a) fails; (b) holds with `ρ̄₀` the action on `E[5]`, of determinant ω by the Weil pairing.
+- The square class of `det ρ̄` alone does not control the projective image over a larger field: in `𝔽₂₅` with `a²=3` the matrix `C = a·[[0,2],[1,0]]` has determinant `4`, a square in `𝔽₅`, while its class in `PGL₂(𝔽₅)` is that of `[[0,2],[1,0]]`, of nonsquare determinant `3`. This is why (b) asks for an `𝔽₅`-model.
+
+([Breuil–Diamond](<https://arxiv.org/pdf/1208.5367v3>) Théorème 3.2.2, pp. 36–37; [FLHS](<https://arxiv.org/pdf/1310.7088v4>) §2, pp. 5–6.)
+
+*Needs:* §5.3; §5.6; SerreWeightAndLevelOptimisation §6.9; LocalGaloisDeformationRings §§3.4 and 3.9 (potentially semistable rings of fixed type and their generic fibres); LocalGaloisDeformationRings Layer 4; LocalGaloisDeformationRings §8.8.
+
 ### Examples
 
 The p-adic Tate module of an elliptic curve over `ℚ` with good ordinary reduction at `p ≥ 3` and modular, cyclotomically irreducible mod-p representation is a type (A) point of weight 2 (§5.4). For `k = p + 1` with `k(ρ̄) = 2` and `ρ` nonordinary, the residual local representation is an unramified twist of `Ind ω₂^p≅Ind ω₂`, irreducible of Serre weight 2; this is the nonordinary endpoint of branch (i) of §5.18, imported from ClassicalSerreModularity. A different-component point (a potentially Barsotti–Tate lift whose local component carries no modular point) is not covered by §5.6.
@@ -2722,6 +2742,8 @@ Layers 7, 8, 9, 10, 11 of this roadmap; ArithmeticGaloisRepresentations (Layer 1
 
 PotentialModularityAndCompatibleSystems uses the `α/β` predicates (§1.2, §1.3), the minimal-level and patching layers (Layers 1–4), the Khare–Wintenberger theorems over totally real fields (§5.4, §6.15) and over `ℚ` (§5.18, §6.16) and the transfer statements (Layer 12). Its §2.16 uses Clozel–Harris–Taylor's Lemma 4.1.2, which is ClassicalSerreModularity `I.0/soluble-totally-real-base-change` (`soluble_prescribed_completions` there) and which §1.7 imports; consumers cite that target. Its uses of §12.3, including the Pan alternatives of its §§13.2–13.3, assume the applicable LL1–LL3 and CC1–CC5; its Khare–Wintenberger alternatives carry none of them. Its modern applications require the branch’s LL/CC hypotheses, in addition to the checks of §8.9; the dyadic family alternative requires a cuspidal residual modularity witness. These conditional exports supply a conditional version of an application unless those hypotheses are separately proved. ClassicalSerreModularity §I.1 is also the upstream standalone ordinary supplier. ModularityAndLanglandsExtensions uses the lifting theorems of Layers 5 and 6. SerreModularityByCompatibleSystems uses §§7.7, 8.8–8.9, 9.3, 10.15 and 12.1–12.5, with the hypotheses LL1–LL3 and CC1–CC5 discharged there, in its proof of Serre's conjecture.
 
+EllipticCurveModularityTotallyReal uses §5.19 in its §2.2, for two-dimensional summands of the cohomology of abelian varieties over totally real fields.
+
 ## Corrections to the sources
 
 These corrections are used in the statements above; each is stated in our own words with its place in the source.
@@ -2949,3 +2971,5 @@ The following are explicit mathematical hypotheses of the modern lifting and tra
 - **BLGG13** — T. Barnet-Lamb, T. Gee and D. Geraghty, [Serre weights for rank two unitary groups](https://www.ma.imperial.ac.uk/~tsg/Index_files/U2.pdf), Math. Ann. 356 (2013), 1551–1598.
 - **CEGGPS** — A. Caraiani, M. Emerton, T. Gee, D. Geraghty, V. Paškūnas and S. W. Shin, [Patching and the p-adic local Langlands correspondence](https://www.ma.imperial.ac.uk/~tsg/Index_files/Gpatching.pdf), Camb. J. Math. 4 (2016), 197–287.
 - **Emerton–Paškūnas** — M. Emerton and V. Paškūnas, [On the density of supercuspidal points of fixed regular weight in local deformation rings and global Hecke algebras](https://arxiv.org/pdf/1809.06598v3), J. Éc. polytech. Math. 7 (2020), 337–371.
+- **Breuil–Diamond** — C. Breuil and F. Diamond, [Formes modulaires de Hilbert modulo p et valeurs d'extensions galoisiennes](https://arxiv.org/pdf/1208.5367v3), Ann. Sci. Éc. Norm. Supér. 47 (2014), 905–974. arXiv v3; page numbers of v3.
+- **FLHS** — N. Freitas, B. V. Le Hung and S. Siksek, [Elliptic curves over real quadratic fields are modular](https://arxiv.org/pdf/1310.7088v4), Invent. Math. 201 (2015), 159–206. arXiv v4; page numbers of v4.

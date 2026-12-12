@@ -34,7 +34,8 @@ The covers, their character systems, the congruences between them and the specia
 with all residual conditions come from EllipticCurveModularityImaginaryQuadratic, which
 states them over arbitrary number fields. GL2ModularityLifting provides the weight-two
 lifting theorem over totally real fields, GL2AutomorphicRepresentationsAndTransfer provides
-residual modularity of solvable representations and quadratic automorphic induction, and
+residual modularity of solvable representations in parallel weight one and quadratic automorphic
+induction, and
 PotentialAutomorphyInfrastructure provides soluble descent. EllipticCurveModularity derives
 from the case `K = ℚ` the newform of an elliptic curve over ℚ, its modular parametrisation and
 its L-function.
@@ -610,21 +611,25 @@ determinant is then `ε̄₅⁻¹`, as `det r = ε_ℓ⁻¹`), then r is modular
 ℓ is imposed. The case A = E elliptic and e = 1 is [FLHS15](#references), Theorem 2; there the
 residual representation is the dual of `E[ℓ]`, an `𝔽_ℓ`-model, so at ℓ = 5 the second alternative
 always holds. Le Hung's Proposition 3.1 excludes ℓ = 5 (LeHung26 line 231); the five-adic case here
-is that of the supplier contract (gap:totally-real-weight-two-lifting), with FLHS15's
-`𝔽₅`-model argument.
+is alternative (b) of GL2ModularityLifting §5.19, FLHS15's `𝔽₅`-model argument.
 
 The representation r is continuous and `G_L`-stable because e commutes with `G_L`; it is
 unramified outside the places of bad reduction and those above ℓ by Néron–Ogg–Shafarevich; it is
 potentially semistable at every `v|ℓ` as a subrepresentation of `H¹` of an abelian variety, which
-acquires semistable reduction after a finite extension. Apply the Breuil–Diamond theorem required
-of GL2ModularityLifting.
+acquires semistable reduction after a finite extension. Apply the Breuil–Diamond theorem,
+GL2ModularityLifting §5.19, to the dual `r^∨ ≅ r ⊗ ε_ℓ`. In that roadmap's normalisation (`ε_ℓ`
+of weight 1, modular meaning the dual of a cohomological `ρ_{π,ι}`) `r^∨` has determinant `ε_ℓ`
+and weights `{0,1}`, its reduction is residually modular and absolutely irreducible on
+`G_{L(ζ_ℓ)}` with r̄, and an `𝔽₅`-model `r̄₀` of r̄ gives the model `r̄₀^∨` of determinant `ε̄₅`.
+So `r^∨ ≅ ρ_{π,ι}^∨` for a cuspidal π of parallel weight two, and `det r = ε_ℓ⁻¹` makes π of
+type `(2,0)`: r is modular.
 
 ([LeHung26](#references), Proposition 3.1, p.6, LeHung26 line 231; [FLHS15](#references),
 Theorem 2, p.3, FLHS15 line 116, and §2, pp.5–6, FLHS15 lines 221–265; [BD14](#references),
 Théorème 3.2.2, pp.36–37, BD14 line 2144.)
 
-*Needs:* GL2ModularityLifting, Layer 5, the Breuil–Diamond weight-two lifting theorem required
-above (gap:totally-real-weight-two-lifting); NeronModelsAndSemistableAbelianVarieties §§3.10,
+*Needs:* GL2ModularityLifting §5.19 (the Breuil–Diamond weight-two lifting theorem);
+NeronModelsAndSemistableAbelianVarieties §§3.10,
 5.1, 5.3 and 6.10; AbelianSchemesAndArithmeticModuli §§A6.2 and A6.22 (Tate realizations of
 homomorphisms, coefficient endomorphism algebras); AutomorphicGaloisRepresentations §3.10.
 
@@ -727,16 +732,19 @@ representation of `G_{K(ζ₃)}`, then E is modular.
 
 The residual representation `r̄` of `H¹(E)` modulo 3 is the dual of `E[3]`. It is absolutely
 irreducible, totally odd because its determinant `ε̄₃⁻¹` is `−1 ≠ 1` at complex conjugations,
-and has image in the solvable group `GL₂(𝔽₃)`. The solvable residual modularity required of
-GL2AutomorphicRepresentationsAndTransfer makes it residually modular, and §2.2 with A = E, e = 1
-and ℓ = 3 proves E modular.
+and has image in the solvable group `GL₂(𝔽₃)`. Prove first that r̄ is residually modular, as the
+reduction of `ρ_{π₀,ι}` for a cuspidal `π₀` of parallel weight two: this is the form of
+Langlands–Tunnell over K that FLHS15 state as Theorem 6, for `E[3]` in the dual normalisation.
+GL2AutomorphicRepresentationsAndTransfer R17.5.13 lifts r̄ to a totally odd representation with
+finite solvable image, and R17.5.14 gives a parallel-weight-one Hilbert cusp form whose residual
+attachment is r̄; the proof of that theorem passes from this form to one of parallel weight two
+with the same residual representation. Then §2.2 with A = E, e = 1 and ℓ = 3 proves E modular.
 
 ([FLHS15](#references), Theorem 6 and Corollary 5.1, p.9, FLHS15 line 404 and line 411.)
 
-*Needs:* §2.2; GL2AutomorphicRepresentationsAndTransfer R17.5.14 and the solvable residual
-modularity in cohomological weight required above
-(gap:totally-real-solvable-residual-cohomological-weight); ArithmeticGaloisRepresentations §§4.1 and
-6.1–6.2.
+*Needs:* §2.2; GL2AutomorphicRepresentationsAndTransfer R17.5.13 and R17.5.14 (the totally odd
+finite-image lift and the parallel-weight-one witness); AutomorphicGaloisRepresentations §3.10;
+ArithmeticGaloisRepresentations §§4.1 and 6.1–6.2.
 
 **Checks.**
 
@@ -785,10 +793,10 @@ Corollary 5.1 and Theorem 3. Over ℚ, §2.5 with §2.3 is Wiles' 3–5 switch. 
 
 ### Dependencies
 
-Layer 1 for the application of §2.1 to `W_θ`. GL2ModularityLifting supplies the lifting theorem
-required of it (gap:totally-real-weight-two-lifting); GL2AutomorphicRepresentationsAndTransfer
-R17.5.14 and the section required of it (gap:totally-real-solvable-residual-cohomological-weight)
-supply solvable residual modularity. EllipticCurveModularityImaginaryQuadratic §0.2, ModularCurves
+Layer 1 for the application of §2.1 to `W_θ`. GL2ModularityLifting §5.19 supplies the lifting
+theorem; GL2AutomorphicRepresentationsAndTransfer R17.5.13 and R17.5.14 supply the
+parallel-weight-one witness of solvable residual modularity, from which §2.4 passes to parallel
+weight two for `E[3]` (FLHS15, Theorem 6). EllipticCurveModularityImaginaryQuadratic §0.2, ModularCurves
 Layers 3 and 5B, ModularCurvesPartII §4.10 and InverseGaloisAndArithmeticFundamentalGroups IG.2
 supply the switch curve. AutomorphicGaloisRepresentations §§3.10 and 3.14, ArithmeticGaloisRepresentations
 §5.3 and PotentialModularityAndCompatibleSystems §§1.1 and 1.6 supply the change of prime.
@@ -1207,9 +1215,12 @@ GL2AutomorphicRepresentationsAndTransfer R16.2–R16.4 and R17.4.16. Hilbert irr
 local conditions is InverseGaloisAndArithmeticFundamentalGroups IG.2. The compatible-system
 carrier is SmallRamificationAndAbelianVarietyBaseCases §5.0d with the predicates of
 AutomorphicGaloisRepresentationsPartII AG2.P and PotentialModularityAndCompatibleSystems §1.6.
-The general weight-two lifting theorem over totally real fields belongs to GL2ModularityLifting.
-Residual modularity of solvable totally odd representations belongs to
-GL2AutomorphicRepresentationsAndTransfer R17.5. The algebraic Hecke character of a CM abelian
+The general weight-two lifting theorem over totally real fields is GL2ModularityLifting §5.19.
+Residual modularity of solvable totally odd representations in parallel weight one is
+GL2AutomorphicRepresentationsAndTransfer R17.5.14. The passage to parallel weight two for the
+mod-three representation of an elliptic curve (FLHS15, Theorem 6) is stated in §2.4: it uses the
+Galois representations of Hilbert forms of weight two (AutomorphicGaloisRepresentations §3.10),
+which build on GL2AutomorphicRepresentationsAndTransfer. The algebraic Hecke character of a CM abelian
 variety whose endomorphisms are defined over the base, and the splitting of its Tate module into
 the realizations of that character, are ComplexMultiplicationAndExplicitReciprocity §4.1. The
 Galois-equivariant, Weil-pairing-preserving isomorphisms of finite torsion used in §2.3 are the
@@ -1219,9 +1230,7 @@ zero, through their action on the invariant differential, belongs to
 ComplexMultiplicationAndExplicitReciprocity §1.4; it is not stated here.
 EllipticCurveModularityImaginaryQuadratic §8.6 uses the same statement over imaginary quadratic
 fields, and the criterion over a number field K that all endomorphisms are K-rational exactly
-when the CM field lies in K is its specialization. The two sections that GL2ModularityLifting and
-GL2AutomorphicRepresentationsAndTransfer must add are specified under
-[Exact supplier contracts](#exact-supplier-contracts).
+when the CM field lies in K is its specialization.
 
 **Outside this roadmap.** CM base fields (EllipticCurveModularityImaginaryQuadratic and its
 Part II), number fields that are neither totally real nor CM, abelian varieties of higher
@@ -1370,32 +1379,10 @@ R16.2–R16.3 local Langlands for `GL₂`, newvectors, conductors (R16.3.5), Ste
 (R16.3.2) and archimedean factors (R16.3.6); R16.4.4 strong multiplicity one; R16.6.3–R16.6.4
 the conversion between Hilbert cohomological weights and the weight λ of AG2.0; R17.4.16
 quadratic automorphic induction with its local parameters, central character, cuspidality
-criterion and twisting; R17.5.14 solvable residual modularity over totally real fields in
-parallel weight one.
-
-R17.5.14 produces a parallel-weight-one witness and states that weight-two lifts are separate
-inputs. R17.5 must add, after R17.5.14, the following statement, used in §2.4.
-
-What GL2AutomorphicRepresentationsAndTransfer must provide (gap:totally-real-solvable-residual-cohomological-weight):
-let F be totally real, p an odd prime and `r̄ : G_F → GL₂(𝔽̄_p)` continuous, absolutely
-irreducible and totally odd with solvable image.
-Then `r̄` is residually modular in the sense of the Conventions: it is the semisimplified reduction
-of `ρ_{π₀,ι}` for a cuspidal `π₀` of a cohomological type, all `k_τ ≥ 2`.
-
-One route begins over F with the weight-one witness that R17.5.14 obtains from Langlands–Tunnell.
-The base is then enlarged to a totally real `F′` over which `r̄` loses its ramification above p,
-meaning `r̄|G_{F′_w}` is unramified for each place w of `F′` lying over p; `F′/F` is to be finite
-and soluble, and linearly disjoint over F from the fixed field of `ker r̄`. The extension `F′/F` is
-in general ramified above p: an extension unramified at v leaves the image of the residual inertia
-group at v unchanged, so a residual inertia image generated by `diag(−1,1)` at a place above an
-odd p survives every unramified extension, while a ramified quadratic local extension kills it.
-Over `F′` the base-changed weight-one form is ordinary at the places above p, and Hida theory
-gives an ordinary parallel-weight-two form congruent to it, as in the proof of
-[BLGG13II](#references), Theorem 3.1.1, p.3 (BLGG13II lines 129–145). That proof treats p = 3
-under the hypotheses of its theorem (`r̄` already modular, reducible at the places above 3, and the
-projective image of `r̄(G_{F(ζ₃)})` isomorphic to `PSL₂(𝔽₃)`); it does not establish the statement
-for every odd p, and the return from `F′` to a cohomological weight over F is part of what the
-supplier must prove. The elliptic case is [FLHS15](#references), Theorem 6, p.9 (FLHS15 line 404).
+criterion and twisting; R17.5.13 the totally odd finite-image lift of an absolutely irreducible
+totally odd residual representation with solvable image, p odd, and R17.5.14 solvable residual
+modularity over totally real fields in parallel weight one. R17.5.13 and R17.5.14 are used in
+§2.4, which passes from that witness to parallel weight two for `E[3]`.
 
 ### From TauCetiRoadmap.ArithmeticGaloisRepresentations
 
@@ -1461,34 +1448,20 @@ taken from ComplexMultiplicationAndExplicitReciprocity §1.4 below.
 GL2ModularityLifting §5.7 needs strong residual modularity, matching ordinary components and
 residue field `𝔽_p` at its nonordinary places; §5.10 needs every place above p nonordinary with
 residue field `𝔽_p`. Both need potentially Barsotti–Tate representations, so neither covers
-potentially multiplicative places above p or mixed local types. Layer 5 of GL2ModularityLifting
-must add, after §5.10, the following theorem, used in §2.2.
-
-What GL2ModularityLifting must provide (gap:totally-real-weight-two-lifting): let F be totally
-real, ℓ an odd prime and `r : G_F → GL₂(ℚ̄_ℓ)` continuous and unramified outside finitely many
-places, with `det r = ε_ℓ⁻¹ν` for a finite-order character ν and with r potentially semistable
-of labelled Hodge–Tate weights `{0,1}` at every `v|ℓ`. Suppose `r̄` is residually modular and
-`r̄|G_{F(ζ_ℓ)}` is absolutely irreducible. When ℓ = 5, suppose also one of the following: (a) the image of
-`r̄(G_{F(ζ₅)})` in `PGL₂(𝔽̄₅)` is not isomorphic to `PSL₂(𝔽₅)`; (b) `r̄` is the extension of scalars
-of a representation `r̄₀ : G_F → GL₂(𝔽₅)` with `det r̄₀ = ε̄₅⁻¹`. Then r is modular. No condition
-relates the local types of r at places above ℓ to those of the residual witness.
-
-For ℓ ≠ 5, and for ℓ = 5 under (a), this is the universal modularity conclusion of
-[BD14](#references), Théorème 3.2.2, pp.36–37 (BD14 lines 2144–2146 for its hypotheses, line 2171
-for the conclusion), proved from Gee's prescribed-type lifts and the ordinary lifts of
-[BLGG12](#references), Theorems 6.1.5 and 6.1.8 (BLGG12 line 2024 and line 2198), and
-[BLGG13II](#references), Theorems 2.1.2 and 3.1.2 (BLGG13II line 82 and line 149), with
-[Kisin09](#references), Theorem (3.5.5) (Kisin09 line 3976). Alternative (b) is
-[FLHS15](#references), §2, pp.5–6 (FLHS15 lines 241–265). The five-adic hypothesis of BD14 serves
-to exclude, in the construction of Taylor–Wiles systems, that the projective kernel field `K₀` of
-`r̄` has `Gal(K₀/F) ≅ PSL₂(𝔽₅)` with `ζ₅ ∈ K₀`. For an `𝔽₅`-model the composite of its projective
-image with `PGL₂(𝔽₅) → 𝔽₅^×/(𝔽₅^×)²` is `det r̄₀` modulo squares, the character of `F(√5)/F`; so a
-projective image `PSL₂(𝔽₅)` forces `√5 ∈ F`, and then `Gal(F(ζ₅)/F)`, of order two because
-`√5 ∈ F` and `ζ₅ ∉ F`, would be a quotient of the simple group `A₅`. Without an `𝔽₅`-model the
-square class of the determinant does not determine that of the projective image (§2.2, Checks), so
-(b) is not asserted for representations that have none. Skinner–Wiles' residually reducible
-theorems ([SW99](#references), Theorem A, and Theorem B under Hypothesis H) do not supply this
-statement.
+potentially multiplicative places above p or mixed local types. §5.19, the Breuil–Diamond
+weight-two lifting theorem, covers them, in that roadmap's normalisation (`ε` of weight 1): for p
+odd, F totally real and `ρ : G_F → GL₂` p-adic, continuous and finitely ramified, with
+`det ρ = ψε` for a finite-order ψ and potentially semistable of Hodge–Tate weights `{0,1}` at every
+`v|p`, if `ρ̄` is the residual representation of a cuspidal Hilbert eigenform of some weight with
+all `k_τ ≥ 2`, `ρ̄|G_{F(ζ_p)}` is absolutely irreducible, and at p = 5 either the image of
+`ρ̄(G_{F(ζ₅)})` in `PGL₂(𝔽̄₅)` is not isomorphic to `PSL₂(𝔽₅)` or `ρ̄` has an `𝔽₅`-model whose
+determinant is the mod-5 cyclotomic character, then ρ is modular, with no condition relating ρ
+above p to the residual witness. Used in §2.2, applied to `r^∨`. It is the universal modularity
+conclusion of [BD14](#references), Théorème 3.2.2, proved from Gee's prescribed-type lifts and the
+ordinary lifts of [BLGG12](#references), Theorems 6.1.5 and 6.1.8, and [BLGG13II](#references),
+Theorems 2.1.2 and 3.1.2, with [Kisin09](#references), Theorem (3.5.5); its five-adic alternative
+is [FLHS15](#references), §2. Skinner–Wiles' residually reducible theorems ([SW99](#references),
+Theorem A, and Theorem B under Hypothesis H) do not supply it.
 
 ### From TauCetiRoadmap.ComplexMultiplicationAndExplicitReciprocity
 
