@@ -1827,7 +1827,7 @@ Consume §3.7, *rodier-heredity*: for a quasi-split reductive group over a nonar
 
 ### From TauCetiRoadmap.AdelicAlgebraicGroups
 
-Consume §§0.1–0.4 for restricted Haar products and Fubini, AA.1 for adelic group points, and §§2.2–2.3 for compatible quotient measures and central quotients. Their measure-theoretic hypotheses accompany every unfolding.
+Consume §§0.1–0.4 for restricted Haar products and Fubini, AdelicAlgebraicGroups Layer 1 for adelic group points, and §§2.2–2.3 for compatible quotient measures and central quotients. Their measure-theoretic hypotheses accompany every unfolding.
 
 ### From TauCetiRoadmap.GL2AutomorphicRepresentationsAndTransfer
 
