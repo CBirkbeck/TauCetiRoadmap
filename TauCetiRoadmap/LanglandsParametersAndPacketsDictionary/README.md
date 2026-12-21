@@ -922,15 +922,16 @@ homomorphism `q : Γ → Gal(ℂ/ℝ)`, a homomorphism `ρ : Γ → ᴸG_ℂ(Λ)
   `f : Λ → Λ'`, with `f ∘ ι` in place of ι. An element prescribed by φ has square 1 (§3.1b).
 - At a real place. Let K be a number field, G connected reductive over K, `ε : K^sep → ℂ` a field
   embedding with `ε(K) ⊂ ℝ`, v the real place of K it defines and
-  `G_v = G ⊗_{K,v} ℝ`. Since `ε(K^sep)` is the algebraic closure of `ℚ` in `ℂ` and complex
-  conjugation fixes `ε(K)`, there is a unique `c_ε ∈ Γ_K` with `ε ∘ c_ε = c ∘ ε`, the complex
-  conjugation of ε, of order 2. Prove that ε identifies `Ψ₀(G_v)` with `Ψ₀(G)`, carrying the action
+  `G_v = G ⊗_{K,v} ℝ`. There is a unique `c_ε ∈ Γ_K` with `ε ∘ c_ε = c ∘ ε`, the complex
+  conjugation of ε, of order 2 (ArithmeticGaloisRepresentations §4.1, *Complex conjugations*).
+  Prove that ε identifies `Ψ₀(G_v)` with `Ψ₀(G)`, carrying the action
   of c to `μ_G(c_ε)`, and hence, through the unique pinned isomorphism of dual groups, gives an
   isomorphism `loc_ε : Ĝ(Λ) ⋊ ⟨c_ε⟩ → ᴸ(G_v)_ℂ(Λ)` sending `c_ε` to c, the source being a subgroup of
   the Galois form `Ĝ(Λ) ⋊ Γ_K`. For a Galois parameter ρ of G over Λ (§3.3) and an L-algebraic
   L-parameter φ of `G_v`, say that `ρ(c_ε)` is prescribed by φ through ι when `loc_ε(ρ(c_ε))` is.
 - Prove that this depends on v and not on ε. The embeddings defining v are the `ε ∘ γ`, `γ ∈ Γ_K`;
-  `c_{ε∘γ} = γ⁻¹ c_ε γ`, and `loc_{ε∘γ} = loc_ε ∘ Ad((1, γ))`, both sides being pinned and
+  `c_{ε∘γ} = γ⁻¹ c_ε γ` (ArithmeticGaloisRepresentations §4.1), and
+  `loc_{ε∘γ} = loc_ε ∘ Ad((1, γ))`, both sides being pinned and
   Galois-equivariant with the same effect on root data. With `ρ(γ) = (h, γ)`,
   `(1, γ) ρ(c_{ε∘γ}) (1, γ)⁻¹ = (h⁻¹, 1) ρ(c_ε) (h, 1)`, so `loc_{ε∘γ}(ρ(c_{ε∘γ}))` and
   `loc_ε(ρ(c_ε))` are conjugate: the complex conjugation and the identification of the L-group of
@@ -938,7 +939,8 @@ homomorphism `q : Γ → Gal(ℂ/ℝ)`, a homomorphism `ρ : Γ → ᴸG_ℂ(Λ)
 
 *Needs:* §3.1b; §3.3; ReductiveGroupsPartII §RG2.5.2 (*l-group* in its finite and Galois forms with
 its coefficient maps, *l-group-change-of-pinning*); ReductiveGroups §7.2 (the absolute root datum
-with its Galois action, compatibly with field extension).
+with its Galois action, compatibly with field extension); ArithmeticGaloisRepresentations §4.1
+(complex conjugations at a real place, their order and their change with the embedding).
 
 **Checks.**
 
@@ -1762,6 +1764,12 @@ Layer 2 (Jacobson–Morozov and conjugacy of `sl₂`-triples), in §3.2.
 
 §3.1 (the centralizer of a tempered unitary parameter as a form-preserving centralizer, its
 component group and the central element `[−Id]`), agreement Check of §6.2.
+
+### From TauCetiRoadmap.ArithmeticGaloisRepresentations
+
+§4.1 (*Complex conjugations*: for a number field and an embedding of its algebraic closure into `ℂ`
+above a real place, the element of the absolute Galois group that the embedding carries to complex
+conjugation, of order 2, with `c_{ι∘σ} = σ⁻¹ c_ι σ` for a change of embedding), in §3.3a.
 
 ## References
 
