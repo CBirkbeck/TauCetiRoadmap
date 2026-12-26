@@ -2661,10 +2661,14 @@ G-ring by *IsGRing.of_finiteType* (§0.21), and the two preceding statements app
 ### 0.32 Idempotents of tensor products over a field and geometric connectedness
 
 For a field `K` and a commutative `K`-algebra `S`, let `S_s` be the set of elements of `S`
-separable over `K`, that is algebraic over `K` with separable minimal polynomial. Prove
-*separable_elements_subalgebra*: `S_s` is a `K`-subalgebra of `S`. Prove
-*idempotent_mem_separable_tensor*: for every commutative `K`-algebra `T`, every idempotent of
-`S ⊗_K T` lies in the image of `S_s ⊗_K T`. Prove *geometrically_connected_of_separably_closed*: if
+separable over `K`, that is algebraic over `K` with separable minimal polynomial. Prove:
+
+(a) `separable_elements_subalgebra`: `S_s` is a `K`-subalgebra of `S`.
+
+(b) `idempotent_mem_separable_tensor`: for every commutative `K`-algebra `T`, every idempotent of
+`S ⊗_K T` lies in the image of `S_s ⊗_K T`.
+
+(c) `geometrically_connected_of_separably_closed`: if
 `S ≠ 0` and `S_s = K` (`K` is separably closed in `S`), the idempotents of `S ⊗_K T` are the `1 ⊗ t`,
 `t` an idempotent of `T`, and the morphism `Spec S → Spec K` is geometrically connected (Mathlib
 `AlgebraicGeometry.GeometricallyConnected`; Stacks, Definition 10.48.3 (037T)), that is,
@@ -2684,14 +2688,21 @@ of `D(e)` and `D(1 − e)`, nonempty and open in the irreducible `Spec R`, would
 `m` (`R` is a Jacobson ring, Mathlib `IsJacobsonRing`), making `e` nontrivial in `S ⊗_K R/m` with
 `R/m` finite over `K`. So `S` is geometrically connected; `Spec(S ⊗_K T) → Spec T` is open and
 onto with connected fibres, so its clopen subsets are preimages, which gives the idempotents. For the
-second statement, an idempotent lies in `S′ ⊗_K T` for a finitely generated subalgebra `S′`, whose
-separable elements form a finite product of finite separable field extensions `K_i` of `K`; `S′` is
+second statement, an idempotent lies in `S′ ⊗_K T` for a finitely generated subalgebra `S′`.
+Every finite étale subalgebra of `S′` embeds into the product of the fraction fields of the
+minimal-prime quotients of `S′`: the kernel consists of nilpotents, and an étale algebra over a field
+is reduced. There are finitely many minimal primes, and the images lie in the relative algebraic
+closures of `K` in these essentially finite-type field extensions, each finite-dimensional by Tau Ceti
+`TauCeti.finiteDimensional_algebraicClosure`. Their total dimension bounds the dimensions of
+all finite étale subalgebras of `S′`. The separable elements are the directed union of these
+subalgebras, so this union is finite-dimensional and hence a finite product of finite separable
+field extensions `K_i` of `K`; `S′` is
 the product of algebras `S′_i ≠ 0` with `K_i` separably closed in them, and `S′ ⊗_K T` is the
 product of the `S′_i ⊗_(K_i) (K_i ⊗_K T)`, to which the third statement applies.
 
 *Needs:* Mathlib `PrimeSpectrum.isOpenMap_comap_algebraMap_tensorProduct_of_field`,
 `IsJacobsonRing`, `Algebra.Etale`, `IsGalois`, `TensorProduct`, `IsIdempotentElem`,
-`AlgebraicGeometry.GeometricallyConnected`.
+`AlgebraicGeometry.GeometricallyConnected`; Tau Ceti `TauCeti.finiteDimensional_algebraicClosure`.
 
 **Checks.**
 - Separable closedness is needed. For `K = ℚ` and `S = T = ℚ(i)`, `e = (1 ⊗ 1 − i ⊗ i)/2`
