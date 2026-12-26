@@ -1937,11 +1937,11 @@ to an algebraic closure and `Ẑ` of cohomological dimension one), so `M` is a f
 and that image is dense in `N`, so the span is `N = M`. `H²(Y, 𝔾_m)[ℓ]` is a quotient of the finite
 `H²(Y, μ_ℓ)`, so `H²(Y, 𝔾_m)[ℓ^∞] ≅ (ℚ_ℓ/ℤ_ℓ)^r ⊕ (finite)` with Tate module `ℤ_ℓ^r`, and `r = 0`.
 
-*Needs:* SchemeAndStackFoundations §§2.11 and 2.15; EtaleCohomologyFoundations §F.3.
+*Needs:* SchemeAndStackFoundations §§2.11 and 2.15; EtaleCohomologyFoundations §F.3; Tau Ceti `TauCeti.zHat.subsingleton_continuousCohomology_two_of_isAddTorsion`.
 
 **Checks.**
 
-- For `Y = Spec k` both sides of the hypothesis are `0`, and the conclusion is `Br(k) = 0`.
+- For `Y = Spec k` both sides of the hypothesis are `0` (`H²(Ẑ, μ_(ℓⁿ)) = 0`), and the conclusion is that `Br(k)[ℓ^∞]` is finite; here it is `0`, each `Br(k)[ℓⁿ]` being a quotient of `H²(k, μ_(ℓⁿ)) = 0`.
 - For `Y = ℙ¹_k`, `lim_n H²(Y, μ_(ℓⁿ)) = ℤ_ℓ·c₁(O(1))` and `Br(ℙ¹_k) = 0`.
 - The hypothesis concerns `Y` itself: for `Y = E × E` with `E` an ordinary elliptic curve over `k` with
   Frobenius eigenvalues `α, ᾱ`, `H²(Y_k̄, ℚ_ℓ(1))` has dimension `6` while `ρ(Y_k̄) = 4`, so line bundles
