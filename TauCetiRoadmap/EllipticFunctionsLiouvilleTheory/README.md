@@ -663,11 +663,11 @@ quasi-periods of `ζ` cancelling (§3.1), and so is `G(z) = (℘′(z) − ℘�
 both are `−1/z − ℘(w)z + O(z²)`, from `℘ = z⁻² + O(z²)`, `℘′ = −2z⁻³ + O(z)` and
 `ζ = z⁻¹ + O(z³)`; at `−w` both have a simple pole of residue `1` (`℘ − ℘(w)` vanishes there simply,
 with derivative `−℘′(w) ≠ 0`, if `2w ∉ Λ`, and doubly, with `℘″(w) ≠ 0`, if `2w ∈ Λ`, `℘(w)` then
-being a simple root of `4X³ − g₂X − g₃`); at `w` with `2w ∉ Λ`, `G` is regular. So `F − G` is
-elliptic without poles, constant by §2.1, and `0` at `0`: this is the first identity where
-`℘(z) ≠ ℘(w)`. Where `℘(z) = ℘(w)` and `z + w ∉ Λ`, `z − w ∈ Λ` and both sides of the first
-identity are `0`. The second and third identities are §4.3 where `℘(z) ≠ ℘(w)`, extended by
-continuity in `z` to `z ∈ w + Λ`, where `2w ∉ Λ` and `F` is continuous. The fourth: differentiate
+being a simple root of `4X³ − g₂X − g₃`); at `w` with `2w ∉ Λ`, `G` is regular. The removable
+continuation of `F − G` is entire and elliptic, hence constant by §2.1; its value at `0` is `0`
+by the displayed Laurent expansions. This gives the first identity where `℘(z) ≠ ℘(w)`. Where
+`℘(z) = ℘(w)` and `z + w ∉ Λ`, `z − w ∈ Λ` and both sides of the first identity are `0`.
+The second and third identities are §4.3 where `℘(z) ≠ ℘(w)`, extended by continuity in `z` to `z ∈ w + Λ`, where `2w ∉ Λ` and `F` is continuous. The fourth: differentiate
 the first identity in `z` on the open set of `z` with `z`, `z + w ∉ Λ`, with `F′(z) = ℘(z) − ℘(z + w)`
 (Tau Ceti `PeriodPair.hasDerivAt_weierstrassZeta`, `ζ′ = −℘`). Alternatively, at `z = w` the
 identity `2ζ(2z) = ℘″(z)/℘′(z) + 4ζ(z)` is the logarithmic derivative of the duplication formula
@@ -682,6 +682,9 @@ for the alternative route Tau Ceti `PeriodPair.weierstrassSigma_two_mul`,
 
 **Checks.**
 
+- For the functions in the proof route, the raw value `(F − G)(0) = −℘′(w)/(2℘(w))`,
+  whereas the removable continuation has value `0` there. At `τ = 0.3 + 1.1i` and
+  `w = 0.13 + 0.21i`, the raw value is `2.31510 − 3.37820i`, so it cannot determine the constant.
 - At `τ = 0.3 + 1.1i` and `z = w = 0.13 + 0.21i` (so `2w ∉ Λ`), `m` and `℘″(w)/℘′(w)` are both
   `−6.02297 + 10.49673i`: the tangent slope `dY/dX` of `Y² = 4X³ − g₂X − g₃`. Negative control: the
   slope `ζ(2w) − 2ζ(w)` without the factor `2` gives `−3.01149 + 5.24836i`.
@@ -806,6 +809,17 @@ Owned here:
   `Suggested.lean`): `ζ`, the quasi-period homomorphism `η : Λ →+ ℂ`, `ζ(z + l) = ζ(z) + η(l)`
   at every `z`, `ζ′ = −℘` off `Λ`, differentiability off `Λ` and the locally uniform
   convergence of its series on `ℂ`. Used in §3.1.
+- `PeriodPair.weierstrassZeta_add`
+  (`TauCeti/Analysis/SpecialFunctions/Elliptic/Weierstrass/Addition.lean`): the ζ addition
+  formula for `z, w ∉ Λ` with `℘(z) ≠ ℘(w)`. Used in §4.5.
+- `PeriodPair.deriv_derivWeierstrassP`
+  (`TauCeti/Analysis/SpecialFunctions/Elliptic/AdditionTheorem.lean`):
+  `℘″(z) = 6℘(z)² − g₂/2` for `z ∉ Λ`. Used in §4.5.
+- `PeriodPair.weierstrassSigma_two_mul`
+  (`TauCeti/Analysis/SpecialFunctions/Elliptic/Weierstrass/Addition.lean`):
+  `σ(2z) = −℘′(z)σ(z)⁴` for every `z`; `PeriodPair.logDeriv_weierstrassSigma`
+  (`TauCeti/Analysis/SpecialFunctions/Elliptic/Weierstrass/Sigma.lean`): `σ′/σ = ζ` off `Λ`.
+  Used in the alternative route of §4.5.
 - `TauCeti.Contour.residue` (`TauCeti/Analysis/Contour/Residue/Basic.lean`, imported): the
   Laurent coefficient of degree −1, which vanishes at removable singularities. Used in §§2.2, 3.1.
 - `TauCeti.Contour.classicalResidueTheorem_nullHomologous`
