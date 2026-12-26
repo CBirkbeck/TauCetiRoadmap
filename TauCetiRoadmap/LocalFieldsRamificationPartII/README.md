@@ -1469,6 +1469,10 @@ Abhyankar inequality for the `t`-adic and Gauss valuations (§5.3).
 Layers 1–2 (§1.5, §§2.1–2.7); ClassicalAdicEtaleCohomology §5.3 (§5.5); Mathlib valuation subrings,
 `ringKrullDim`, `Algebra.trdeg`, `AlgebraicIndependent`; Tau Ceti `TauCeti.ConvexSubgroup`,
 `Valuation.coarsenByUnits`. Layers 3 and 4 are not used, and Layer 0 only through Layer 2.
+§5.7 needs §§5.1 and 5.3, ClassicalAdicEtaleCohomology §5.3 (for clause (e) at weight `1`), Mathlib
+`Valuation.IsTrivialOn`, `Valuation.map`, `Valuation.extendToLocalization`,
+`MonoidWithZeroHom.valueGroup`, `Polynomial` and `RatFunc`, and Tau Ceti `Valuation.gauss`,
+`Polynomial.gaussValuation_mul`, `Valuation.supp_gauss` and `Polynomial.gaussValuation_comp_C_mul_X`.
 
 ## Layer 6: the tameness theorem and the separable export
 
@@ -2011,7 +2015,8 @@ criteria (Layer 5); and the general tameness theorem with its separable export (
   (2010), 603–677 (author's preprint pagination): Proposition 2.2.2, pp. 11–12.
 - **kkv16**: F.-V. Kuhlmann, K. Kuhlmann, C. Vişan, *Valuations on rational function fields that are
   invariant under permutation of the variables*, Journal of Algebra 464 (2016), 279–296 (author's
-  preprint pagination): Lemma 2.1, p. 6; inequality (12), p. 8.
+  preprint pagination): Lemma 2.1, p. 6; inequality (12), p. 8. Definition (8), p. 6;
+  Corollary 2.2, p. 7.
 - **cks23**: H. Ćmiel, F.-V. Kuhlmann, P. Szewczyk, *Continuity of roots for polynomials over valued
   fields*, Communications in Algebra 51 (2023), 1383–1412 (author's preprint pagination): Theorems 14
   and 16, Example 15, pp. 12–15.
