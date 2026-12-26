@@ -182,6 +182,9 @@ multiple of `Ψ(ζ)` with `k = N/d`, which is `0` as in (i); the composite is co
 Mathlib `ZMod.dft`, `ZMod.dft_apply`, `ZMod.dft_dft`, `ZMod.stdAddChar`,
 `DiscreteConvolution.addRingConvolution`, `DiscreteConvolution.addRingConvolution_apply`,
 `tsum_fintype`. No other layer.
+1.3 needs Mathlib `ZMod.dft`, `ZMod.dft_dft`, `ZMod.stdAddChar`, `Polynomial.cyclotomic`,
+`Polynomial.aeval`, `Polynomial.cyclotomic.dvd_X_pow_sub_one` and
+`Polynomial.X_pow_sub_one_mul_prod_cyclotomic_eq_X_pow_sub_one_of_dvd`.
 
 ## Layer 2: circulant matrices
 
@@ -360,6 +363,9 @@ Layer 1 (1.1, 1.2). Mathlib `Matrix.circulant`, `Matrix.circulant_apply`, `Matri
 `Matrix.circulant_mul_comm`, `Matrix.circulant_single`, `Matrix.circulant_injective`,
 `Matrix.diagonal`, `Matrix.mulVec`, `Matrix.charpoly_units_conj`, `Matrix.charpoly_diagonal`,
 `Matrix.det_diagonal`, `AddMonoidAlgebra`, `AddMonoidAlgebra.lift`.
+2.5 needs 1.3 and Mathlib `LinearMap.pi`, `Submodule.pi`, `LinearMap.finrank_range_add_finrank_ker`,
+`Module.length`, `Module.length_eq_add_of_exact`, `Polynomial.card_roots'` and
+`Polynomial.eq_zero_of_degree_lt_of_eval_finset_eq_zero`.
 
 ## Layer 3: uncertainty principles on ZMod N
 
