@@ -246,7 +246,7 @@ the cone form of Minkowski–Weyl (ScatteringDiagrams §1.1) and closed; separat
 - For a real matrix `A` with rows indexed by `ι`, apply the first headline to the range of
   `x ↦ A *ᵥ x`, at `x` and at `-x`: if no `A *ᵥ x` has every coordinate negative, some
   probability vector `p` has `Aᵀ *ᵥ p = 0`. This is one direction of Gordan's alternative of 1.4,
-  and the second headline is its strict form for compact sets.
+  and the second headline is the strict form of the first for compact sets.
 
 *Proof route.* First headline: if `s` is empty, any probability vector works, and one exists as
 `ι` is nonempty. Otherwise the open orthant `N = {x | ∀ i, x i < 0}` is open, convex and disjoint
