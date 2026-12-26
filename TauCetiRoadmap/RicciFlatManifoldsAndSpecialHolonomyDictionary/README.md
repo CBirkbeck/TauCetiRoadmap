@@ -906,7 +906,8 @@ it and adds the positivity of §1.4.
 ### 7.1 Hypersymplectic structures
 
 A *hypersymplectic structure* on an oriented four-manifold X is a triple `ω = (ω₁, ω₂, ω₃)` of closed
-2-forms that is definite at every point (FY17, Section 1; Liu24, Section 2.2 and Definition 2.1).
+2-forms that is definite at every point (FY17, Section 1; Liu24, Sections 2.1–2.2 and Definition 2.1).
+For a positive volume form μ₀, write `ω_a ∧ ω_b = 2 q_ab μ₀`, defining the positive-definite matrix q.
 Prove:
 
 - Each ω_a is symplectic.
@@ -936,14 +937,14 @@ Prove:
 
 ### 7.2 Torsion-free hypersymplectic structures
 
-Let ω be a hypersymplectic structure, `ω_a ∧ ω_b = q_ab μ` for a volume form μ, with q positive
-definite. Put `Q = q / det(q)^(1/3)`, of determinant one and independent of μ, and let `(Q^(ab))` be its
+Let ω be a hypersymplectic structure, with q defined using a positive volume form μ₀ as in §7.1.
+Put `Q = q / det(q)^(1/3)`, of determinant one and independent of μ₀, and let `(Q^(ab))` be its
 inverse. ω is *torsion-free* when `d(Σ_b Q^(ab) ω_b) = 0` for each a (Liu24, Definition 2.1 and
 Section 5.1, eq. (45)); equivalently, for ω positive at every point (§1.4), the 3-form
 `dt¹ ∧ dt² ∧ dt³ − Σ_a ω_a ∧ dtᵃ` on `X × T³` is a torsion-free G₂-structure (a lemma; Liu24, eq. (1)
 and the remark after Definition 2.1). Prove:
 
-- Q does not depend on μ or on a constant factor in the definition of q.
+- Q does not depend on μ₀ or on a positive constant factor in the definition of q.
 - For a positive ω, `∗_(φ_ω) φ_ω = μ_ω − Σ_(a,b,c cyclic) dtᵇ ∧ dtᶜ ∧ (Σ_d Q^(ad) ω_d)`, so φ_ω is closed
   and `d(∗_(φ_ω) φ_ω) = 0` exactly when ω is torsion-free; with the theorem of Fernández and Gray cited
   in §5.2 this is the lemma above. Route: write `ω = Aθ` at a point and use the coordinates of §1.4, in
@@ -955,7 +956,7 @@ and the remark after Definition 2.1). Prove:
 
 - A hyperkähler triple has `ω_a ∧ ω_b = 2δ_ab vol`, so Q = Id and torsion-freeness reduces to
   `dω_a = 0`, which holds.
-- Rescaling μ by a positive function f rescales q by 1/f and leaves Q unchanged.
+- Rescaling μ₀ by a positive function f rescales q by 1/f and leaves Q unchanged.
 - The 3-form `dt¹²³ − Σ ω_a ∧ dtᵃ` is closed for every hypersymplectic triple, the ω_a being closed, so
   for a positive triple torsion-freeness is the remaining condition `d∗φ = 0`.
 - The constant triple `(ω_I, ω_J, −ω_K)` on T⁴ with the orientation `dx⁰¹²³` is hypersymplectic and
@@ -963,7 +964,7 @@ and the remark after Definition 2.1). Prove:
   `dt¹²³ − Σ ω_a ∧ dtᵃ` is a G₂-form at no point (§1.4, third Check): without positivity the
   equivalence with a torsion-free G₂-structure fails.
 - On ℝ⁴ the triple `(ω_I, ω_J, (1 + ½ sin x⁰) dx⁰³ + dx¹²)` is closed, positive (it is joined to the
-  standard triple through definite triples), with `q = diag(1, 1, 1 + ½ sin x⁰)`; the first component
+  standard triple through definite triples), with `q = diag(1, 1, 1 + ½ sin x⁰)` for `μ₀ = dx⁰¹²³`; the first component
   of `Q⁻¹ω` is `(1 + ½ sin x⁰)^(1/3) ω_I`, whose differential is
   `(1/6)(1 + ½ sin x⁰)^(−2/3) cos x⁰ dx⁰²³ ≠ 0` where cos x⁰ ≠ 0: hypersymplectic and not torsion-free,
   so `φ_ω` is closed and not coclosed.
@@ -1234,8 +1235,11 @@ Deformation equivalence of compact complex manifolds is that of ComplexKahlerGeo
 X′ are deformation equivalent when a finite chain `X = X₀, X₁, …, X_k = X′` has consecutive members
 biholomorphic to fibres of one family, a proper surjective holomorphic submersion `𝒳 → B` onto a
 connected complex manifold B; fibres need not be projective. ComplexKahlerGeometry §1.5 proves that
-it is an equivalence relation and that deformation equivalent manifolds are diffeomorphic, so that
-their dimensions and Betti numbers agree. For fibres of complex dimension one, a restricted analytic
+it is an equivalence relation and preserves complex dimension. Each family is a proper surjective
+smooth submersion on the underlying real manifolds, so SmoothBundlesConnections §B1.5 gives
+diffeomorphisms between its fibres. Compose these with the fibre identifications along the finite
+chain to obtain a diffeomorphism X ≅ X′; in particular, their Betti numbers agree.
+For fibres of complex dimension one, a restricted analytic
 nodal family of ComplexCurveModuli Layer 2 (its §2.3) whose fibres are all smooth, over a connected
 base, is a family in this sense, while one with a nodal fibre is not a submersion at its nodes; the
 comparison concerns the smooth families only. For n ≥ 1, an IHS manifold X is *of K3^[n]-type* when
@@ -1263,7 +1267,7 @@ or not, the Douady space of zero-dimensional subspaces of S of length n, which H
 dimension 2n (Huy99, 2.2).
 
 *Needs:* §9.1; ComplexKahlerGeometry §1.5 (families of compact complex manifolds and deformation
-equivalence); ComplexKahlerGeometry §§6.3 and 7.3; SchemeAndStackFoundations §4.14; ComplexComparisonPartII
+equivalence); SmoothBundlesConnections §B1.5; ComplexKahlerGeometry §§6.3 and 7.3; SchemeAndStackFoundations §4.14; ComplexComparisonPartII
 §C-1.1; K3Surfaces §§1.1 and 2.1; K3Surfaces §3.1 (local families of K3 surfaces, proper holomorphic
 submersions and so families in the sense above).
 
@@ -1436,7 +1440,8 @@ surfaces (cited); elliptic K3 surfaces and their Hilbert schemes as Lagrangian f
 §9.1 uses ComplexKahlerGeometry §§2.5, 5.5 and 6.1, CharacteristicClasses §3.2, AlgebraicTopology
 §§6.1 and 6.2 and K3Surfaces §§1.1 and 2.1; §9.2 uses §9.1,
 ComplexKahlerGeometry §5.5, AlgebraicTopology §§6.1 and 6.2 and K3Surfaces §2.1; §9.3 uses §9.1,
-ComplexKahlerGeometry §§1.5, 6.3 and 7.3, SchemeAndStackFoundations §4.14, ComplexComparisonPartII §C-1.1 and K3Surfaces §§1.1,
+ComplexKahlerGeometry §§1.5, 6.3 and 7.3, SmoothBundlesConnections §B1.5,
+SchemeAndStackFoundations §4.14, ComplexComparisonPartII §C-1.1 and K3Surfaces §§1.1,
 2.1 and 3.1; §9.4 uses §9.2 (its third Check refers to the K3^[n]-type of §9.3);
 §9.5 uses §§9.2 and 9.4, IndexTheory §7.3 and CharacteristicClasses §§3.2 and 6.1; §9.6 uses §§9.2,
 9.3 and 9.4, EtaleCohomologyFoundations §§F.2.1, F.2.2, F.2.3, F.4.2 and F.6 and ComplexComparisonPartII
@@ -1501,7 +1506,8 @@ HyperkahlerAndQuaternionKahlerGeometryDictionary §1.1, which they consume direc
   the holonomy principle: RiemannianGeometry §1.4; Euclidean cones over metric spaces:
   LengthSpacesAndPointedLimitsDictionary §3.1; asymptotically Euclidean ends: PositiveMass §0.1.
 - Frame bundles and reductions, induced connections, holonomy of principal connections:
-  SmoothBundlesConnections §§B2.5, B3.3 and B5.2.
+  SmoothBundlesConnections §§B2.5, B3.3 and B5.2; diffeomorphisms between fibres of proper surjective
+  submersions over connected bases: its §B1.5.
 - Spin structures and spinor bundles: SpinGeometry §§4.2 and 5.0; spin diffeomorphisms: SpinGeometry
   §4.5; diffeomorphism groups, gluing along boundaries and tubular neighbourhoods: GeometricTopology
   §§1.3, 1.5 and 3.1.
@@ -1590,8 +1596,7 @@ variety in MinimalModelProgramDictionary.
 - §1.5 (families of compact complex manifolds and deformation
   equivalence: a family is a proper surjective holomorphic submersion onto a connected complex
   manifold, and compact complex manifolds are deformation equivalent when a finite chain joins them
-  through fibres of families; it is an equivalence relation, and deformation equivalent manifolds
-  are diffeomorphic, by SmoothBundlesConnections §B1.5): 9.3.
+  through fibres of families; it is an equivalence relation and preserves complex dimension): 9.3.
 
 ### From TauCetiRoadmap.RiemannianGeometry
 
@@ -1625,6 +1630,8 @@ variety in MinimalModelProgramDictionary.
 
 ### From TauCetiRoadmap.SmoothBundlesConnections
 
+- §B1.5 (Ehresmann's fibration theorem and diffeomorphisms between fibres of proper surjective smooth
+  submersions over connected bases): 9.3, applied to each family in the deformation chain.
 - §B2.5 (frame bundles and reductions): 5.1. §B3.3 and §B5.2 (the Levi-Civita connection on the
   frame bundle; holonomy): 6.1, beside RiemannianGeometry §1.4, which specialises them.
 
