@@ -54,6 +54,8 @@ Let `Γ` be a profinite group and `∂ : H̃ → H` a crossed module of discrete
 
 ([J.-P. Labesse — Cohomologie, stabilisation et changement de base](https://www.numdam.org/item/AST_1999__257__R1_0.pdf), §1.1–1.2, Définition 1.1.1, Lemme 1.2.1, Proposition 1.2.2, pp. 9–20; [M. Kisin — Mod p points on Shimura varieties of abelian type](https://people.math.harvard.edu/~kisin/dvifiles/lr.pdf), §3.2.7, items (1)–(2) p. 41 and (3)–(4) p. 42; [T. Kaletha — Rigid inner forms of real and p-adic groups](https://arxiv.org/abs/1304.3292v5), arXiv v5, §3.4 (pp. 15–16): `H¹_sc(Γ, G) ≅ H¹(Γ, G_sc → G)`.)
 
+*In Tau Ceti:* `TauCeti.CrossedModule.H0`, `TauCeti.CrossedModule.H0.ofFixedPoints`, `TauCeti.CrossedModule.H0.toH1`, `TauCeti.CrossedModule.H1`, `TauCeti.CrossedModule.H1.ofH1`.
+
 The interface consists of the following operations and identities.
 
 - `H¹(Γ, H)` for a profinite `Γ` acting continuously on a discrete group `H`: continuous cocycles modulo twisted conjugation, a pointed set.
