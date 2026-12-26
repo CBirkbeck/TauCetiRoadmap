@@ -204,8 +204,8 @@ proof of `M ≅[L] N`.
 - The finite order-preserving partial maps from `ℚ` to `ℝ` form a back-and-forth family, so
   `(ℚ, <) ≅ (ℝ, <)` elementarily, though they are not isomorphic.
 - `ℤ` and `ℤ ⊕ₗ ℤ` are elementarily equivalent as orders but not potentially isomorphic (Tau Ceti
-  `elementarilyEquivalent_int_sumLex_int` and `not_potentialIso_int_sumLex_int`), so no
-  back-and-forth family links them: the converse of 1.2 fails.
+  `TauCeti.elementarilyEquivalent_int_sumLex_int` and `TauCeti.not_potentialIso_int_sumLex_int`),
+  so no back-and-forth family links them: the converse of 1.2 fails.
 
 ### Dependencies
 
@@ -227,18 +227,17 @@ Mathlib `PartialEquiv`, `PartialEquiv.toEquiv`, `PartialEquiv.toEmbeddingOfEqTop
 
 ### 2.2 The Mathlib criteria
 
-Built here with the names and statements of the Mathlib series (these are its names, and only
-the second is prototyped in `Suggested.lean`):
+Built here with the statements of the Mathlib series (the names in code font are the series'
+own, and only the second is prototyped in `Suggested.lean`):
 
-- `hasQuantifierElimination_iff_finite_isQFEquivalent`: finitely many free variables suffice;
+- the finite-variable criterion: finitely many free variables suffice;
 - `hasQuantifierElimination_iff_ex_isQFEquivalent_of_isQF`: elimination of one existential
   quantifier from quantifier-free formulas suffices (Tent–Ziegler Lem. 3.2.4);
-- `isQFEquivalent_iff_realize_iff_of_embeddings`: `φ` is equivalent to a quantifier-free formula
-  if and only if its truth is preserved between models embedding a common structure;
-- `hasQuantifierElimination_of_exists_realize_of_embeddings`: the witness-transfer criterion
-  (Tent–Ziegler Thm. 3.2.5);
+- the embedding test: `φ` is equivalent to a quantifier-free formula if and only if its truth is
+  preserved between models embedding a common structure;
+- the witness-transfer criterion (Tent–Ziegler Thm. 3.2.5);
 - `IsElementaryExtensionPair` and its finitely generated and `< κ`-generated forms, with
-  `hasQuantifierElimination_of_isElementaryExtensionPair` and its two variants.
+  the criterion that derives quantifier elimination from the first, and two variants of it.
 
 ### 2.3 The saturated extension test
 
@@ -540,11 +539,8 @@ Boundaries:
 
 The series [mathlib4#41112](https://github.com/leanprover-community/mathlib4/pull/41112)–#41116,
 file `Mathlib/ModelTheory/QuantifierElimination.lean` (shape only): `Theory.IsQFEquivalent`,
-`Theory.HasQuantifierElimination`,
-`hasQuantifierElimination_iff_finite_isQFEquivalent`,
-`hasQuantifierElimination_iff_ex_isQFEquivalent_of_isQF`,
-`isQFEquivalent_iff_realize_iff_of_embeddings`,
-`hasQuantifierElimination_of_exists_realize_of_embeddings`, `IsElementaryExtensionPair`,
+`Theory.HasQuantifierElimination`, the first four criteria of 2.2 above (the second is
+`hasQuantifierElimination_iff_ex_isQFEquivalent_of_isQF`), `IsElementaryExtensionPair`,
 `IsElementaryExtensionPairFG`, `IsElementaryExtensionPairCardinalLTGenerated`.
 
 ### From Tau Ceti
@@ -554,7 +550,7 @@ file `Mathlib/ModelTheory/QuantifierElimination.lean` (shape only): `Theory.IsQF
 - `TauCeti.PotentialIso` (`TauCeti/ModelTheory/BackAndForth/PotentialIso.lean`),
   `PotentialIso.infEquivAt`, `InfEquivAt.elementarilyEquivalent`, `karp_theorem`
   (`TauCeti/ModelTheory/BackAndForth/Karp.lean`).
-- `elementarilyEquivalent_int_sumLex_int`, `not_potentialIso_int_sumLex_int`
+- `TauCeti.elementarilyEquivalent_int_sumLex_int`, `TauCeti.not_potentialIso_int_sumLex_int`
   (`TauCeti/ModelTheory/BackAndForth/DiscreteOrder.lean`), for the Checks of Layer 1.
 - `AElementary`, `aElementary_iSup` (`TauCeti/ModelTheory/ModelExistence/AElementary.lean`,
   `DirectedUnion.lean`).
