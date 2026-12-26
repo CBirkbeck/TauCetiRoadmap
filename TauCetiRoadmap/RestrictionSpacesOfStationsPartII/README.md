@@ -38,7 +38,7 @@ Below, Layer 1 treats widths, matrices, coordinates, motors and sections, crops,
 - **Junk values.** step(p, x) = 0 for x ≤ 0; log 0 = 0 (Mathlib's logarithm), so home(0) = logSize(0) = 0; coeff(x) = 0 for x not integral; den = ⊥ for plain sheets; and, for plates satisfying the hot page, the hot object Y(s, p, m) of a slot s that is not live is the window Vy(μ_s, p) (3.11(18)).
 - **Conventions with witnesses.**
   - *≲ forgives tiny excess.* 1/n ≲ 0 holds, 1/n being tiny at v(sharp) (1.2(d)), while 1/n ≤ 0 fails; so Pass(x, x, A + A′) follows from Pass(x, x, A) and Pass(x, x, A′) although ht(A + A′) may exceed max(ht A, ht A′) by 1/n.
-  - *A positive shift shrinks.* cost(s, p, twist(canon, e)) = −unit·res(fare(p, e)·ν_s) ≤ 0 for e ≥ 0 (3.11(21)–(22)), and the image of that mode in the canonical one has dimension B·unit·res μ_s − unit·res(fare(p, e)·ν_s), at most dim Y(s, p, canon) (3.11, Checks).
+  - *A positive shift shrinks.* cost(s, p, twist(canon, e)) = −unit·res(fare(p, e)·ν_s) ≤ 0 for e ∈ ℕˢ with load(e) moderate at d, live s and p in the menu (3.11(21)–(22), with unit ≥ 0 by 3.8(1)), and the image of that mode in the canonical one has dimension B·unit·res μ_s − unit·res(fare(p, e)·ν_s), at most dim Y(s, p, canon) (3.11, Checks).
   - *The flag.* flag(ratio) = 0 and flag(canon) = flag(sep) = 1, for every twist of these.
   - *Steps round up.* step(p, log p/(2n)) = ⌈1/2⌉ = 1, whose fare log p/n exceeds log p/(2n).
   - *A notch keeps one order.* ord(notch(s, 0)) = 1, not 0 (1.6, Checks).
