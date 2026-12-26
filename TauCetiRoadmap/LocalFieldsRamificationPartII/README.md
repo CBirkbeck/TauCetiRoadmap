@@ -1424,7 +1424,10 @@ geometry*, arXiv:math/0303200, 2003, §2.3, for the graded ring and initial form
   field, it is the Gauss valuation of ClassicalAdicEtaleCohomology §5.3; for `M = ℕ` and `A` a
   field, it is, read additively, the Gauss valuation with the weight `γ(1)` of clause (e) of the
   section *The graded ring of a valuation and Gauss valuations*, which adds its extension to the
-  rational function field and its value group. *Graded domains:* if a
+  rational function field and its value group. For `γ = 0` and `v = −log|·|` with `|·|` a
+  nonarchimedean absolute value with real values, so that `v` has zero support, `v_0` is minus the
+  logarithm of the Gauss norm `max_m |a_m|`, and its multiplicativity is Tau Ceti's
+  `AddMonoidAlgebra.gaussNorm_mul`. *Graded domains:* if a
   domain `A` is graded by a commutative monoid `M` and `χ : M → Γ` is additive and injective, then
   `f = Σ_d f_d ↦ min{χ(d) : f_d ≠ 0}` is a valuation of `A` with zero support, hence of `Frac A`; the
   component of `f` of least `χ`-value is multiplicative in `f`; and every valuation `w` of `A` with
@@ -1458,8 +1461,10 @@ gives, in its least value, a relation among the symbols. For a coarsening `w`, `
 `gr_w A` a valuation `v̄`, with `v̄(in(a)) = v(a)` on homogeneous elements and `v̄` of a sum the value of
 its component of least `w`-degree; `gr_v A` is the graded ring of `v̄`, which is trivial on `k`, and the
 inequality of that section applies to `gr_w A`. In the finitely generated case, the formula
-`trdeg_k gr_v K = rr(Γ_v) + trdeg_k κ_v` of that section (Teissier 2003, Proposition 3.5, for the
-valuation ring of `v`, whose graded ring has `gr_v K` as a localisation) gives `ρ + τ = trdeg_k K`
+`trdeg_k gr_v K = rr(Γ_v) + trdeg_k κ_v` of that section (Teissier 2003, Proposition 3.5, applied to the
+valuation ring of `v`, whose graded ring has `gr_v K` as a localisation, gives
+`trdeg_(κ_v) gr_v K = rr(Γ_v)` over its residue field `κ_v`; additivity of transcendence degree over
+`k ⊆ κ_v` adds `trdeg_k κ_v`) yields `ρ + τ = trdeg_k K`
 for `ρ = rr(Γ_v)` and `τ = trdeg_k κ_v`. Take `x_1, …, x_ρ` whose values are a
 basis of `ℚ ⊗ Γ_v` and units `y_1, …, y_τ` whose residues are a transcendence basis of `κ_v/k`. Their
 symbols are algebraically independent over `k` by (a), so by the transfer of independence of that
@@ -1471,7 +1476,7 @@ linearly independent over `K₀`, as in the route of §5.3; so the value group o
 
 *Needs:* §5.3; the section *The graded ring of a valuation and Gauss valuations* of this layer;
 Mathlib `AddMonoidAlgebra`, `UniqueSums`, `Algebra.trdeg`, `AlgebraicIndependent`; Tau Ceti
-`Valuation.gauss`, `Valuation.le_gauss_iff`.
+`Valuation.gauss`, `Valuation.le_gauss_iff`, `AddMonoidAlgebra.gaussNorm_mul`.
 
 **Checks.**
 - For `k[t]` with the `t`-adic valuation, `gr_v k[t] = k[τ]` with `τ` the symbol of `t`, in degree `1`,
@@ -1500,6 +1505,9 @@ Abhyankar inequality for the `t`-adic and Gauss valuations (§5.3).
 Layers 1–2 (§1.5, §§2.1–2.7); ClassicalAdicEtaleCohomology §5.3 (§5.5); Mathlib valuation subrings,
 `ringKrullDim`, `Algebra.trdeg`, `AlgebraicIndependent`; Tau Ceti `TauCeti.ConvexSubgroup`,
 `Valuation.coarsenByUnits`. Layers 3 and 4 are not used, and Layer 0 only through Layer 2.
+§5.7 uses §5.3, the section *The graded ring of a valuation and Gauss valuations* of this layer,
+Mathlib `AddMonoidAlgebra` and `UniqueSums`, and Tau Ceti `Valuation.gauss`, `Valuation.le_gauss_iff`
+and `AddMonoidAlgebra.gaussNorm_mul`.
 
 ## Layer 6: the tameness theorem and the separable export
 
@@ -1642,6 +1650,11 @@ Layer 0, Layer 2, Layer 4 (§4.5) and Layer 5 (§§5.1–5.3, 5.6); Layers 1 and
 - QuadraticFormInvariantsPartII consumes the valued henselization (§§1.2–1.3), Krasner's lemma
   over a henselian base and decompletion (§§4.1–4.2), and the composed valuations and height bound
   of Layer 5.
+- ResolutionInPositiveCharacteristicPartII consumes the graded-domain clause of §5.7(b) in its 2.2,
+  compares its 7.4 with the minimality in that clause, and uses §5.7(a) in its 3.3 through
+  DefectOfValuedFields §2.7.
+- DefectOfValuedFields §2.7 consumes §5.7: the graded ring and the principal symbols in additive
+  notation, and, from (a), the nonzero homogeneous pieces of `gr_v K` as lines over the residue field.
 
 ## Worked examples
 
@@ -1826,6 +1839,10 @@ criteria (Layer 5); and the general tameness theorem with its separable export (
   presentation); `HomogeneousLocalization.Away`,
   `Mathlib/RingTheory/GradedAlgebra/HomogeneousLocalization.lean` (the degree-zero part `S_(f)` of
   the localization of a graded ring at a homogeneous element). Used in §1.5.
+- `AddMonoidAlgebra`, `Mathlib/Algebra/MonoidAlgebra/Defs.lean` (the monoid algebra `A[M]`), and
+  `UniqueSums`, `Mathlib/Algebra/Group/UniqueProds/Basic.lean` (any two nonempty finite subsets `S`,
+  `T` of `M` have a sum `s + t` with `s ∈ S` and `t ∈ T` that no other pair of `S × T` gives). Used in
+  §5.7(b).
 
 ### From Tau Ceti
 
@@ -1926,6 +1943,15 @@ criteria (Layer 5); and the general tameness theorem with its separable export (
   `TauCeti.StrictHenselization.existsUnique_lift` (`Lift.lean`), functoriality
   `TauCeti.StrictHenselization.map` (`Map.lean`) and the local map from the henselization
   `TauCeti.StrictHenselization.fromHenselization` (`FromHenselization.lean`).
+- `Valuation.gauss` and `Valuation.le_gauss_iff`,
+  `TauCeti/RingTheory/Polynomial/Gauss/Valuation/Basic.lean`: for a valuation `v` of a ring and a
+  radius `r`, the Gauss valuation `Σ_i a_i X^i ↦ max_i v(a_i)·r^i` of the polynomial ring, and its
+  maximality: a valuation `w` of the polynomial ring is at most it everywhere exactly when `w ≤ v` on
+  constants and `w(X) ≤ r`. `AddMonoidAlgebra.gaussNorm_mul`,
+  `TauCeti/Algebra/MonoidAlgebra/GaussNorm.lean`: for a nonarchimedean absolute value with real
+  values and exponents with unique sums, the largest absolute value of a coefficient is multiplicative
+  on the monoid algebra. §5.7(b) names the first two as its case `M = ℕ`, and the third as its
+  multiplicativity for `γ = 0` and a real-valued `v`.
 
 ### From TauCetiRoadmap.SchemeAndStackFoundations
 
@@ -2041,6 +2067,9 @@ criteria (Layer 5); and the general tameness theorem with its separable export (
   (tag 053G).
 - **rg71**: M. Raynaud, L. Gruson, *Critères de platitude et de projectivité. Techniques de
   « platification » d'un module*, Inventiones Mathematicae 13 (1971), 1–89: Corollaire 3.4.7.
+- **Tei03**: B. Teissier, *Valuations, deformations, and toric geometry*, arXiv:math/0303200v1
+  (2003), arXiv pagination: §2.3, p. 11 (the graded ring of a valuation and initial forms);
+  Proposition 3.5, p. 19 (its transcendence degree).
 
 ### Notes on the sources
 
