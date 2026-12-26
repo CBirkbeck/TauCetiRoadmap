@@ -417,7 +417,7 @@ are unique, and every derivation of `K` into itself is `Σ_k D(x_k)·∂_k`. Pro
   p-basis exactly when `J_x(y) = det(∂_j y_i) ≠ 0`; and for p-bases `x`, `y`, `z` of length `N`,
   `J_x(z) = J_x(y)·J_y(z)`.
 - (b) *Lifts* (`DerivedDeRham.existsUnique_lift_of_isPBasis`): let `k ⊆ K` be a perfect subfield and
-  `B` a `k`-algebra of characteristic `p` that is complete and separated for an ideal `I`. Every
+  `B` a `k`-algebra (so `p = 0` in `B`) that is complete and separated for an ideal `I`. Every
   `k`-algebra map `φ : K → B/I`, together with lifts `b_i ∈ B` of the `φ(x_i)`, has a unique `k`-algebra
   lift `K → B` sending each `x_i` to `b_i`. In particular, for each `i` there is a unique `k`-algebra
   map `τ : K → K⟦T⟧` with constant term the identity, `τ(x_i) = x_i + T` and `τ(x_l) = x_l` for
@@ -5404,6 +5404,10 @@ along flat local homomorphisms for the additivity of its virtual dimension.
 ResolutionInPositiveCharacteristicPartIII uses the p-bases of fields of §0.23 in its §2.1, and §0.27
 in its §§2.4, 3.2 and 4.1: the Jacobian criterion (clause (a)), the lift along a p-basis (clause (b))
 and p-bases as separating transcendence bases (clause (c)).
+
+DefectOfValuedFields §8.5 uses the p-bases of fields of §0.23, and clause (c) of §0.27 to count the
+members of p-bases of a function field over a perfect field, of its residue field and of a subfield of
+that residue field.
 
 ## Provenance: existing formalizations outside Tau Ceti
 

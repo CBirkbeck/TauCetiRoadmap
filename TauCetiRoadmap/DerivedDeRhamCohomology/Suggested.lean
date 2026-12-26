@@ -207,12 +207,12 @@ theorem TauCetiRoadmap.DerivedDeRhamCohomology.DerivedDeRham.isPBasis_iff_det_ne
   sorry
 
 /-- **Lifts along a p-basis** (README 0.27(b)). Let `k ⊆ K` be a perfect subfield, `x` a finite
-p-basis of `K`, and `B` a `k`-algebra of characteristic `p`, complete and separated for an ideal `I`.
+p-basis of `K`, and `B` a `k`-algebra (so `p = 0` in `B`), complete and separated for an ideal `I`.
 A `k`-algebra map `φ : K → B/I`, with lifts `b i` of the `φ (x i)`, has a unique `k`-algebra lift
 `ψ : K → B` with `ψ (x i) = b i`. -/
 theorem TauCetiRoadmap.DerivedDeRhamCohomology.DerivedDeRham.existsUnique_lift_of_isPBasis (p : ℕ)
     [Fact p.Prime] (k K B : Type*) [Field k] [PerfectField k] [Field K] [CharP K p] [Algebra k K]
-    [CommRing B] [Algebra k B] [CharP B p] (I : Ideal B) [IsAdicComplete I B] {N : ℕ}
+    [CommRing B] [Algebra k B] (I : Ideal B) [IsAdicComplete I B] {N : ℕ}
     {x : Fin N → K} (hx : TauCetiRoadmap.DerivedDeRhamCohomology.DerivedDeRham.IsPBasis p K x)
     (φ : K →ₐ[k] B ⧸ I) (b : Fin N → B) (hb : ∀ i, Ideal.Quotient.mk I (b i) = φ (x i)) :
     ∃! ψ : K →ₐ[k] B, (∀ f, Ideal.Quotient.mk I (ψ f) = φ f) ∧ ∀ i, ψ (x i) = b i := by
