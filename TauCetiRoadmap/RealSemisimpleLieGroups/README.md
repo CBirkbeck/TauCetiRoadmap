@@ -587,8 +587,9 @@ Let `G` be a connected Lie group with semisimple Lie algebra `𝔤₀`, `θ` a C
 (Conventions), longest element `w₀` of `W(Σ)` and opposition involution `ι = −w₀`. Call `g ∈ G`
 **elliptic** if `Ad(g)` is semisimple with all its complex eigenvalues of modulus `1`, and
 **unipotent** if `g = lieExp N` with `ad N` nilpotent; hyperbolic elements are those of §2.4. Prove
-the **Jordan decomposition**: every `g ∈ G` is in exactly one way a product `g = g_e g_h g_u` of
-pairwise commuting elements with `g_e` elliptic, `g_h` hyperbolic and `g_u` unipotent. Route:
+the **Jordan decomposition** (`existsUnique_jordanDecomposition`): every `g ∈ G` is in exactly
+one way a product `g = g_e g_h g_u` of pairwise commuting elements with `g_e` elliptic, `g_h`
+hyperbolic and `g_u` unipotent. Route:
 `Ad(g)` is in exactly one way a product `e·h·u` of commuting automorphisms of `𝔤₀`, with `e`
 semisimple with eigenvalues of modulus `1`, `h` diagonalizable over `ℝ` with positive eigenvalues
 and `u` unipotent, each a real polynomial in `Ad(g)` (the additive Jordan–Chevalley decomposition,
@@ -614,8 +615,9 @@ closed chamber that is `Ad(G)`-conjugate to `X`, where `g_h = lieExp X`
   `e_i − e_j`, `i < j`, `λ(g) = diag(log|λ₁(g)|, …, log|λ_d(g)|)`, where
   `|λ₁(g)| ≥ ⋯ ≥ |λ_d(g)|` are the moduli of the complex eigenvalues of `g`, with multiplicity.
 
-(Quint, *Divergence exponentielle des sous-groupes discrets en rang supérieur*, Comment. Math.
-Helv. 77 (2002), §II.2.4, for the groups of real points of connected reductive groups, where an
+(Kostant, *On convexity, the Weyl group and the Iwasawa decomposition*, Proposition 2.1, p. 419,
+for the decomposition; Quint, *Divergence exponentielle des sous-groupes discrets en rang supérieur*,
+author’s copy, §II.2.4, for the groups of real points of connected reductive groups, where an
 elliptic element is a semisimple element of a compact subgroup.)
 
 **Checks.**
@@ -1196,7 +1198,7 @@ through `Ad`, to `X_{𝔤₀} = Int(𝔤₀)/K_θ`, and the isometry carries `d_
 distance of `Int(𝔤₀)`; `λ(g)` depends only on `Ad(g)` (§2.6). So it suffices to take
 `G = Int(𝔤₀)`, the identity component of the group of real points of the adjoint group of `𝔤₀`,
 where the formula is Quint's (*Divergence exponentielle des sous-groupes discrets en rang
-supérieur*, Comment. Math. Helv. 77 (2002), §II.2.5, the spectral radius formula, for the groups
+supérieur*, author’s copy, §II.2.5, the spectral radius formula, for the groups
 of real points of connected reductive groups).
 
 **Checks.**
@@ -1242,6 +1244,9 @@ ShimuraData (Hermitian symmetric spaces as Riemannian symmetric spaces),
 NoncompactQuantumSymmetry (Cartan involutions, `Int(𝔤₀)`, maximal compact subgroups), and
 roadmaps on lattices in semisimple groups, character varieties of surface groups, and complex
 hyperbolic geometry.
+
+NonpositiveCurvatureAndDiscreteGroupsDictionary §§3.1–3.2 use §2.6 and §5.8 for the Jordan
+projection and its asymptotic-displacement formula.
 
 ## Scope and ownership
 
@@ -1392,6 +1397,8 @@ Richardson–Slodowy), which consume §2.5 and Layer 0.
   `Bundle.RiemannianBundle`, `IsRiemannianManifold`, `Manifold.riemannianEDist`,
   `CovariantDerivative.leviCivitaConnection`, `SimplyConnectedSpace`.
 - Order: `Maximal` (for maximal abelian subspaces), `Module.finrank`.
+- Jordan–Chevalley decomposition: `Module.End.exists_isNilpotent_isSemisimple`
+  (`Mathlib/LinearAlgebra/JordanChevalley.lean`).
 
 ### From Tau Ceti
 
@@ -1523,3 +1530,6 @@ Richardson–Slodowy), which consume §2.5 and Layer 0.
 - O. García-Prada, P. B. Gothen and I. Mundet i Riera, *The Hitchin–Kobayashi correspondence, Higgs
   pairs and surface group representations*, arXiv:0909.4487 (v3, 2012): §2.1 and §2.4 (parabolic
   subgroups of a complex reductive group and the groups `P_s`).
+- J.-F. Quint, *Divergence exponentielle des sous-groupes discrets en rang supérieur*, Comment.
+  Math. Helv. 77 (2002), 563–608: [author’s copy](https://imag.umontpellier.fr/~quint/Publications/divergence.pdf),
+  §§II.2.4–II.2.5 (Jordan and Cartan projections and the spectral radius formula).
