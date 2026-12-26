@@ -427,7 +427,7 @@ For a field and a finite family these are the p-bases of §0.23, Tau Ceti's `Tau
   over every perfect subfield of `R`. If the Frobenius of `R` is finite and `x` p-spans `S⁻¹R`, then
   one `m ∈ S` has `m^p·r` in the image of `(c_e) ↦ Σ_e c_e^p·x^e` for every `r ∈ R`.
 - (b) *Differentials.* For a p-basis `x`, here and in (c) and (d): the differentials `dx_i` form a
-  basis of `Ω_(R/𝔽_p)`; a derivation of `R` into an `R`-module is determined by its values on the
+  basis of `Ω¹_(R/F_p)`; a derivation of `R` into an `R`-module is determined by its values on the
   `x_i`, which may be prescribed freely; and for a finite p-basis, a family `y` with as many members
   is a p-basis exactly when the matrix `(∂_j y_i)`, for the derivations `∂_j` dual to `x`, is
   invertible. For a field this last assertion is the Jacobian criterion of clause (a) of the section
@@ -445,7 +445,7 @@ For a field and a finite family these are the p-bases of §0.23, Tau Ceti's `Tau
   every perfect subring of `R`. For a field over a perfect subfield `k` and a complete `S`, clause (b)
   of the section *p-bases of fields: Jacobians, Hasse–Schmidt lifts and transcendence bases* states
   these lifts as `k`-algebra maps.
-- (e) *Relative formal smoothness.* For a map `k → R` of `𝔽_p`-algebras: if the image of a family of
+- (e) *Relative formal smoothness.* For a map `k → R` of `F_p`-algebras: if the image of a family of
   `k` p-spans `R`, then `R` is formally unramified over `k`; if `R` has a p-basis of which the image
   family of a p-spanning family of `k` is a subfamily, then `R` is formally smooth over `k`; and if the
   image family of a p-spanning family of `k` is itself a p-basis of `R`, then `R` is formally étale
@@ -488,41 +488,62 @@ When `a^p = 0` on `I`, put `g(Σ_e c_e^p·x^e) = Σ_e ĉ_e^p·y^e` with `ĉ_e` a
 many square-zero steps, and in the complete case `g` is the limit of the maps to `S/I^n`. For power
 series take `S = B[[T]]` and `σ` the constant term; for `c = d^(p^m)` in a perfect subring,
 `g(c) − f(c)` lies in `(T)^(p^m)` for every `m`. (e) The image of `k` and `R^p` generate `R`, so
-`Ω_(R/k) = 0`. For formal smoothness, lift along a square-zero `S → T` by (d), choosing the lift of each
+`Ω¹_(R/k) = 0`. For formal smoothness, lift along a square-zero `S → T` by (d), choosing the lift of each
 member of the image of the p-spanning family of `k` to be its image in `S`: then the lift agrees with
 `k → S` on the p-spanned `k`. Étale is smooth and unramified. (f) `[L : K^p]` is
-`[L : L^p]·[L^p : K^p] = [L : L^p]·[L : K]` through Frobenius, and also `[L : K]·[K : K^p]`. A finite
-p-independent family of an algebraic `L` is p-independent in a finite subextension. A separable
-algebraic `L` is `L^p·K`, so a p-basis of `K` spans `L` over `L^p`. Separability of `L/K` is the linear
-disjointness of `L` and `K^(1/p)` over `K`, that is, under Frobenius, of `L^p` and `K` over `K^p`. A
-p-basis of `k` and a transcendence basis `T` give a p-basis of `k(T)`, and `K` is algebraic over `k(T)`,
-finite when `K/k` is finitely generated. (g) The first clause and the regularity criterion are those of
-the section *p-bases of local rings and regularity over a perfect field*, with
-`trdeg_k R = dim R + trdeg_k κ` and `embdim R ≥ dim R`. A finite p-basis gives, by (b), derivations into
-`κ` determined by, and freely prescribed on, its members, all `k`-linear as they kill `k = k^p`; so
-their space has its size, and with formal smoothness over `k`, hence regularity, that size is
-`trdeg_k R`. For regular `R`, a regular system of parameters and units whose residues are a separating
-transcendence basis of `κ` over `k` have differentials forming a basis of `Ω_(R/k) ⊗ κ`, by the exact
-sequence `0 → 𝔪/𝔪² → Ω_(R/k) ⊗ κ → Ω_(κ/k) → 0`; their differentials generate `Ω_(R/k)` by Nakayama, so
-they p-span `R` as in (b), with `trdeg_k R` members. A family on which the `k`-derivations into `κ` are
-determined by their values, which may be prescribed freely, has `trdeg_k R` members whose differentials
-are a basis of `Ω_(R/k) ⊗ κ`, and the same argument applies; partial parameters have independent
-differentials there, and are completed by members of a p-spanning family, whose differentials span it.
+`[L : L^p]·[L^p : K^p] = [L : L^p]·[L : K]` through Frobenius, and also `[L : K]·[K : K^p]`. For an
+algebraic `L` and `[K : K^p] = p^r` finite, a finite p-independent family of `L` is p-independent in a
+finite subextension, so it has at most `r` members. A separable algebraic `L` is `L^p·K`, so a p-basis
+of `K` p-spans `L`, and it stays p-independent there by the separability criterion. For an algebraic
+`L` and `[K : K^p]` infinite, let `L_s` be the separable closure of `K` in `L`; a p-basis of `K` p-spans
+it, so `[L_s : L_s^(p^m)] ≤ [K : K^p]^m = [K : K^p]` for every `m ≥ 1`. The `u ∈ L` with
+`u^(p^n) ∈ L_s` form a field `L_n` with `L_s^(p^(n+1)) ⊆ L_n^(p^(n+1)) ⊆ L_n^(p^n) ⊆ L_s`, so
+`[L_n : L_n^p] = [L_n^(p^n) : L_n^(p^(n+1))] ≤ [L_s : L_s^(p^(n+1))] ≤ [K : K^p]`. As `L` is purely
+inseparable over `L_s`, it is the union of the `L_n`, and the union of p-bases of the `L_n`, with at
+most `ℵ₀·[K : K^p] = [K : K^p]` members, p-spans `L`; hence `[L : L^p] ≤ [K : K^p]`. For the
+separability criterion, `L/K` is separable, and also geometrically reduced, exactly when the `p`-th
+powers of `K`-linearly independent elements of `L` are `K`-linearly independent ([StacksAlg] Lemma
+10.44.2, Tag 030W, p.103; Tau Ceti `TauCeti.linearIndepOn_pow_of_isGeometricallyReduced` and
+`TauCeti.isGeometricallyReduced_iff_isTranscendentalSeparable`, with Mathlib
+`exists_isTranscendenceBasis_and_isSeparable_of_linearIndepOn_pow_of_essFiniteType` on the finitely
+generated subextensions). Under Frobenius this says that `L^p` and `K` are linearly disjoint over
+`K^p`, which, read on the `K^p`-basis of `K` formed by the p-monomials of a p-basis of `K`, says that
+this p-basis stays p-independent in `L`. A p-basis of `k` and a transcendence basis `T` give a p-basis
+of `k(T)`, and `K` is algebraic over `k(T)`, finite when `K/k` is finitely generated. (g) The first
+clause and the regularity criterion are those of the section *p-bases of local rings and regularity
+over a perfect field*, with `trdeg_k R = dim R + trdeg_k κ` and `embdim R ≥ dim R`. A finite p-basis
+gives, by (b), derivations into `κ` determined by, and freely prescribed on, its members, all
+`k`-linear as they kill `k = k^p`; so their space has its size, and with formal smoothness over `k`,
+hence regularity, that size is `trdeg_k R`. For regular `R`, a regular system of parameters and units
+whose residues are a separating transcendence basis of `κ` over `k` have differentials forming a basis
+of `Ω¹_(R/k) ⊗ κ`, by the exact sequence `0 → 𝔪/𝔪² → Ω¹_(R/k) ⊗ κ → Ω¹_(κ/k) → 0`; their
+differentials generate `Ω¹_(R/k)` by Nakayama, so they p-span `R` as in (b), with `trdeg_k R`
+members. The finiteness of `R` over `R^p` that Nakayama needs there holds because `R` is essentially
+of finite type over the perfect `k`: a localisation of a `k`-algebra generated by finitely many `z_j`
+is generated over its `p`-th powers by the monomials in the `z_j` with exponents below `p`. A family
+on which the `k`-derivations into `κ` are determined by their values, which may be prescribed freely,
+has `trdeg_k R` members whose differentials are a basis of `Ω¹_(R/k) ⊗ κ`, and the same argument
+applies; partial parameters have independent differentials there, and are completed by members of a
+p-spanning family, whose differentials span it.
 
 *Needs:* §0.23; the section *p-bases of local rings and regularity over a perfect field* of this
 layer; Mathlib `KaehlerDifferential`, `Derivation`, `Algebra.FormallySmooth`,
 `Algebra.FormallyUnramified`, `Algebra.FormallyEtale`, `IsRegularLocalRing`, `IsTranscendenceBasis`,
-`PowerSeries`; Tau Ceti `TauCeti.IsPBasis`, `TauCeti.IsPBasis.kaehlerBasis`,
-`TauCeti.isPBasis_iff_linearIndependent_and_span_D`, `TauCeti.IsRegularLocalRing.of_formallySmooth`.
+`PowerSeries`, `IsAdicComplete`, `Algebra.EssFiniteType`, `Algebra.trdeg`, `ringKrullDim`,
+`separableClosure`, `Algebra.IsTranscendentalSeparable`,
+`exists_isTranscendenceBasis_and_isSeparable_of_linearIndepOn_pow_of_essFiniteType`; Tau Ceti
+`TauCeti.IsPBasis`, `TauCeti.IsPBasis.kaehlerBasis`, `TauCeti.isPBasis_iff_linearIndependent_and_span_D`,
+`TauCeti.IsRegularLocalRing.of_formallySmooth`, `TauCeti.linearIndepOn_pow_of_isGeometricallyReduced`,
+`TauCeti.isGeometricallyReduced_iff_isTranscendentalSeparable`.
 
 **Checks.**
 
-- `𝔽_p[t]` has the p-basis `t`, and `t + t^p` is another (Jacobian `1`); `t^(p+1)` is not, its
-  Jacobian `t^p` not being a unit, and indeed `t ∉ 𝔽_p[t^p, t^(p+1)]`.
+- `F_p[t]` has the p-basis `t`, and `t + t^p` is another (Jacobian `1`); `t^(p+1)` is not, its
+  Jacobian `t^p` not being a unit, and indeed `t ∉ F_p[t^p, t^(p+1)]`.
 - A nonreduced ring has no p-independent family: in `k[η]/(η²)`, `c ↦ c^p` kills `η`.
-- Formal smoothness relative to `k` needs the base in the p-basis: `𝔽_p(s^(1/p))` has the p-basis
-  `s^(1/p)` and is not formally smooth over `𝔽_p(s)`, whose p-basis `s` is a `p`-th power there.
-- Over the imperfect `k = 𝔽_p(s)`, `K = k(t)` has the p-basis `(s, t)` and p-rank `2 = 1 + 1`, as (f)
+- Formal smoothness relative to `k` needs the base in the p-basis: `F_p(s^(1/p))` has the p-basis
+  `s^(1/p)` and is not formally smooth over `F_p(s)`, whose p-basis `s` is a `p`-th power there.
+- Over the imperfect `k = F_p(s)`, `K = k(t)` has the p-basis `(s, t)` and p-rank `2 = 1 + 1`, as (f)
   says; its separating transcendence basis `t` over `k` is not a p-basis, so the identification that
   (f) recalls needs `k` perfect.
 - For `R = k[t², t³]` localised at the origin, over a perfect `k`, the derivations into `κ = k` form a
