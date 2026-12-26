@@ -136,8 +136,11 @@ ideal of series with f₀ = 0 and 𝔪ⁿ the series with f_d = 0 for d < n (Der
 subset U is the intersection of the U + 𝔪ⁿ (Derksen–Weyman–Zelevinsky, (2.3)). The order of a
 nonzero series is the least d with f_d ≠ 0.
 
-Prove that k⟨⟨Q⟩⟩ is a complete separated topological k-algebra in which kQ is dense, that
-𝔪ⁿ ∩ kQ is `TauCeti.pathSpan k Q n`, the span of the paths of length at least n, and that 𝔪ⁿ is the
+Give kQ the discrete uniform structure. Mathlib's `PowerSeries.WithPiTopology` then makes
+`PowerSeries (TauCeti.pathAlgebra k Q)` a complete Hausdorff topological ring. Prove that
+k⟨⟨Q⟩⟩ is a closed subalgebra of it, each condition on one coefficient being closed, and so
+complete and separated; that its subspace topology is the 𝔪-adic one, in which kQ is dense; that
+𝔪ⁿ ∩ kQ is `TauCeti.pathSpan k Q n`, the span of the paths of length at least n; and that 𝔪ⁿ is the
 n-th power of the ideal 𝔪, since there are finitely many paths of each length. Let Q′ be a second
 finite quiver on the same vertex set. An algebra homomorphism k⟨⟨Q⟩⟩ → k⟨⟨Q′⟩⟩ that fixes every
 vertex idempotent maps 𝔪 into 𝔪′: the corners eᵢ(−)eⱼ with i ≠ j have no constant terms, and an
