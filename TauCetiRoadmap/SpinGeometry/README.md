@@ -1484,7 +1484,8 @@ a chosen lift. Prove:
 - **Independence of the metric.** The equivalence class of `f*P` does not depend on g, by G4.2's
   metric-change independence, so the diffeomorphisms preserving P depend only on the class of P.
 - **The group and its extension.** The diffeomorphisms preserving P form a subgroup of the
-  orientation-preserving diffeomorphisms (Tau Ceti `TauCeti.Diff`): transport is functorial in f
+  orientation-preserving diffeomorphisms (Tau Ceti `Diffeomorph.orientationPreservingSubgroup`
+  of `TauCeti.Diff`): transport is functorial in f
   up to the equivalences of G4.2, by naturality under pullback and composite metric changes. The
   lifts of one such f form a torsor under the automorphisms of P over the identity of the frame
   bundle, which are multiplication by a locally constant central sign, the group `H⁰(M; ℤ/2)`. The
@@ -1497,8 +1498,11 @@ a chosen lift. Prove:
   of TM along the projection `[0, 1] × M → M` with its pullback along F as oriented bundles, so the
   pullback of P along F is a spin structure of the first; its restrictions to `{0} × M` and
   `{1} × M` are P and `f*P`, and by G4.4 the classes of spin structures for one orientation form an
-  `H¹(·; ℤ/2)`-torsor compatibly with pullback, while restriction `H¹([0, 1] × M; ℤ/2) → H¹(M; ℤ/2)`
-  to either end is inverse to pullback along the projection.
+  `H¹(·; ℤ/2)`-torsor, compatible with pullback by Tau Ceti
+  `TauCeti.OrthonormalFrameLift.twistPullbackEquiv`, while restriction
+  `H¹([0, 1] × M; ℤ/2) → H¹(M; ℤ/2)` to either end is inverse to pullback along the projection
+  by TopologicalKTheory §T6.4's homotopy invariance for numerable principal bundles, applied to
+  the double covers representing H¹.
 
 **Checks.**
 
@@ -1520,8 +1524,10 @@ a chosen lift. Prove:
   the opposite orientation, never equivalent to P (G4.2: equivalences preserve the orientation); the
   reflection of S¹ is not a spin diffeomorphism for either structure in this sense.
 
-*Needs:* G4.2's lifts, pullback, metric-change transport and equivalences; G4.4's torsor of lifts
-and its compatibility with pullback; Tau Ceti `TauCeti.Diff` and `TauCeti.Diffeotopy`.
+*Needs:* G4.2's lifts, pullback, metric-change transport and equivalences; G4.4's torsor of lifts;
+Tau Ceti `TauCeti.OrthonormalFrameLift.twistPullbackEquiv` for twisting compatibility with pullback;
+TopologicalKTheory §T6.4's homotopy invariance for numerable principal bundles;
+Tau Ceti `TauCeti.Diff`, `Diffeomorph.orientationPreservingSubgroup` and `TauCeti.Diffeotopy`.
 
 ### Examples
 
