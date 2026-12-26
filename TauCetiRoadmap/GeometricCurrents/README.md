@@ -1319,7 +1319,9 @@ nonorientable components.
 
 *Needs:* G2, G4c, G4e, G4f; GeometricMeasureTheory §§3.1–3.3 (integer-valued BV functions, their
 derivative measures, and the one-dimensional case used for m = 1) and GeometricMeasureTheory Layer 4
-(the scalar coarea formula and the relative isoperimetric inequality).
+(the scalar coarea formula and the relative isoperimetric inequality), and GeometricMeasureTheory
+§§5.3 and 5.4 (De Giorgi's structure theorem, Federer's theorem and the bound of a perimeter by
+Hᵐ⁻¹ of the essential boundary, for the superlevel and residue sets of φ).
 
 Checks:
 - Let M = U be the open Möbius band B ∖ ∂B of G4f, a nonorientable 2-manifold. The current T of
@@ -1345,20 +1347,30 @@ Route: if F_M^p(T) = 0 then T = 0, F_M^p being a metric (G4h), and S = 0 serves.
 the definition of F_M^p (G4e, with G4c's flat norm), T is the class of A + ∂B for
 integer-rectifiable A and B on M with M(A) + M(B) < 2F_M^p(T), and A is then a k-cycle modulo p,
 since ∂A ≡ ∂T = 0. For k = 0 take ν ≤ 1/2: a 0-chain modulo p of mass less than 1 is 0, a point
-mass mδ_x having mass modulo p dist(m, pℤ) (G4e), so S = B serves. For k ≥ 1 prove the isoperimetric inequality modulo p in a
-Euclidean space ℝᴸ containing M isometrically: a k-cycle modulo p of mass modulo p at most 1 is
+mass mδ_x having mass modulo p dist(m, pℤ) (G4e), so S = B serves. For k ≥ 1 identify M with
+its image under a smooth embedding in a Euclidean space ℝᴸ with injective differential (Mathlib's
+`exists_embedding_euclidean_of_compact`). As M is compact, its Riemannian metric and the metric
+induced from ℝᴸ are comparable, so the masses modulo p of k- and (k + 1)-currents on M computed
+with the two metrics differ by factors depending only on M, k and the embedding, which C and ν
+absorb. Prove the isoperimetric inequality modulo p in ℝᴸ: a k-cycle modulo p of mass modulo p
+at most 1 is
 the boundary modulo p of an integral (k + 1)-current modulo p of mass modulo p at most
 `C(L, k) M^p(A)^((k+1)/k)`, supported within distance `C(L, k) M^p(A)^(1/k)` of spt^p A (G4g),
 by the deformation theorem for flat chains modulo p, with M^p in place of M, proved as a step of
 this section by running G4a's deformation theorem with the masses modulo p of G4e. The
-nearest-point retraction of a tubular neighbourhood of M then carries the filling into M, multiplying its mass
-by at most the (k + 1)-st power of its Lipschitz constant, and `M^p(A)^((k+1)/k) ≤ M^p(A)` once
+nearest-point retraction onto M, smooth on a neighbourhood of M (Tau Ceti's
+`TauCeti.exists_contMDiffOn_nearestPoint_retraction_of_injective`), then carries the filling,
+which lies in that neighbourhood once ν is small, into M, multiplying its mass by at most the
+(k + 1)-st power of its Lipschitz constant on a compact neighbourhood of M (G2), and
+`M^p(A)^((k+1)/k) ≤ M^p(A)` once
 M^p(A) ≤ 1. For p = 2 and k = dim M − 1 this is Almgren's isoperimetric lemma (*The homotopy
 groups of the integral cycle groups*, Topology 1 (1962), Theorem 2.4), in the form Marques–Neves
 use it (*Existence of infinitely many minimal hypersurfaces in positive Ricci curvature*,
 Section 3.1).
 
-*Needs:* G4a, G4c, G4e, G4f, G4g, G4h.
+*Needs:* G2, G4a, G4c, G4e, G4f, G4g, G4h, and G4l (in the second Check); Mathlib
+`exists_embedding_euclidean_of_compact`; Tau Ceti
+`TauCeti.exists_contMDiffOn_nearestPoint_retraction_of_injective`.
 
 Checks:
 - For k = 0 the constant is C = 2: T is the class of ∂B with M(B) < 2F_M^p(T).
