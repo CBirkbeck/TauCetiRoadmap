@@ -710,6 +710,9 @@ Layers 1–3; Tau Ceti's Riemann surface function field for §4.4.
   solutions of Lamé's equation of integer order `n` is a polynomial of degree `n` in `℘`; §4.1
   here (an even elliptic function with poles only in `Λ` is a polynomial in `℘` of degree half
   its order) is the general form of that step.
+- [EllipticCurveEnvironments](../EllipticCurveEnvironments/README.md) 2.4(c) uses §4.5, with
+  §§2.1, 3.1 and 4.3, for the chord law with `ζ`-slope, tangent case included, on which its
+  coordinates on the real torus rest; its 2.7(b) uses §2.1.
 
 ## Scope and ownership
 
