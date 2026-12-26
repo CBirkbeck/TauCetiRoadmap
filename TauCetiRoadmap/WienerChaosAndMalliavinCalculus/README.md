@@ -766,8 +766,8 @@ Completion means:
   process), the Itô integral and the martingale representation theorem are owned by
   [StochasticCalculus](../StochasticCalculus/README.md) (§§1.2–1.3, Layer 3 and §6.1), and the
   Cameron–Martin theory of Gaussian measures on Banach spaces and the identification of the Wiener
-  Cameron–Martin space by its Layer 8. This roadmap consumes §1.3, Layer 3 and §6.1, and only in
-  Layer 7.
+  Cameron–Martin space by its Layer 8. This roadmap consumes §1.3, Layer 3, §§5.4, 6.1 and 6.4,
+  and only in Layer 7.
 - The finite-dimensional Ornstein–Uhlenbeck semigroup on ℝᵈ with its Mehler kernel,
   generator, Hermite eigenfunctions, entropy decay and finite-dimensional hypercontractivity
   belong to OrnsteinUhlenbeckSemigroup, which excludes the infinite-dimensional case, moment
