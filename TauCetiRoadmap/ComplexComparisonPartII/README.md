@@ -461,20 +461,25 @@ Riemann's extension theorem); Mathlib path and homotopy lifting for covering map
 
 ### C-1.6 Normal complex spaces
 
-A complex analytic space T in the sense of §C-1.1 (an object of `ComplexAnalyticSpace`) is
-*normal at* a point x when its stalk `O_(T,x)` is an integral domain that is integrally closed in
-its field of fractions (Mathlib `IsDomain` and `IsIntegrallyClosed`), and *normal* when it is
-normal at every point. Prove:
+A complex analytic space T in the sense of §C-1.1 (an object of `ComplexAnalyticSpace`, which Tau
+Ceti realises as `TauCeti.ComplexAnalyticSpace`) is *normal at* a point x when its stalk `O_(T,x)`
+is an integral domain that is integrally closed in its field of fractions (Mathlib `IsDomain` and
+`IsIntegrallyClosed`), and *normal* when it is normal at every point. Prove:
 
 - Normality is local and invariant: an open subspace of a normal space is normal, a space covered
   by normal open subspaces is normal, and isomorphic spaces are normal together, since open
   immersions and isomorphisms induce isomorphisms of stalks.
 - A normal space is reduced, its stalks being domains.
 - The complex analytic space of a complex manifold without boundary (Tau Ceti
-  `TauCeti.ComplexAnalyticSpace.ofManifold`) is normal. Route: through a chart, its stalk at a
-  point is the stalk of the holomorphic structure sheaf of ℂⁿ, which the stalk comparison of §C-1.1
-  identifies with the ring of convergent germs; that ring is a factorial domain (ComplexKahlerGeometry
-  K3, §3.4), and a factorial domain is integrally closed.
+  `TauCeti.ComplexAnalyticSpace.ofManifold`) is normal. Route: the stalk of the holomorphic
+  structure sheaf of the manifold at a point x is a domain (Tau Ceti
+  `TauCeti.holomorphicStructureSheaf.stalkIsDomain`) and factorial (Tau Ceti
+  `TauCeti.holomorphicStructureSheaf.stalkUniqueFactorizationMonoid`; ComplexKahlerGeometry K3,
+  §3.4), hence integrally closed (Mathlib `UniqueFactorizationMonoid.instIsIntegrallyClosed`). The
+  stalk of the analytic space at the lift of x is ring-isomorphic to that stalk through the
+  universe lift (Tau Ceti `AlgebraicGeometry.LocallyRingedSpace.uliftStalkRingEquiv`), and both
+  properties pass along a ring isomorphism (Mathlib `MulEquiv.isDomain`,
+  `IsIntegrallyClosed.of_equiv`).
 
 **Checks.**
 
@@ -486,9 +491,13 @@ normal at every point. Prove:
 - The analytification of `Spec ℂ[ε]/(ε²)` is not normal: its stalk `ℂ[ε]/(ε²)` contains the nonzero
   nilpotent ε.
 
-*Needs:* §C-1.1 (`ComplexAnalyticSpace`, open immersions and the stalk comparison with convergent
-germs); ComplexKahlerGeometry K3 (§3.4: the convergent germ rings are factorial domains); Mathlib
-`IsDomain`, `IsIntegrallyClosed`; Tau Ceti `TauCeti.ComplexAnalyticSpace.ofManifold`.
+*Needs:* §C-1.1 (`ComplexAnalyticSpace` and open immersions); ComplexKahlerGeometry K3 (§3.4: the
+holomorphic stalks are factorial domains); Mathlib `IsDomain`, `IsIntegrallyClosed`,
+`UniqueFactorizationMonoid.instIsIntegrallyClosed`, `MulEquiv.isDomain`,
+`IsIntegrallyClosed.of_equiv`; Tau Ceti `TauCeti.ComplexAnalyticSpace`,
+`TauCeti.ComplexAnalyticSpace.ofManifold`, `TauCeti.holomorphicStructureSheaf.stalkIsDomain`,
+`TauCeti.holomorphicStructureSheaf.stalkUniqueFactorizationMonoid`,
+`AlgebraicGeometry.LocallyRingedSpace.uliftStalkRingEquiv`.
 
 ### Examples
 
