@@ -287,7 +287,7 @@ dimension the images and sums also follow from Tau Ceti's Minkowski–Weyl theor
 ### 1.6 Cuts of a convex body by hyperplanes
 
 - **The pieces of a cut** (`interior_cut_eq_and_iUnion_cut_eq`). Let `V` be a finite-dimensional
-  real normed space, `P ⊆ V` a closed convex set with nonempty interior, and `g₁, …, gₘ` affine
+  real normed space, `P ⊆ V` a convex set with nonempty interior, and `g₁, …, gₘ` affine
   functions on `V`, none constant. For `ε ∈ {1, -1}^m` let `P_ε = {x ∈ P | ∀ i, εᵢ * gᵢ x ≤ 0}`.
   Then the interior of `P_ε` is `{x ∈ interior P | ∀ i, εᵢ * gᵢ x < 0}`, and the `P_ε` with
   nonempty interior cover `P`. The Lean statement indexes the pieces by the set of `i` with
@@ -298,13 +298,14 @@ dimension the images and sums also follow from Tau Ceti's Minkowski–Weyl theor
 
 *Proof route.* An open subset of `{εᵢ * gᵢ ≤ 0}` lies in `{εᵢ * gᵢ < 0}`, since a nonconstant
 affine function takes values of both signs near each of its zeros; this gives the interiors, and
-two distinct `ε` give opposite strict signs at some `i`. `P` is the closure of its interior
-(Mathlib `Convex.closure_interior_eq_closure_of_nonempty_interior`, `P` being closed), and the
+two distinct `ε` give opposite strict signs at some `i`. `P` lies in the closure of its interior
+(Mathlib `Convex.closure_interior_eq_closure_of_nonempty_interior`), and the
 hyperplanes `{gᵢ = 0}` are closed with empty interior, so the interior of `P` minus the
 hyperplanes is dense in `P`; each of its points lies in the interior of the `P_ε` given by its
-signs. The union of the `P_ε` with nonempty interior is closed, as a finite union of closed sets,
-and contains that dense set, so it is `P`. A `P_ε` is the intersection of `P` with finitely many
-closed half-spaces, a convex polyhedron when `P` is one. For `P = V` the interiors of the `P_ε`
+signs. The union of the `P_ε` with nonempty interior is closed in `P`, as the trace on `P` of a
+finite union of closed sets, and contains that dense set, so it is `P`. A `P_ε` is the
+intersection of `P` with finitely many closed half-spaces, a convex polyhedron when `P` is one.
+For `P = V` the interiors of the `P_ε`
 are the sign cells with no zero sign of Tau Ceti's `TauCeti.Convex.signCell`, which
 `TauCeti.Convex.isOpen_signCell`, `TauCeti.Convex.closure_signCell`,
 `TauCeti.Convex.iUnion_signCell` and `TauCeti.Convex.signCell_disjoint` describe.
