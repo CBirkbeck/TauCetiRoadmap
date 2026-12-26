@@ -1723,6 +1723,10 @@ and [LWX] §§2–3, Lemma 3.15.
   | §5.3, clause 4 | §5.3, the Amice-coordinate comparison |
   | §5.3, clause 5 | §5.3, `TauCeti.measureFun` in the pinned library, with the targets separation by weights and specialisation of measure functions |
 
+- ResolutionInPositiveCharacteristicPartIV §8.2 consumes §1.5(b), the shear
+  form of orthogonalisation with `C=1` over a spherically complete field, in its
+  clause (v).
+
 ## Scope and ownership
 
 | Area | In the pinned library | Targets here | Owned elsewhere |
@@ -1768,6 +1772,7 @@ each section; a section's remaining targets consume exactly these declarations.
 | §0.4 | `TauCeti.NormedRing.IsTate`, `TauCeti.NormedRing.IsTate.isTateRing`, `TauCeti.NormedRing.PseudoUniformizer.logGauge`, `TauCeti.Huber.tateGauge`, `TauCeti.Huber.exists_tateSeminorm` | `Analysis/Normed/Ring/PseudoUniformizer.lean`, `Analysis/Normed/Ring/LogGauge.lean`, `RingTheory/Huber/TateGauge/Basic.lean`, `RingTheory/Huber/TateGauge/UnitBall.lean` |
 | §§1.1–1.2 | `ContinuousLinearMap.ringOpNorm`, `ContinuousLinearMap.le_ringOpNorm`, `ContinuousLinearMap.exists_preimage_norm_le_of_isTate`, `TauCeti.NormedRing.IsTate.banach_steinhaus` | `Analysis/Normed/Operator/RingOpNorm.lean`, `Analysis/Normed/Operator/RingOpNorm/{Banach,OpenMapping,UniformBoundedness}.lean` |
 | §§1.3–1.4 | `TauCeti.exists_basis_isTOrthogonalFamily`, `TauCeti.Huber.IsTateRing.isModuleTopology`, `LinearEquiv.exists_norm_bounds_of_module_finite` | `Analysis/Normed/Module/Bases/CountableType.lean`, `RingTheory/Huber/OpenMapping.lean`, `Analysis/Normed/Module/Finite/Basic.lean` |
+| §1.5 | `TauCeti.IsTOrthogonalFamily`, `TauCeti.IsTOrthogonalFamily.finCons`, `Submodule.exists_infDist_eq_dist_of_sphericallyComplete`, `TauCeti.exists_isTOrthogonalFamily_span_image_Iio_eq`, `TauCeti.SphericallyCompleteSpace` | `Analysis/Normed/Module/Bases/{TOrthogonal,Orthogonal,CountableType}.lean`, `Topology/MetricSpace/SphericallyComplete.lean` |
 | §§2.1–2.3 | `ZeroAtInftyContinuousMap.linearCombinationEquiv`, `TauCeti.exists_isOrthonormalBasis_iff`, `TauCeti.hasPr_iff_forall_exists_comp_eq_id`, `TauCeti.isONable_iff_free_residueModule` | `Topology/ContinuousMap/ZeroAtInfty/LinearCombination.lean`, `Analysis/Normed/Module/Bases/{Orthonormal,PotentiallyONable,ResidueBasis,DiscreteNorm}.lean` |
 | §2.4 | `TauCeti.exists_isTOrthogonalBasis_of_dense_span`, `TauCeti.exists_continuousLinearEquiv_prod_of_countableType`, `TauCeti.Huber.BanachModule.CompletedTensor` | `Analysis/Normed/Module/Bases/{CountableType,ModelSpace,Splitting}.lean`, `RingTheory/Huber/BanachModule/CompletedTensor.lean` |
 | §§2.5–2.7 | `ZeroAtInftyContinuousMap.toLpInftyDual`, `ContinuousLinearMap.matrixCoeff`, `Submodule.exists_finset_norm_le`, `Matrix.toZeroAtInftySMulLinearIsometryEquiv` | `Topology/ContinuousMap/ZeroAtInfty/{UltrametricDual,Matrix,FiniteCoordinates,Triangular}.lean` |
