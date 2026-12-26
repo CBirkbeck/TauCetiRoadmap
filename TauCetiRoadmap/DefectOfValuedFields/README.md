@@ -1620,11 +1620,11 @@ unramified (LocalFieldsRamificationPartII §2.3).
 
 Let `k` be a field, `F ⊇ k` a field of finite transcendence degree over `k`, and `W` a valuation
 subring of `F` containing `k`, so that the valuation `v` of `W` is trivial on `k`, its value group is
-`Γ_F` and its residue field `κ_F ⊇ k`. Prove: `F/k` is without transcendence defect (§8.1) exactly when
-`trdeg_k gr_v F = trdeg_k F`, for the graded ring `gr_v F` of the section *The graded ring of a
-valuation and Gauss valuations* of LocalFieldsRamificationPartII Layer 5.
+`Γ_F` and its residue field `κ_F ⊇ k`. By clause (c) of *The graded ring of a valuation and Gauss
+valuations* in LocalFieldsRamificationPartII Layer 5, interpreted using §8.1, `F/k` is without
+transcendence defect exactly when `trdeg_k gr_v F = trdeg_k F`.
 
-Route: by clause (c) of that section, `trdeg_k gr_v F = rr(Γ_F) + trdeg_k κ_F`, and over the trivially
+Indeed, that clause gives `trdeg_k gr_v F = rr(Γ_F) + trdeg_k κ_F`, and over the trivially
 valued `k` the condition of §8.1 is `trdeg(F/k) = rr(Γ_F) + trdeg_k κ_F`.
 
 *Needs:* §8.1; LocalFieldsRamificationPartII Layer 5 (its section *The graded ring of a valuation and
@@ -2031,7 +2031,8 @@ inequality and `algebraicIndependent_of_valuation_independent`, finite height).
 §5.7 (graded rings of valuations: principal symbols and the nonzero homogeneous pieces of `gr_v K` as
 lines over the residue field) is used in §2.7. The section *The graded ring of a valuation and Gauss
 valuations* of Layer 5 (its clause (c): `trdeg_k gr_v K = rr(Γ_v) + trdeg_k κ_v` over a trivially valued
-`k`) is used in §8.5.
+`k`, with equality in the graded transcendence-degree inequality equivalent to equality in the
+Abhyankar inequality) supplies the comparison in §8.5.
 
 ### From TauCetiRoadmap.AxKochenErshov
 
