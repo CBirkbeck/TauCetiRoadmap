@@ -481,6 +481,9 @@ SequentCalculusAndCutElimination `LKDerivation`, `LKDerivation.cutRank`,
   test), Layer 3.3 (`ℤ`-groups) and Layer 4 (decidability).
 - **LogicAndDefinabilityInNumberTheory.** Its §4.31 takes `IsModelComplete` and Robinson's test
   from 2.5.
+- **ResolutionInPositiveCharacteristicPartII.** Its §1.2 takes 0.4 and 3.1 for the
+  `ℵ₁`-saturation of the additive group of `Hyperreal`, and clauses (i) and (iii) of 3.5 for its
+  countable cuts and its infinitesimal embeddings of countable ordered abelian groups.
 
 ## Scope and ownership
 
