@@ -1933,6 +1933,9 @@ and 9.
   HeightsRationalPointsAndObstructions.
 - Massey products in Galois cohomology of other fields (function fields, fields of virtual
   cohomological dimension one) consume Layers 0 and 1.
+- ResolutionInPositiveCharacteristicPartVI §1.1 (frames with entries in a subring through a
+  distance) consumes 1.7, with the unit ball of an ultrametric normed ring with `‖1‖ ≤ 1` among the
+  subrings it uses.
 
 ## Worked examples
 
