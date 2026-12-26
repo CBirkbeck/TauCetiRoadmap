@@ -2503,6 +2503,7 @@ The headline signatures use Mathlib `1b1ccf4b088b32fa3f23f2de1127433254a81e1e` a
 - `AlgebraicGeometry.Scheme.GlueData` and `AlgebraicGeometry.Scheme.GlueData.glued` (Mathlib/AlgebraicGeometry/Gluing.lean) supply scheme gluing along open overlaps; §4.0 uses them for the small-fan extension of the supplied finite-fan charts.
 - `Rat.AbsoluteValue.equiv_real_of_unbounded` (Mathlib/NumberTheory/Ostrowski.lean) identifies a rational absolute value not bounded by 1 on the naturals with the ordinary real absolute value up to a positive power; §0.26 extends this to the complete field.
 - `Graph`, `Graph.IsLoopAt` and `Graph.banana` (Mathlib/Combinatorics/Graph/Basic.lean) provide multigraph incidence with distinct edge identities, loops and parallel edges. They carry neither positive lengths nor a metric realization, which §3.1 constructs.
+- `isUltrametricDist_iff_forall_norm_natCast_le_one` (Mathlib/Analysis/Normed/Field/Ultra.lean): a normed division ring is ultrametric exactly when every natural number has norm at most one; §0.33 uses it for the points of the contractive pushout.
 
 ### From Tau Ceti
 
@@ -2512,6 +2513,7 @@ The headline signatures use Mathlib `1b1ccf4b088b32fa3f23f2de1127433254a81e1e` a
 - `TauCeti.PowerSeries.gaussNorm_mul_of_isRestricted`, in `TauCeti/RingTheory/PowerSeries/GaussNorm.lean`, provides multiplicativity of restricted Gauss norms. Layer 1 uses it for the analytic Gauss-point comparison.
 - `TauCeti.exists_isRiemannRochDivisor`, in `TauCeti/FieldTheory/FunctionField/Differential/CanonicalDivisor.lean`, and AlgebraicCurves Layer 4 provide algebraic Riemann–Roch. Layer 5 adds analytic lifting and separating functions.
 - `TauCeti.IsConvexPolyhedron`, in `TauCeti/Analysis/Convex/Polyhedron/Basic.lean`, and the lattice/cone/fan interfaces of AnalyticToricGeometry supply the underlying convex geometry. Layer 4 adds valued initial degenerations and tropical cycles.
+- `TauCeti.Huber.BanachModule.productSeminorm`, in `TauCeti/RingTheory/Huber/BanachModule/ProductSeminorm.lean`, is the ultrametric product seminorm on `V ⊗[A] W`, for seminormed additive groups `V` and `W` that are modules over a commutative ring `A`. §0.33 uses it on tensor products of seminormed rings.
 
 ### From TauCetiRoadmap.StableReduction
 
@@ -2531,7 +2533,7 @@ The headline signatures use Mathlib `1b1ccf4b088b32fa3f23f2de1127433254a81e1e` a
 ### From TauCetiRoadmap.AdicSpacesPartII
 
 - AdicSpacesPartII §R1.3 (`analytification-functor`): Adic analytification of finite-type schemes, with the scheme and local-chart interfaces. It does not itself construct Berkovich analytification.
-- AdicSpacesPartII §R0.7 (`ValuationSpectrum.exists_amalgamation`) and §R0.18 (*banach-completed-tensor-field-exactness*): Valuation-class amalgamation and nontrivially valued nonarchimedean completed tensor exactness in their stated ranges.
+- AdicSpacesPartII §R0.7 (`ValuationSpectrum.exists_amalgamation`) and §R0.18 (*banach-completed-tensor-field-exactness*): Valuation-class amalgamation and nontrivially valued nonarchimedean completed tensor exactness in their stated ranges. §R0.5 gives the product seminorm `inf max_i |v_i|·|w_i|` on tensor products of Banach modules over a complete Tate ring; §0.33 uses the same formula over a commutative seminormed base ring, with no completeness or Tate hypothesis.
 
 ### From TauCetiRoadmap.AdicSpacesPartIII
 
