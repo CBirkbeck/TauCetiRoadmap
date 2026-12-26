@@ -1,7 +1,7 @@
 [[section]]
 key = "ShimuraCompactifications.0.22"
 from_fp = "cbb4cead4f26"
-to_fp = "4b28eb17cfff"
+to_fp = "473afed160ec"
 fp_rule = 1
 kind = "strengthened"
-note = "The series ring is built on Mathlib's TotalAddMonoidAlgebra instead of a new carrier; the statement that Mathlib has no ring structure on these functions was false and is removed."
+note = "R[[P]] is now Mathlib's TotalAddMonoidAlgebra, not a new Tau Ceti carrier, so the API is stated on another type; the false claim that Mathlib puts no ring structure on these functions is removed; N[[P]] keeps the carrier P → N, as Mathlib's type needs semiring coefficients."
