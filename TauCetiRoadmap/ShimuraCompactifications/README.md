@@ -658,10 +658,11 @@ Mathlib proves associativity (the instance `nonUnitalSemiring`) and the semiring
 instance `semiring`, given decidable equality on `P`), and `single_mul_single` is
 `e_p e_q = e_{p+q}`; the file states these for `TotalMonoidAlgebra` and carries them to the additive
 type by `to_additive`. It has no commutative ring structure, no `R`-algebra structure and no module
-`N[[P]]`. These and the API below are developed on Mathlib's type, with no new carrier (suggested
-home `TauCeti/Algebra/TotalMonoidAlgebra/Basic`). The ring depends
+`N[[P]]`. These and the API below are developed on Mathlib's type, with no new carrier for the
+ring (suggested home `TauCeti/Algebra/TotalMonoidAlgebra/Basic`). The ring depends
 on `R` and `P` alone. For an `R`-module `N`, `N[[P]]` is the `R[[P]]`-module of all functions
-`P → N` under the same convolution. The product is also Mathlib's discrete convolution
+`P → N` under the same convolution; Mathlib's type needs a semiring of coefficients, so it does not
+carry `N[[P]]`, whose carrier is these functions. The product is also Mathlib's discrete convolution
 `DiscreteConvolution.addRingConvolution` (a `tsum`, for any topology on `R`), which
 `DiscreteConvolution.addRingConvolution_eq_sum_antidiagonal` writes as this finite sum. For
 `P = ι →₀ ℕ`
@@ -4885,7 +4886,9 @@ Hilbert compactifications with their semi-abelian family, Hodge line, cusps, bou
 weights, `q`-expansions, coefficient descent and cusp ideals, the comparison with Deligne–Pappas
 models, the boundary Hasse ideal and ordinary neighbourhoods, finite-level maps, and the degree-one
 comparison with compactified modular curves. The ring of formal series of a commutative monoid in
-which each element has finitely many decompositions, with its semilinear twisted automorphisms,
+which each element has finitely many decompositions (its carrier and semiring structure are
+Mathlib's `TotalAddMonoidAlgebra`), with its commutative ring and algebra structures, the modules
+of series with coefficients in a module, its semilinear twisted automorphisms,
 semi-invariant modules, comparisons with Novikov and Hahn series, and the completion of every affine
 toric chart along its closed stratum as such a ring; the series ring of the totally positive cone of
 a lattice in a totally real field, in which Hilbert `q`-expansions are semi-invariant elements.
