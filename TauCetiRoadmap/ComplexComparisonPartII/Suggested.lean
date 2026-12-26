@@ -41,13 +41,27 @@ coordinate directions; on `(0,1)`-forms the equation `∂̄u = g` and the condit
 equations between these coefficients. The Levi form of C7.2 is Tau Ceti's `TauCeti.leviForm`,
 and the Green function of C7.7 is built from the pinned Perron solution `TauCeti.perronSolution`.
 
+On Tau Ceti's complex analytic spaces `TauCeti.ComplexAnalyticSpace`, the file states Grauert's
+direct image theorem (C1.10): for a holomorphic map of Hausdorff spaces, nonreduced ones
+included, under which inverse images of compact sets are compact, every higher direct image of
+a finitely presented module sheaf is finitely presented.
+It needs the structure sheaf as a sheaf of rings (`analyticRing`), the direct image of module
+sheaves (`analyticPushforward`, with `analyticPushforward_additive`) and its right derived
+functors (`analyticHigherDirectImage`).
+
 The other headline targets require objects absent from the pins:
 
-* C-1: `HolomorphicStructureSheaf`, `ComplexAnalyticSpace`, `complexSchemeAnalytification`
-  and `complexSpaceAnalytification` are themselves the missing carriers, complex analytic
-  spaces with nonreduced structure sheaves and the analytification functors on schemes and
-  algebraic spaces; the pins have the reduced holomorphic structure sheaf of a complex
-  manifold (`TauCeti.holomorphicStructureSheaf`) and Mathlib's locally ringed spaces.
+* C-1: `ComplexAnalyticSpace` is realised at the pins by `TauCeti.ComplexAnalyticSpace`, the
+  locally ringed spaces over `Spec (ULift ℂ)` locally isomorphic to the models `(V(J), O_U/J)`
+  of finitely generated ideals `J`, nilpotents kept, with open subspaces and open gluing; the
+  coherent closed quotients, fibre products and coherence of the structure sheaf that §C-1.1
+  also asks for are not at the pins. `HolomorphicStructureSheaf` is, on `ℂⁿ`, the pinned
+  holomorphic structure sheaf of a complex manifold (`TauCeti.holomorphicStructureSheaf`);
+  its identification with ComplexKahlerGeometry K3's convergent germs is not at the pins.
+  The missing carriers are the analytification functors on schemes and algebraic spaces,
+  `complexSchemeAnalytification` and `complexSpaceAnalytification`: the pins have the
+  analytic models of affine schemes (`Ideal.toComplexAnalyticSpace`) but no analytification
+  functor.
   `completedAnalyticStalkComparison` compares stalks of `X^an` and `X`, and
   `sncPolydiscChart` with `snc_exists_polydiscChart` is a polydisc chart on the
   analytification of a smooth complex scheme or space with a labelled strict-SNC divisor;
@@ -55,10 +69,14 @@ The other headline targets require objects absent from the pins:
   but no analytification.
 * C0: `CoherentAnalyticModule`, `coherentOperations`, `CoherentAnalyticIdeal`,
   `holomorphicBundleDictionary`, `CoherentAnalytification`, `HigherImageComparison`,
-  `analyticEtaleDescent` and `SpaceCoherentAnalytification` require coherent modules on
-  those analytic spaces and the analytification of modules along `X^an → X`.
-  `fibreDimensionLoci` (Cartan–Remmert) requires holomorphic maps of analytic spaces, their
-  closed analytic subsets and local fibre dimension. Native locally ringed spaces and finitely
+  `analyticEtaleDescent` and `SpaceCoherentAnalytification` require the coherence of the
+  structure sheaf of those analytic spaces (Oka's theorem), through which their finitely
+  presented module sheaves are the coherent modules of the README, and the analytification of
+  modules along `X^an → X`; the finitely presented module sheaves over `analyticRing` exist
+  at the pins, and C1.10 expresses coherence by them.
+  `fibreDimensionLoci` (Cartan–Remmert) requires the closed analytic subsets of analytic
+  spaces and local fibre dimension; holomorphic maps are the morphisms of
+  `TauCeti.ComplexAnalyticSpace`. Native locally ringed spaces and finitely
   presented module sheaves alone do not supply these objects.
 * C1: `localDolbeault` and `weightedDolbeaultEstimate` identify ComplexKahlerGeometry K2's
   Dolbeault resolution and RealAnalyticGeometry R3.1's weighted `L²` theorem with C0's
