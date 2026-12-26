@@ -1607,6 +1607,12 @@ direct image theorem via superconnections and desingularizations*, arXiv:2511.12
 Grauert–Remmert, *Coherent analytic sheaves*, Grundlehren 265, Springer (1984), Chapter 10). For `Y` a
 point, `R^q f_* F` is `H^q(X, F)` and the theorem is `cartanSerreFiniteness` of §C1.6.
 
+The acceptance theorem `grauertDirectImage` uses `TauCeti.ComplexAnalyticSpace` and the
+finite-presentation form of coherence from §C0.1. Its `analyticRing` is the structure sheaf
+viewed in `RingCat`; `analyticPushforward` is Mathlib's module-sheaf pushforward along the
+structure-sheaf map of `f`, with additivity `analyticPushforward_additive`, and
+`analyticHigherDirectImage f q` is its degree-`q` right derived functor.
+
 *Route.* Coherence is local on `Y`. For `Y` a point the theorem is `cartanSerreFiniteness`, whose
 proof runs: two finite covers `U'_α ⋐ U_α` of the compact space `X` by strongly 1-complete charts both
 compute `H^q(X, F)` (`cartanTheoremB`, §C1.5), the restriction between their Čech complexes of Fréchet

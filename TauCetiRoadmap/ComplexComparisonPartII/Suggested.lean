@@ -2,6 +2,8 @@ module
 
 public import Mathlib
 public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Defs
+public import TauCeti.Geometry.ComplexAnalyticSpace.Basic
 public import TauCeti.Analysis.Complex.LeviForm.Basic
 public import TauCeti.Analysis.PDE.Perron.Basic
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
@@ -379,6 +381,41 @@ theorem strongOpenness {n : ℕ} {Ω : Set (EuclideanSpace ℂ (Fin n))} (hΩ : 
     (∃ U ∈ 𝓝 x, ∫⁻ z in U, ‖F z‖ₑ ^ 2 * EReal.exp (-φ z) < ⊤) ↔
       ∃ ε : ℝ, 0 < ε ∧ ∃ V ∈ 𝓝 x,
         ∫⁻ z in V, ‖F z‖ₑ ^ 2 * EReal.exp (-(((1 + ε : ℝ) : EReal) * φ z)) < ⊤ := by
+  sorry
+
+/-- C1.10: the structure sheaf of a complex analytic space, viewed as a sheaf of rings. -/
+noncomputable abbrev analyticRing (X : TauCeti.ComplexAnalyticSpace.{u}) :=
+  TauCeti.SheafOfModules.ringCatSheaf X.obj.left.toSheafedSpace.sheaf
+
+/-- C1.10: direct image from modules over `O_X` to modules over `O_Y`, with the
+`O_Y`-action induced by the holomorphic map `f : X ⟶ Y`. -/
+noncomputable def analyticPushforward {X Y : TauCeti.ComplexAnalyticSpace.{u}} (f : X ⟶ Y) :
+    SheafOfModules.{u} (analyticRing X) ⥤ SheafOfModules.{u} (analyticRing Y) :=
+  SheafOfModules.pushforward
+    (show analyticRing Y ⟶ _ from
+      ⟨Functor.whiskerRight f.hom.left.c (forget₂ CommRingCat RingCat)⟩)
+
+/-- Direct image of analytic module sheaves preserves addition of morphisms. -/
+instance analyticPushforward_additive {X Y : TauCeti.ComplexAnalyticSpace.{u}} (f : X ⟶ Y) :
+    (analyticPushforward f).Additive :=
+  ⟨by intro M N a b; rfl⟩
+
+/-- C1.10: the degree-`q` right derived functor of analytic direct image, from
+module sheaves on `X` to module sheaves on `Y`. -/
+noncomputable def analyticHigherDirectImage {X Y : TauCeti.ComplexAnalyticSpace.{u}}
+    (f : X ⟶ Y) (q : ℕ) :
+    SheafOfModules.{u} (analyticRing X) ⥤ SheafOfModules.{u} (analyticRing Y) :=
+  (analyticPushforward f).rightDerived q
+
+/-- C1.10 (Grauert): for a proper holomorphic map of Hausdorff complex analytic spaces,
+including nonreduced spaces, every higher direct image of a coherent analytic module is
+coherent. Coherence is expressed by local finite presentation, as in C0.1
+(Grauert–Remmert, *Coherent analytic sheaves*, Chapter 10). -/
+theorem grauertDirectImage {X Y : TauCeti.ComplexAnalyticSpace.{u}}
+    [T2Space X.obj.left] [T2Space Y.obj.left] (f : X ⟶ Y)
+    (hf : ∀ K : Set Y.obj.left, IsCompact K → IsCompact (f.hom.left.base ⁻¹' K))
+    (F : SheafOfModules.{u} (analyticRing X)) [F.IsFinitePresentation] (q : ℕ) :
+    ((analyticHigherDirectImage f q).obj F).IsFinitePresentation := by
   sorry
 
 end TauCetiRoadmap.ComplexComparisonPartII
