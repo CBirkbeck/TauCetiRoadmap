@@ -1406,8 +1406,9 @@ subgroup containing `1`, and its units are the `x` with `|x| ∈ Δ`, because `�
 - The units of `S_Δ` are the `x ≠ 0` with `|x| ∈ Δ`.
 - `S_Δ` is the valuation subring of the coarsening of the valuation of `V` by `Δ` (Tau Ceti
   `Valuation.coarsenByUnits`): `|x| ≤ δ` for some `δ ∈ Δ` exactly when `|x| ≤ 1` or `|x| ∈ Δ`.
-- The valuation subrings of `K` containing `V` form a chain under inclusion, as the convex
-  subgroups of `Γ_V` do.
+- The valuation subrings of `K` containing `V` form a chain under inclusion (Mathlib
+  `ValuationSubring.linearOrderOverring`), as the convex subgroups of `Γ_V` do (Tau Ceti
+  `TauCeti.ConvexSubgroup.le_total`).
 
 *Needs:* §5.1; Mathlib `ValuationSubring.ValueGroup`, `ValuationSubring.mapOfLE`,
 `ValuationSubring.idealOfLE`, `ValuationSubring.primeSpectrumOrderEquiv`; Tau Ceti
@@ -1574,6 +1575,10 @@ Layer 0, Layer 2, Layer 4 (§4.5) and Layer 5 (§§5.1–5.3, 5.6); Layers 1 and
   `P`-extensions of §0.4, the valued henselization and tensor decomposition of Layer 1, the
   unramified and tame classes, étale criterion, tower laws and perfection comparison of Layer 2,
   §§5.3–5.4, and the exports §§6.4–6.5.
+- ValuationsOfOrderedFields consumes the composites of valuation rings and the exact sequence of
+  value groups with convex kernel (§5.1), and the correspondence between overrings and convex
+  subgroups (§5.7), applied to the ring of finite elements of an ordered field, for its convex rings
+  as the coarsenings of the natural valuation (its 2.2).
 - QuadraticFormInvariantsPartII consumes the valued henselization (§§1.2–1.3), Krasner's lemma
   over a henselian base and decompletion (§§4.1–4.2), and the composed valuations and height bound
   of Layer 5.
@@ -1976,6 +1981,9 @@ criteria (Layer 5); and the general tameness theorem with its separable export (
   (tag 053G).
 - **rg71**: M. Raynaud, L. Gruson, *Critères de platitude et de projectivité. Techniques de
   « platification » d'un module*, Inventiones Mathematicae 13 (1971), 1–89: Corollaire 3.4.7.
+- **adh**: M. Aschenbrenner, L. van den Dries, J. van der Hoeven, *Asymptotic Differential Algebra
+  and Model Theory of Transseries*, Annals of Mathematics Studies 195, Princeton University Press
+  (2017) (page numbers of arXiv:1509.02588v7): Lemmas 3.1.4 and 3.1.5, p. 98; §3.4, p. 134.
 
 ### Notes on the sources
 
