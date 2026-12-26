@@ -1,0 +1,7 @@
+[[section]]
+key = "EndoscopicTransferAndUnitaryTraceComparison.1.1"
+from_fp = "7910f062632e"
+to_fp = "fed1be6f4e2a"
+fp_rule = 1
+kind = "strengthened"
+note = "The interface bullet on group structures no longer claims that every map of the exact sequence from H^0(H) onwards is a homomorphism where both sides are groups: it states this for the first map and for two-term complexes of commutative groups, and two checks record that the two maps into H^1 can fail to be homomorphisms."
