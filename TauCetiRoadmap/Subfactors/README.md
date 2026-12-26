@@ -506,8 +506,11 @@ inverse weight of 2.5.
   `T_i : (M_i)₊ → (N̂_i)₊` there is a unique normal faithful semifinite operator-valued weight
   `T₁ ⊗ T₂` from `(M₁ ⊗̄ M₂)₊` to the extended positive part of `N₁ ⊗̄ N₂` with
   `(ψ₁ ⊗ ψ₂) ∘ (T₁ ⊗ T₂) = (ψ₁ ∘ T₁) ⊗ (ψ₂ ∘ T₂)` for all faithful normal semifinite weights `ψ_i`
-  on `N_i`. It takes `a ⊗ b` to `T₁(a) ⊗ T₂(b)`, and for faithful normal conditional expectations
-  `E_i` it is the conditional expectation `E₁ ⊗ E₂`. Route: fix `ψ₁, ψ₂`. By the composite weights
+  on `N_i`. It takes `a ⊗ b` to `T₁(a) ⊗ T₂(b)` for `a ∈ (M₁)₊` and `b ∈ (M₂)₊` whose values are
+  bounded, `T₁(a) ∈ (N₁)₊` and `T₂(b) ∈ (N₂)₊`; where `T₁(1)` and `T₂(1)` are scalars
+  `c₁, c₂ ∈ (0, ∞]` it takes `1` to the scalar `c₁c₂`, with `c·∞ = ∞` for `c > 0`; and for faithful
+  normal conditional expectations `E_i` it is the conditional expectation `E₁ ⊗ E₂`. Route: fix
+  `ψ₁, ψ₂`. By the composite weights
   above, `σ_t^(ψ_i∘T_i)` restricts to `σ_t^(ψ_i)` on `N_i`, so by `σ_t^(φ⊗ψ) = σ_t^φ ⊗ σ_t^ψ`
   (VonNeumannAlgebras §11.2) the modular group of `(ψ₁ ∘ T₁) ⊗ (ψ₂ ∘ T₂)` restricts on `N₁ ⊗̄ N₂`
   to that of `ψ₁ ⊗ ψ₂`, and Haagerup's theorem of 2.5 gives a unique `F` with
@@ -1625,6 +1628,9 @@ Layers 1, 2 and 6; VonNeumannAlgebras V8 and V11; OperatorAlgebraDynamics D8.
   - Layer 9's standard model.
 - **FactorRigidity** consumes Layers 1–2.
 - **TypeAHeckeAlgebras** consumes 2.6's relative entropy for finite von Neumann algebras.
+- **MathematicalQuantumTheoryDictionary** consumes Layer 1's correspondences and Connes fusion,
+  2.4's statistical dimension, 2.5's inverse weight, index of an expectation and minimal index, and
+  2.7's tensor products of operator-valued weights, spatial derivatives and inverse weights.
 
 ## Scope and ownership
 
@@ -1800,6 +1806,11 @@ Hilbert spaces and `M′` is the commutant. The following is assumed of each sec
   `σ_t^φ(N) = N` for all t and `φ|_N` semifinite, the unique normal φ-preserving expectation
   `E : M → N`, which in the tracial specialisation gives the trace-preserving expectation onto
   every unital von Neumann subalgebra of a finite tracial algebra and agrees with V7's `E_N`.
+  Section 2.7 also uses the tensor product of faithful normal semifinite weights, with
+  `σ_t^(φ⊗ψ) = σ_t^φ ⊗ σ_t^ψ` (VonNeumannAlgebras §11.2), and the Pedersen–Takesaki theorem: for
+  faithful normal semifinite φ and ψ, `t ↦ (Dψ : Dφ)_t` is a one-parameter unitary group exactly
+  when `ψ = φ_h` for a nonsingular positive h affiliated with the centralizer of φ, and
+  `(Dφ_h : Dφ)_t = h^(it)` (VonNeumannAlgebras §11.7).
 - V13: injectivity of `M ⊆ B(H)`, defined by completely positive extension and equivalent to
   the existence of a conditional expectation `B(H) → M` (the amenability of Anantharaman–Popa,
   Definition 10.2.1), independent of the faithful normal representation, inherited by expected
@@ -1894,3 +1905,6 @@ antisymmetric Fock space, quasi-free states and Bogoliubov functoriality for uni
 - Evans–Kawahigashi, *Quantum Symmetries on Operator Algebras*, Oxford, 1998,
   doi:10.1093/oso/9780198511755.001.0001. Used for: Chapter 11, Theorems 11.22–11.24 (9.3).
   Behind a paywall; cited by locator.
+- Hiai, *Concise lectures on selected topics of von Neumann algebras*, arXiv:2004.02383. Used
+  for: Proposition 8.6 and Theorem 8.7, printed p. 71, Theorem 8.10, Lemma 8.14, and
+  Proposition 9.6, printed p. 86 (2.7).
