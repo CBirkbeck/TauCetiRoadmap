@@ -55,6 +55,62 @@ kind = "editorial"
 note = "Only the Layer 2 Dependencies paragraph changed: it gains a sentence naming the suppliers of the new 2.7; nothing removed. 2.7 is a new unit of its own."
 
 [[section]]
+key = "LocalFieldsRamificationPartII.5.1"
+from_fp = "da97729efd10"
+to_fp = "e909013ded32"
+fp_rule = 1
+kind = "editorial"
+note = "Layer 5 Dependencies gain one sentence naming what the new 5.7 uses (5.3, the graded-ring section, AddMonoidAlgebra, UniqueSums, Valuation.gauss, le_gauss_iff, gaussNorm_mul); nothing removed; own text and Lean statements unchanged."
+
+[[section]]
+key = "LocalFieldsRamificationPartII.5.2"
+from_fp = "41ff858de87f"
+to_fp = "ece7ff0dd932"
+fp_rule = 1
+kind = "editorial"
+note = "Layer 5 Dependencies gain one sentence naming what the new 5.7 uses (5.3, the graded-ring section, AddMonoidAlgebra, UniqueSums, Valuation.gauss, le_gauss_iff, gaussNorm_mul); nothing removed; own text and Lean statements unchanged."
+
+[[section]]
+key = "LocalFieldsRamificationPartII.5.3"
+from_fp = "e7198e8b47b7"
+to_fp = "3230c2a60fdc"
+fp_rule = 1
+kind = "editorial"
+note = "Layer 5 Dependencies gain one sentence naming what the new 5.7 uses (5.3, the graded-ring section, AddMonoidAlgebra, UniqueSums, Valuation.gauss, le_gauss_iff, gaussNorm_mul); nothing removed; own text and Lean statements unchanged."
+
+[[section]]
+key = "LocalFieldsRamificationPartII.5.4"
+from_fp = "7fdcb5457344"
+to_fp = "3b0c6fd5533a"
+fp_rule = 1
+kind = "editorial"
+note = "Layer 5 Dependencies gain one sentence naming what the new 5.7 uses (5.3, the graded-ring section, AddMonoidAlgebra, UniqueSums, Valuation.gauss, le_gauss_iff, gaussNorm_mul); nothing removed; own text and Lean statements unchanged."
+
+[[section]]
+key = "LocalFieldsRamificationPartII.5.5"
+from_fp = "42dd811c8cf9"
+to_fp = "fecf97982b99"
+fp_rule = 1
+kind = "editorial"
+note = "Layer 5 Dependencies gain one sentence naming what the new 5.7 uses (5.3, the graded-ring section, AddMonoidAlgebra, UniqueSums, Valuation.gauss, le_gauss_iff, gaussNorm_mul); nothing removed; own text and Lean statements unchanged."
+
+[[section]]
+key = "LocalFieldsRamificationPartII.5.6"
+from_fp = "4df45ca03d0b"
+to_fp = "dd158dcf2daa"
+fp_rule = 1
+kind = "editorial"
+note = "Layer 5 Dependencies gain one sentence naming what the new 5.7 uses (5.3, the graded-ring section, AddMonoidAlgebra, UniqueSums, Valuation.gauss, le_gauss_iff, gaussNorm_mul); nothing removed; own text and Lean statements unchanged."
+
+[[section]]
+key = "LocalFieldsRamificationPartII.Layer5"
+from_fp = "3580366983fd"
+to_fp = "1c46053011e8"
+fp_rule = 1
+kind = "editorial"
+note = "Only change to the layer own text is one Dependencies sentence naming what the new 5.7 uses; the layer introduction and Examples are unchanged, nothing is removed, and no hypothesis or conclusion changes."
+
+[[section]]
 key = "SaturationAndQuantifierElimination.1.3"
 from_fp = "d7bb2f734702"
 to_fp = "8f50dc55e4a0"
